@@ -2,7 +2,7 @@
 
 This is a plain-text version of https://kr8tiv.io/services/print-signage-design/. The HTML page is the source of truth.
 
-KR8TIV designs storefronts and signs, then project-manages fabrication: sourcing fabricators, coordinating specs, and staying on the job through install. Partner fabricators do the building. Storefront and signage design starts at about $500 CAD (design only, not an installed-sign quote). Project management is at variable rates. Fabrication and installation costs are quoted separately. No GST charged on KR8TIV design fees.
+KR8TIV designs storefronts, signs, business cards, brochures and print collateral, then project-manages fabrication: sourcing fabricators, coordinating specs, and staying on the job through install. Partner fabricators do the building. Storefront and signage design starts at about $500 CAD (design only, not an installed-sign quote). Project management is at variable rates. Fabrication and installation costs are quoted separately. No GST charged on KR8TIV design fees.
 
 ## Contact
 
@@ -11,9 +11,9 @@ KR8TIV designs storefronts and signs, then project-manages fabrication: sourcing
 - Start a project or book a free 30-minute call: https://kr8tiv.io/start/
 - Book a call: https://calendly.com/kr8tiv
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
-- LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88/
-- Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM
-- Leave a Google review: https://g.page/r/Cf3IkEeasCMiEBM/review
+- LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88
+- Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM/
+- Leave a Google review: https://g.page/r/Cf3IkEeasCMiEBM/review/
 - Hours: Monday to Saturday, 9:00 AM to 6:00 PM Mountain Time. Sunday closed.
 
 ## Service area

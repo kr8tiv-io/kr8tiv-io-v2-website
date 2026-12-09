@@ -1,7 +1,7 @@
 ---
 slug: website-cost-edmonton
 title: How much does a website cost in Edmonton in 2026?
-seo_title: Website cost in Edmonton 2026, real published prices | KR8TIV
+seo_title: Website cost in Edmonton 2026, published prices | KR8TIV
 meta_description: Real 2026 website prices from Edmonton studios and the big builders, the running costs nobody quotes up front, and how to tell a fair quote from a padded one.
 excerpt: Published website prices from Edmonton studios, the monthly costs of Shopify and Squarespace, the running costs that get left off quotes, and how to read a quote line by line.
 publish_date: '2026-11-19'

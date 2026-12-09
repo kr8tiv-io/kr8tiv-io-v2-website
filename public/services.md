@@ -7,7 +7,7 @@ KR8TIV is a creative studio in Edmonton, Alberta. Matt Haynes and the studio des
 ## The eleven disciplines
 
 - Website Design: from $1,950+ CAD. https://kr8tiv.io/services/web-design-edmonton/
-- Branding + Identity: from $500+ CAD. https://kr8tiv.io/services/branding/
+- Branding + Identity: graphic design, logo, voice and a visual system, from $500+ CAD. https://kr8tiv.io/services/branding/
 - Video Editing: from $400+ CAD. https://kr8tiv.io/services/video-editing-edmonton/
 - Ecommerce Setups: from $1,500+ CAD. https://kr8tiv.io/services/ecommerce-website-edmonton/
 - UX/UI + Blockchain: from $1,500+ CAD. https://kr8tiv.io/services/ux-ui-design-edmonton/
@@ -38,9 +38,9 @@ KR8TIV is a creative studio in Edmonton, Alberta. Matt Haynes and the studio des
 - Start a project or book a free 30-minute call: https://kr8tiv.io/start/
 - Book a call: https://calendly.com/kr8tiv
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
-- LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88/
-- Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM
-- Leave a Google review: https://g.page/r/Cf3IkEeasCMiEBM/review
+- LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88
+- Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM/
+- Leave a Google review: https://g.page/r/Cf3IkEeasCMiEBM/review/
 - Hours: Monday to Saturday, 9:00 AM to 6:00 PM Mountain Time. Sunday closed.
 
 ## Service area

@@ -41,9 +41,9 @@ See https://kr8tiv.io/work/. Published examples include the PrimeTime Contractor
 - Start a project or book a free 30-minute call: https://kr8tiv.io/start/
 - Book a call: https://calendly.com/kr8tiv
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
-- LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88/
-- Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM
-- Leave a Google review: https://g.page/r/Cf3IkEeasCMiEBM/review
+- LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88
+- Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM/
+- Leave a Google review: https://g.page/r/Cf3IkEeasCMiEBM/review/
 - Hours: Monday to Saturday, 9:00 AM to 6:00 PM Mountain Time. Sunday closed.
 
 ## Service area

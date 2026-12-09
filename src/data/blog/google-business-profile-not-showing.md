@@ -1,7 +1,7 @@
 ---
 slug: google-business-profile-not-showing
 title: Why is my Google Business Profile not showing? A fix-it guide for Edmonton businesses
-seo_title: Google Business Profile not showing? Fixes for Edmonton | KR8TIV
+seo_title: Google Business Profile not showing in Edmonton | KR8TIV
 meta_description: Why a Google Business Profile does not show on Maps or Search, how to tell which problem you have, and the exact fixes Google allows, with Edmonton examples.
 excerpt: Unverified, suspended, duplicated, or just outranked. How to work out why your Google Business Profile is missing in Edmonton, and the fixes Google actually allows for each case.
 publish_date: '2026-11-19'

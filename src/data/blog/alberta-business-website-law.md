@@ -1,8 +1,8 @@
 ---
 slug: alberta-business-website-law
 title: What the law expects from an Alberta small business website in 2026
-seo_title: Alberta business website law 2026, PIPA, CASL and pricing | KR8TIV
-meta_description: The Alberta and federal rules that apply to a small business website, from PIPA privacy notices and CASL consent to advertised prices and accessibility. Plain-language, not legal advice.
+seo_title: Alberta business website law 2026, PIPA and CASL | KR8TIV
+meta_description: The Alberta and federal rules for a small business website in 2026. PIPA privacy notices, CASL consent, advertised prices and accessibility. Not legal advice.
 excerpt: Contact forms, newsletters, advertised prices and accessibility. The Alberta and federal rules a small business website runs into, in plain language, with the sections to read.
 publish_date: '2026-11-19'
 updated: '2026-11-19'

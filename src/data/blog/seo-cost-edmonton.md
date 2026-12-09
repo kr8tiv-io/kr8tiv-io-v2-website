@@ -1,8 +1,8 @@
 ---
 slug: seo-cost-edmonton
 title: How much does SEO cost in Edmonton? Real 2026 prices and what you get
-seo_title: SEO cost in Edmonton 2026, published prices compared | KR8TIV
-meta_description: Published monthly SEO prices from Edmonton agencies, what a survey of 439 SEOs found, what the money should buy, and the questions Google says to ask before you hire.
+seo_title: SEO cost in Edmonton 2026, published prices | KR8TIV
+meta_description: Published monthly SEO prices from Edmonton agencies, a survey of 439 SEOs, what the money should buy, and the questions Google says to ask before you hire.
 excerpt: Edmonton agencies publish monthly SEO prices between about $500 and $3,500. What that money should buy, how to tell if it is working, and the warning signs Google itself lists.
 publish_date: '2026-11-19'
 updated: '2026-11-19'

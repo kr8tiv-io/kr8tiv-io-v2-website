@@ -216,7 +216,7 @@ const orgSchema = {
   sameAs: [
     'https://github.com/kr8tiv-io',
     'https://www.linkedin.com/company/kr8tiv-agency',
-    'https://g.page/r/Cf3IkEeasCMiEBM'
+    'https://g.page/r/Cf3IkEeasCMiEBM/'
   ]
 };
 
@@ -247,7 +247,7 @@ const serviceSchema = {
   image: ogImageUrl,
   logo: { '@id': siteUrl + '/#logo' },
   telephone: '+1-780-915-5471',
-  hasMap: 'https://g.page/r/Cf3IkEeasCMiEBM',
+  hasMap: 'https://g.page/r/Cf3IkEeasCMiEBM/',
   email: 'kr8tiv@kr8tiv.io',
   /* Service-area business: no public street address, matching the
      Google Business Profile. City/region only. */
@@ -270,7 +270,7 @@ const serviceSchema = {
   sameAs: [
     'https://github.com/kr8tiv-io',
     'https://www.linkedin.com/company/kr8tiv-agency',
-    'https://g.page/r/Cf3IkEeasCMiEBM'
+    'https://g.page/r/Cf3IkEeasCMiEBM/'
   ],
   serviceType: [
     'Brand Identity Design',
@@ -365,7 +365,7 @@ const pageSchema = isArticle ? {
     name: 'Matt Haynes',
     url: siteUrl + '/about/',
     jobTitle: 'Founder & Creative Director',
-    sameAs: ['https://www.linkedin.com/in/matthaynes88/']
+    sameAs: ['https://www.linkedin.com/in/matthaynes88']
   },
   publisher: {
     '@type': 'Organization',
@@ -475,7 +475,7 @@ const personSchema = {
     { '@id': 'https://kr8tiv.ai/#organization' }
   ],
   sameAs: [
-    'https://www.linkedin.com/in/matthaynes88/',
+    'https://www.linkedin.com/in/matthaynes88',
     'https://github.com/Matt-Aurora-Ventures'
   ]
 };
@@ -548,7 +548,7 @@ const robots = noIndex
 <meta property="og:image:height" content={isArticle ? '720' : '630'} />
 {article?.publishedTime && <meta property="article:published_time" content={isoDate(article.publishedTime)} />}
 {article?.publishedTime && <meta property="article:modified_time" content={isoDate(article.modifiedTime ?? article.publishedTime)} />}
-{article && <meta property="article:author" content="https://www.linkedin.com/in/matthaynes88/" />}
+{article && <meta property="article:author" content="https://www.linkedin.com/in/matthaynes88" />}
 {article?.section && <meta property="article:section" content={article.section} />}
 {article?.tags?.map((t) => <meta property="article:tag" content={t} />)}
 
