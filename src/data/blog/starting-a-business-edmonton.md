@@ -1,8 +1,8 @@
 ---
 slug: starting-a-business-edmonton
 title: Starting a business in Edmonton in 2026, step by step, with real fees
-seo_title: How to start a business in Edmonton 2026, steps and fees | KR8TIV
-meta_description: The order to do things in when starting a business in Edmonton, with 2026 licence fees, home-based permit costs, City processing times, and the name checks most people skip.
+seo_title: "Start a Business in Edmonton: 2026 Steps & Fees | KR8TIV"
+meta_description: "Exact checklist to start a business in Edmonton: 2026 City licence fees ($63 to $728), $145 home permits, Alberta name checks, $30k GST rule, and step order."
 excerpt: The order to do things in when you start a business in Edmonton, with the 2026 licence fees, home-based permit costs, City processing times, and the name checks that save a rebrand later.
 publish_date: '2026-11-19'
 updated: '2026-11-19'

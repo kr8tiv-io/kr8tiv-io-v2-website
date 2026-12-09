@@ -55,12 +55,17 @@ for rel in mirrors:
     assert "\u2014" not in src.read_text(encoding="utf-8"), f"em dash in {rel}"
     assert "\u2013" not in src.read_text(encoding="utf-8"), f"en dash in {rel}"
 
-# sitemap includes the additive machine-readable URLs
+# XML sitemap stays pure canonical HTML (no raw .md / .txt duplicates that
+# trigger "Crawled - currently not indexed" in Google Search Console), while
+# .htaccess marks .md mirrors noindex,follow for search engines.
 sm = ET.parse(dist / "sitemap-0.xml")
 urls = {n.text for n in sm.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
 for rel in ["llms.txt", "llms-full.txt", *mirrors]:
-    want = "https://kr8tiv.io/" + rel
-    assert want in urls, f"sitemap missing {want}"
+    unwanted = "https://kr8tiv.io/" + rel
+    assert unwanted not in urls, f"non-HTML file leaked into XML sitemap: {unwanted}"
+
+htaccess = (dist / ".htaccess").read_text(encoding="utf-8")
+assert 'X-Robots-Tag "noindex, follow"' in htaccess, "missing X-Robots-Tag on .md mirrors in .htaccess"
 
 # Existing HTML routes still present
 for path in [
@@ -74,6 +79,15 @@ for path in [
     "https://kr8tiv.io/blog/",
 ]:
     assert path in urls, path
+
+# No X / Twitter @kr8tivai handles or profile links anywhere in built output
+forbidden_x = re.compile(r"(@kr8tivai|(?:x|twitter)\.com/kr8tiv|twitter:(?:site|creator))", re.I)
+for ext in ("*.html", "*.md", "*.txt", "*.xml"):
+    for f in dist.rglob(ext):
+        body = f.read_text(encoding="utf-8", errors="replace")
+        m = forbidden_x.search(body)
+        if m:
+            raise SystemExit(f"forbidden X/Twitter reference '{m.group(0)}' in {f.relative_to(dist)}")
 
 # No AggregateRating introduced
 for html in dist.rglob("*.html"):

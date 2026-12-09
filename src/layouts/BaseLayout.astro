@@ -92,13 +92,18 @@ const {
   <link rel="apple-touch-icon" href="/kr8tiv-assets/cropped-Design-24-32x32.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
 
-  <!-- Speculation Rules: prerender high-intent buyer routes on hover/moderate
-       intent so /work/, /services/, /process/, and /start/ open instantly. -->
+  <!-- Speculation Rules: prefetch HTML on hover (zero WebGL/video cost) and
+       only spin up a full prerender on pointerdown (conservative eagerness). -->
   <script type="speculationrules" is:inline set:html={JSON.stringify({
-    prerender: [{
+    prefetch: [{
       source: 'list',
       urls: ['/work/', '/services/', '/process/', '/start/', '/about/'],
       eagerness: 'moderate'
+    }],
+    prerender: [{
+      source: 'list',
+      urls: ['/work/', '/services/', '/process/', '/start/', '/about/'],
+      eagerness: 'conservative'
     }]
   })}></script>
 

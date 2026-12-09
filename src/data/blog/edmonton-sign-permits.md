@@ -1,8 +1,8 @@
 ---
 slug: edmonton-sign-permits
 title: Do you need a sign permit in Edmonton? Fees, exemptions and timelines for 2026
-seo_title: Edmonton sign permit guide 2026, fees and exemptions | KR8TIV
-meta_description: Which Edmonton signs need a permit, which are exempt, what the City charges in 2026, how long approval takes, and the storefront grants that can pay for half.
+seo_title: "Edmonton Sign Permits: 2026 Fees, Rules & Grants | KR8TIV"
+meta_description: "Which Edmonton signs are exempt (Bylaw 7.120), 2026 permit fees ($195 fascia, $415 freestanding), 5-day City turnaround, and 50% storefront sign grants."
 excerpt: Most business signs in Edmonton need a City permit. Here is what is exempt, what each permit costs in 2026, how long the City is taking, and the grants that can cover part of the bill.
 publish_date: '2026-11-19'
 updated: '2026-11-19'

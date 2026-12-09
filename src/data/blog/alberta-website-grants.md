@@ -1,8 +1,8 @@
 ---
 slug: alberta-website-grants
 title: Are there grants for a small business website in Alberta? An honest 2026 check
-seo_title: Alberta small business website grants in 2026, what is open | KR8TIV
-meta_description: Which grants for websites and digital work are open to Alberta small businesses in November 2026, which have closed, and the programs that can still cover part of the cost.
+seo_title: "Alberta Small Business Website Grants (2026 Check) | KR8TIV"
+meta_description: "CDAP and Digital Traction are closed. See which Alberta and Edmonton grants are actually open in late 2026 ($5,000 training and 50% storefront matching)."
 excerpt: CDAP is gone and Alberta Digital Traction has closed. What is actually open to Alberta and Edmonton small businesses in 2026, and what each program will and will not pay for.
 publish_date: '2026-11-19'
 updated: '2026-11-19'

@@ -308,14 +308,32 @@ const secondaryExt = secondaryHref?.startsWith('http') ? { target: '_blank', rel
   });
 
   if (louds.length > 0 && !isPhoneClassTouch()) {
-    import('@lib/boxStar').then(({ initBoxStar }) => {
-      louds.forEach((box) => {
+    const pending = new Set<HTMLElement>(louds);
+    let modPromise: Promise<typeof import('@lib/boxStar')> | null = null;
+    const mountBox = (box: HTMLElement) => {
+      if (!pending.delete(box)) return;
+      modPromise ??= import('@lib/boxStar');
+      modPromise.then(({ initBoxStar }) => {
         try {
           initBoxStar(box, boxStarOptions);
         } catch (err) {
           console.error('[KR8·loud-cta] boxStar init failed:', err);
         }
-      });
-    }).catch((err) => console.error('[KR8·loud-cta] boxStar import failed:', err));
+      }).catch((err) => console.error('[KR8·loud-cta] boxStar import failed:', err));
+    };
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            io.unobserve(entry.target);
+            mountBox(entry.target as HTMLElement);
+          }
+        });
+      }, { rootMargin: '800px 0px' });
+      louds.forEach((box) => io.observe(box));
+    } else {
+      louds.forEach(mountBox);
+    }
   }
 </script>

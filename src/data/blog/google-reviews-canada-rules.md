@@ -1,8 +1,8 @@
 ---
 slug: google-reviews-canada-rules
 title: How to get more Google reviews in Canada without breaking the rules
-seo_title: How to get Google reviews legally in Canada (2026) | KR8TIV
-meta_description: What Google allows when you ask for reviews, what the Competition Bureau says about staff reviews, and how CASL applies to review request emails and texts. Scripts included.
+seo_title: "How to Get Google Reviews Legally in Canada (2026) | KR8TIV"
+meta_description: "Google bans incentives and gating, Competition Bureau flags staff reviews, and CASL covers texts and emails. Copy-paste compliant scripts for businesses."
 excerpt: Google bans incentives and review gating, the Competition Bureau warns about staff reviews, and CASL covers the emails and texts you send. How Edmonton businesses can ask for reviews properly.
 publish_date: '2026-11-19'
 updated: '2026-11-19'

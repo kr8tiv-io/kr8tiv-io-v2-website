@@ -74,7 +74,7 @@ export function safePlay(v: HTMLVideoElement): void {
 }
 
 export function initLazyVideos(): void {
-  const videos = document.querySelectorAll<HTMLVideoElement>('video[preload="none"]:not([data-interlude-video])');
+  const videos = document.querySelectorAll<HTMLVideoElement>('video[preload="none"]:not([data-interlude-video]):not([data-hero-video]):not([data-obelisk-video])');
   if (!videos.length || !('IntersectionObserver' in window)) {
     // Fallback: just play them all (unless motion is off).
     videos.forEach((v) => { if (!holdOnPoster(v)) safePlay(v); });

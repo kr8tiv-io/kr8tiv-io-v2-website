@@ -6,12 +6,10 @@
  */
 ---
 <section class="doctrine" id="doctrine">
-  <!-- preload="metadata" — obelisk is scroll-scrubbed via currentTime
-       (see lib/obelisk.ts), so we need duration + first-frame poster
-       on load, but NOT the full byte stream. As the user scrolls and
-       JS pokes currentTime, the browser ranges into the file on demand.
-       Cuts ~3 MB off the initial load vs preload="auto". -->
-  <video class="obelisk-vid" id="obelisk-vid" muted playsinline preload="metadata" poster="/kr8tiv-assets/posters/oblisk-kr8tiv.webp" aria-hidden="true">
+  <!-- preload="none" on cold boot so oblisk-kr8tiv.mp4 never contends
+       with the hero splash; IntersectionObserver flips to metadata and
+       attaches the ScrollTrigger scrub 1200px before Doctrine enters view. -->
+  <video class="obelisk-vid" id="obelisk-vid" data-obelisk-video muted playsinline preload="none" poster="/kr8tiv-assets/posters/oblisk-kr8tiv.webp" aria-hidden="true">
     <source src="/kr8tiv-assets/oblisk-kr8tiv.mp4?v=2" type="video/mp4" />
   </video>
   <div class="wrap">
@@ -52,8 +50,30 @@
   import { isPhoneClassTouch } from '@lib/devicePolicy';
 
   if (!isPhoneClassTouch()) {
-    import('@lib/obelisk')
-      .then(({ initObelisk }) => initObelisk())
-      .catch((err) => console.error('[KR8·doctrine] obelisk import failed:', err));
+    const section = document.getElementById('doctrine');
+    const vid = document.getElementById('obelisk-vid') as HTMLVideoElement | null;
+    let booted = false;
+    const bootObelisk = () => {
+      if (booted) return;
+      booted = true;
+      if (vid && vid.preload === 'none') {
+        vid.preload = 'metadata';
+        vid.load();
+      }
+      import('@lib/obelisk')
+        .then(({ initObelisk }) => initObelisk())
+        .catch((err) => console.error('[KR8·doctrine] obelisk import failed:', err));
+    };
+    if (section && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          io.disconnect();
+          bootObelisk();
+        }
+      }, { rootMargin: '1200px 0px' });
+      io.observe(section);
+    } else {
+      bootObelisk();
+    }
   }
 </script>

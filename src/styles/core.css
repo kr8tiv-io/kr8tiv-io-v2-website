@@ -486,17 +486,19 @@ pre.astro-code .line {
 .serif { font-family: 'Instrument Serif', serif; }
 .mono { font-family: 'JetBrains Mono', monospace; }
 
-/* === Chapter label === */
+/* === Chapter heading wrapper + label === */
+.chapter-heading { margin: 0; font-weight: 400; }
 .chapter-label {
   display: flex; align-items: center; gap: 14px;
-  font-family: 'JetBrains Mono', monospace; font-size: 10px;
+  font-family: 'JetBrains Mono', monospace; font-size: 10px; line-height: 1.5;
   letter-spacing: .3em; text-transform: uppercase; color: var(--ink-muted);
-  margin-bottom: 32px;
+  margin-bottom: 32px; font-weight: 400;
 }
-.chapter-label .b { width: 46px; height: 1px; background: var(--accent); }
+.chapter-label .b { width: 46px; height: 1px; background: var(--accent); flex-shrink: 0; }
 
 /* === Chapter title === */
 .chapter-title {
+  display: block;
   font-family: 'Instrument Serif', serif;
   font-size: clamp(44px, 6.5vw, 120px);
   line-height: .96; letter-spacing: -.028em;

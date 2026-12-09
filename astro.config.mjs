@@ -48,30 +48,11 @@ export default defineConfig({
     sitemap({
       changefreq: 'weekly',
       priority: 0.8,
-      // Additive: machine-readable files that are not Astro routes.
-      customPages: [
-        'https://kr8tiv.io/llms.txt',
-        'https://kr8tiv.io/llms-full.txt',
-        'https://kr8tiv.io/index.md',
-        'https://kr8tiv.io/about.md',
-        'https://kr8tiv.io/services.md',
-        'https://kr8tiv.io/services/web-design-edmonton.md',
-        'https://kr8tiv.io/services/branding.md',
-        'https://kr8tiv.io/services/print-signage-design.md',
-        'https://kr8tiv.io/services/app-design-edmonton.md',
-        'https://kr8tiv.io/services/ecommerce-website-edmonton.md',
-        'https://kr8tiv.io/services/ads-acquisition-edmonton.md',
-        'https://kr8tiv.io/services/motion-3d-edmonton.md',
-        'https://kr8tiv.io/services/packaging-design-edmonton.md',
-        'https://kr8tiv.io/services/studio-av-production-edmonton.md',
-        'https://kr8tiv.io/services/ux-ui-design-edmonton.md',
-        'https://kr8tiv.io/services/video-editing-edmonton.md',
-        'https://kr8tiv.io/start.md',
-        'https://kr8tiv.io/process.md',
-        'https://kr8tiv.io/work.md',
-        'https://kr8tiv.io/blog.md'
-      ],
-      // Keep /menu-lab/ out of the sitemap (internal preview only).
+      // Machine-readable .md mirrors + llms*.txt stay out of XML sitemaps:
+      // AI crawlers discover them via robots.txt + <link rel="alternate" type="text/markdown">,
+      // whereas submitting raw text duplicates in sitemap-0.xml caused 19
+      // "Crawled - currently not indexed" exclusions in Google Search Console.
+      // Keep /menu-lab/ and /404 out of the sitemap.
       filter: (page) => !page.includes('/404') && !page.includes('/menu-lab') && !draftBlogSlugs.some((s) => page.includes('/blog/' + s + '/')),
       // Higher priority for the homepage; lower for utility pages.
       serialize(item) {
@@ -101,6 +82,15 @@ export default defineConfig({
   },
   vite: {
     build: {
+      // Prevent Vite from injecting <link rel="modulepreload"> in <head> for
+      // heavy 3D / idle-deferred visual chunks so initial boot stays fast.
+      modulePreload: {
+        resolveDependencies(_filename, deps) {
+          return deps.filter(
+            (dep) => !/(three|prismGL|boxStar|auroraField|obelisk|ScrollTrigger|kineticType|asciiDither|cursorTrail)/i.test(dep)
+          );
+        }
+      },
       // Split Three.js + GSAP into their own chunks so the tiny pages
       // (contact, foot) don't pull a 200kB WebGL bundle they don't need.
       rollupOptions: {

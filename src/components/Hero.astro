@@ -9,12 +9,12 @@ import { KR8TIV_LOGO_D } from '@lib/content';
 <section class="hero hero-reveal" id="hero" data-nav-state="hero">
   <div class="reveal-sticky">
     <div class="hero-bg">
-      <!-- preload="metadata" not "auto" — fetching the full forest
-           video upfront on mobile (~MBs) compounds the GPU memory
-           pressure that was crashing iPhone Safari. Metadata is
-           enough to start playback; the rest streams as needed. -->
-      <video autoplay muted loop playsinline preload="metadata" poster="/kr8tiv-assets/posters/3-4.webp">
+      <!-- Deferred via preload="none" + post-DOMContentLoaded kick so the
+           video stream never starves critical ES modules on initial load;
+           posters/3-4.webp (preloaded as LCP) + CSS prism bars paint frame 1. -->
+      <video data-hero-video muted loop playsinline preload="none" poster="/kr8tiv-assets/posters/3-4.webp">
         <source src="/kr8tiv-assets/3-4-mobile.mp4" type="video/mp4" media="(max-width: 900px)" />
+        <source src="/kr8tiv-assets/3-4.webm?v=1" type="video/webm" />
         <source src="/kr8tiv-assets/3-4.mp4?v=2" type="video/mp4" />
       </video>
     </div>
@@ -185,20 +185,8 @@ import { KR8TIV_LOGO_D } from '@lib/content';
   // GL is bright or dim. The CSS in `prism-gl-active` mode dims the
   // bars ~25% so the two layers don't read as a single oversaturated
   // wall — they read as glass refraction over a rainbow source.
-  if (!isPhoneClassTouch()) {
-    import('@lib/prismGL').then(({ initPrismGL }) => {
-      try {
-        const gl = initPrismGL('#prism-webgl');
-        if (isDev) console.log('%c[KR8·hero] prismGL init ' + (gl ? 'OK (WebGL)' : 'BAILED'), cap);
-      } catch (err) {
-        console.error('[KR8·hero] prismGL init FAILED:', err);
-      }
-    }).catch((err) => console.error('[KR8·hero] prismGL import FAILED:', err));
-  } else if (isDev) {
-    console.log('%c[KR8·hero] prismGL skipped on phone-class touch device', cap);
-  }
-  // Always run the CSS bar animation — co-exists with WebGL when
-  // present, carries the splash alone when not.
+  // Always run the CSS bar animation immediately so frame 1 is alive
+  // before Three.js / hero video bytes even start streaming.
   try {
     initPrism();
     if (isDev) console.log('%c[KR8·hero] CSS prism bars init OK', cap);
@@ -206,34 +194,56 @@ import { KR8TIV_LOGO_D } from '@lib/content';
     console.error('[KR8·hero] CSS prism init FAILED:', err);
   }
 
-  // Belt-and-braces: force-kick the hero-bg video even though the
-  // element already has `autoplay muted playsinline`. Some browser /
-  // dev-server combinations (Firefox + Astro HMR in particular) keep
-  // the video in a paused state after a hot-module-reload even though
-  // the attribute is present in the DOM. Calling play() explicitly
-  // after DOMContentLoaded handles that case.
-  const heroVid = document.querySelector<HTMLVideoElement>('.reveal-sticky > .hero-bg video');
-  if (heroVid) {
-    heroVid.muted = true;
-    heroVid.playsInline = true;
-    // The hero loop is the single biggest piece of motion on the page,
-    // so the visible motion toggle has to reach it too — otherwise
-    // "motion off" leaves a full-bleed video running behind the
-    // wordmark. lazyVideo.ts owns every other video; the hero is
-    // preload="metadata" so it lives outside that observer.
-    const motionOff = () => document.documentElement.classList.contains('motion-off');
-    const kick = () => { if (!motionOff()) heroVid.play().catch(() => {}); };
-    kick();
-    // Second kick after a tick in case the first race'd metadata load.
-    heroVid.addEventListener('loadedmetadata', kick, { once: true });
-    // And a pointer-down fallback — any user interaction unblocks autoplay.
-    document.addEventListener('pointerdown', kick, { once: true });
-    new MutationObserver(() => {
-      if (motionOff()) {
-        heroVid.pause();
-        try { heroVid.currentTime = 0; } catch { /* not seekable yet */ }
-      } else { kick(); }
-    }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  // Defer hero video stream + Three.js prismGL shader until right after
+  // DOMContentLoaded + first paint so critical JS modules finish in <1s
+  // instead of competing with multi-MB media over HTTP/3.
+  const bootHeroMedia = () => {
+    const heroVid = document.querySelector<HTMLVideoElement>('.reveal-sticky > .hero-bg video');
+    if (heroVid) {
+      heroVid.muted = true;
+      heroVid.playsInline = true;
+      const motionOff = () => document.documentElement.classList.contains('motion-off');
+      let loaded = false;
+      const ensureLoaded = () => {
+        if (loaded) return;
+        loaded = true;
+        heroVid.preload = 'metadata';
+        heroVid.load();
+      };
+      const kick = () => {
+        if (motionOff()) return;
+        ensureLoaded();
+        heroVid.play().catch(() => {});
+      };
+      kick();
+      heroVid.addEventListener('loadedmetadata', kick, { once: true });
+      document.addEventListener('pointerdown', kick, { once: true });
+      new MutationObserver(() => {
+        if (motionOff()) {
+          heroVid.pause();
+          try { heroVid.currentTime = 0; } catch { /* not seekable yet */ }
+        } else { kick(); }
+      }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    }
+
+    if (!isPhoneClassTouch()) {
+      import('@lib/prismGL').then(({ initPrismGL }) => {
+        try {
+          const gl = initPrismGL('#prism-webgl');
+          if (isDev) console.log('%c[KR8·hero] prismGL init ' + (gl ? 'OK (WebGL)' : 'BAILED'), cap);
+        } catch (err) {
+          console.error('[KR8·hero] prismGL init FAILED:', err);
+        }
+      }).catch((err) => console.error('[KR8·hero] prismGL import FAILED:', err));
+    } else if (isDev) {
+      console.log('%c[KR8·hero] prismGL skipped on phone-class touch device', cap);
+    }
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => requestAnimationFrame(bootHeroMedia), { once: true });
+  } else {
+    requestAnimationFrame(bootHeroMedia);
   }
 
   // Logo + kanji hover glow zones

@@ -250,7 +250,7 @@
   .doctrine .doctrine-head { margin-bottom: 28px; }
   .doctrine .doctrine-head > p { margin-top: 14px; font-size: 14px; line-height: 1.45; }
   .chapter-label { margin-bottom: 10px; font-size: 10px; }
-  .chapter-title, .doctrine h2 {
+  .chapter-title, .doctrine h2:not(.chapter-heading) {
     font-size: clamp(40px, 10vw, 72px) !important;
     line-height: .9;
     margin: 0;
@@ -325,7 +325,7 @@
   /* === Work === */
   .work { padding: 100px 0; }
   .work-head { flex-direction: column; gap: 20px; padding: 0 24px 60px; align-items: flex-start; }
-  .work-head h2 { font-size: clamp(40px, 10vw, 72px) !important; }
+  .work-head .chapter-title, .work-head h2:not(.chapter-heading) { font-size: clamp(40px, 10vw, 72px) !important; }
   .work-head p { font-size: 14px; max-width: 100% !important; }
   .work-grid { padding: 0 24px; gap: 24px; }
   .work-card .meta { padding: 20px; }
@@ -602,7 +602,7 @@
    ===================================================================== */
 @media (max-width: 720px), (pointer: coarse) and (max-width: 900px) {
   .services-intro { padding: 60px 24px 40px; }
-  .services-intro h2 { font-size: clamp(40px, 10vw, 68px) !important; }
+  .services-intro .chapter-title, .services-intro h2:not(.chapter-heading) { font-size: clamp(40px, 10vw, 68px) !important; }
   .services-intro p { font-size: 13px; }
   .services-pin { height: 100vh; height: 100svh; overflow: hidden; }
   /* Phones: every panel is the same full-height column. Copy is pinned to
