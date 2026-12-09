@@ -17,7 +17,7 @@ tags:
 - Edmonton
 - Alberta
 - Branding
-hero_alt: Blank tri-fold brochure, rack card, business cards and a kraft envelope on a dark table with a glass prism
+hero_alt: Blank tri-fold brochure, rack card, business cards and a kraft envelope floating above a glowing neon ring platform, with a glass prism and pink and violet rim light
 hero_poster: /kr8tiv-assets/blog/marketing-collateral-small-business-poster.webp
 hero_video: ''
 related_slugs:

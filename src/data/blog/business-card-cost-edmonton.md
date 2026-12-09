@@ -17,7 +17,7 @@ tags:
 - Alberta
 - Canada
 - Small business
-hero_alt: Stack of blank ivory business cards beside paper swatches and a brass caliper on a dark desk, crossed by a thin band of prism light
+hero_alt: Fanned stack of blank ivory and black business cards standing on a glowing neon ring platform, beside a glass prism casting a rainbow streak, on a black background with violet glow
 hero_poster: /kr8tiv-assets/blog/business-card-cost-edmonton-poster.webp
 hero_video: ''
 related_slugs:
@@ -60,7 +60,7 @@ Compare one spec. The size is 3.5 by 2 inches, about 14 pt, both sides. On that 
 
 Rayacom prints in Edmonton. Printfast prints in Toronto and ships in Canada. Branding Centres dated its index 1 December 2026, before HST, for Etobicoke pickup. Alberta Printers at $39 names no stock, so it cannot sit beside the $36 card. [Create Future](https://createfuture.ca/same-day-business-cards/) showed no public same-day price, and [Canada Post](https://www.canadapost-postescanada.ca/cpc/en/support/articles/business-reply-mail-labels-envelopes-and-cards/domestic-brm-envelopes-and-cards.page) lists Business Reply Mail, not this card.
 
-<figure><img src="/kr8tiv-assets/blog/business-card-cost-edmonton-stocks.webp" srcset="/kr8tiv-assets/blog/business-card-cost-edmonton-stocks-768.webp 768w, /kr8tiv-assets/blog/business-card-cost-edmonton-stocks.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" alt="Three stacks of blank business cards in different thicknesses beside a brass corner-rounder punch" width="1280" height="720" loading="lazy"><figcaption>Thin, ordinary and thick. The thick stack costs more and survives a winter wallet.</figcaption></figure>
+<figure><img src="/kr8tiv-assets/blog/business-card-cost-edmonton-stocks.webp" srcset="/kr8tiv-assets/blog/business-card-cost-edmonton-stocks-768.webp 768w, /kr8tiv-assets/blog/business-card-cost-edmonton-stocks.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" alt="Three stacks of blank business cards in different thicknesses beside a brass corner-rounder punch on a glowing neon ring platform" width="1280" height="720" loading="lazy"><figcaption>Thin, ordinary and thick. The thick stack costs more and survives a winter wallet.</figcaption></figure>
 
 Quantity is the false bargain. Rayacom is $28 for 100 double-sided 14 pt cards and $36 for 250, so 150 more cards cost $8. Printfast is $27.72, $34.65, $48.51 and $69.30 at 100, 250, 500 and 1,000. A wrong number on the big pack is another invoice, so buy small while the phone can still change. For a new company, what to lock first is in [starting a business in Edmonton](/blog/starting-a-business-edmonton/).
 
@@ -86,7 +86,7 @@ Rayacom sells speed with the sheet. The [16 pt gloss cover](https://www.rayacom.
 
 The card I designed for Ramzi Adam at PrimeTime Contractors is the heavy end: 3.5 by 2 inches, rounded corners, 32 pt or heavier, soft-touch both sides, silver foil on the back. A printer runs it. No public print price exists, so none is invented here. The case is the [PrimeTime Contractors card](/work/primetime-contractors-card/). Match the folder and the sign to the same colour, covered in [marketing collateral for a small business](/blog/marketing-collateral-small-business/).
 
-<figure><img src="/kr8tiv-assets/blog/business-card-cost-edmonton-proof.webp" srcset="/kr8tiv-assets/blog/business-card-cost-edmonton-proof-768.webp 768w, /kr8tiv-assets/blog/business-card-cost-edmonton-proof.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" alt="A blank business card proof with crop marks on a cream sheet beside a brass loupe" width="1280" height="720" loading="lazy"><figcaption>Proof it at full size. A phone screen forgives sins a printer will not.</figcaption></figure>
+<figure><img src="/kr8tiv-assets/blog/business-card-cost-edmonton-proof.webp" srcset="/kr8tiv-assets/blog/business-card-cost-edmonton-proof-768.webp 768w, /kr8tiv-assets/blog/business-card-cost-edmonton-proof.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" alt="A blank business card proof with crop marks on a cream sheet beside a brass loupe, on a glowing neon ring platform" width="1280" height="720" loading="lazy"><figcaption>Proof it at full size. A phone screen forgives sins a printer will not.</figcaption></figure>
 
 ## How much does business card design cost?
 

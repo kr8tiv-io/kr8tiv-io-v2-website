@@ -17,7 +17,7 @@ tags:
 - Canada
 - Small business
 - Hiring
-hero_alt: Pencil website wireframe on ivory paper with a brass pen, an old brass key and a glass prism on a dark desk
+hero_alt: Pencil website wireframe on ivory paper with a brass pen, an old brass key and a glass prism, floating over a glowing neon ring platform in violet and pink light
 hero_poster: /kr8tiv-assets/blog/choosing-website-designer-edmonton-poster.webp
 hero_video: ''
 related_slugs:

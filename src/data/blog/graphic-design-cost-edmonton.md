@@ -16,7 +16,7 @@ tags:
 - Edmonton
 - Alberta
 - Small business
-hero_alt: Open sketchbook of pencil logo shapes beside a fan of colour swatches and a brass pencil, crossed by prism light
+hero_alt: Open sketchbook of clean pencil logo shapes beside a fan of colour swatches and a brass pencil, floating over a glowing neon ring platform in violet and pink light
 hero_poster: /kr8tiv-assets/blog/graphic-design-cost-edmonton-poster.webp
 hero_video: ''
 related_slugs:

@@ -16,7 +16,7 @@ tags:
 - Alberta
 - Canada
 - Small business
-hero_alt: Blank paper cards cut to square, portrait and story shapes beside a phone lying face down and a glass prism
+hero_alt: Three blank cards in square, portrait and story shapes with glowing neon edges floating above a neon ring platform, a phone lying face down and a brass weight below
 hero_poster: /kr8tiv-assets/blog/social-media-agency-cost-edmonton-poster.webp
 hero_video: ''
 related_slugs:
@@ -46,7 +46,7 @@ The retainer is the plan, the captions, the posts and, on some packages, the inb
 
 None of the pages below itemize a scheduler. Ask if that app is inside the fee or on your card. Ad spend goes to Meta or LinkedIn from an account in your name. I do not publish a price for running the accounts month after month.
 
-<figure><img src="/kr8tiv-assets/blog/social-media-agency-cost-edmonton-four-bills.webp" srcset="/kr8tiv-assets/blog/social-media-agency-cost-edmonton-four-bills-768.webp 768w, /kr8tiv-assets/blog/social-media-agency-cost-edmonton-four-bills.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" alt="Four blank paper slips in a row beside a smartphone lying face down" width="1280" height="720" loading="lazy"><figcaption>Four bills, not one: the retainer, the content, the tools and the ad spend.</figcaption></figure>
+<figure><img src="/kr8tiv-assets/blog/social-media-agency-cost-edmonton-four-bills.webp" srcset="/kr8tiv-assets/blog/social-media-agency-cost-edmonton-four-bills-768.webp 768w, /kr8tiv-assets/blog/social-media-agency-cost-edmonton-four-bills.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" alt="Four blank paper slips standing in a row beside a smartphone, on a glowing neon ring platform" width="1280" height="720" loading="lazy"><figcaption>Four bills, not one: the retainer, the content, the tools and the ad spend.</figcaption></figure>
 
 ## How much do Canadian firms publish for each tier?
 
