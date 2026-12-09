@@ -5,7 +5,9 @@
 # for every bot.
 #
 # A named User-agent group does not inherit User-agent: *.
-# Bots are not listed one by one, so they fall through to the
+# Bots are not listed one by one (Googlebot, Bingbot, Applebot,
+# Applebot-Extended, OAI-SearchBot, GPTBot, PerplexityBot,
+# ClaudeBot and Google-Extended included), so they fall through to the
 # catch-all below and still cannot enter /admin/ or /api/.
 #
 # Google-Extended does not control Google Search or AI Overviews.
@@ -18,7 +20,6 @@ Disallow: /admin/
 Disallow: /api/
 
 Sitemap: https://kr8tiv.io/sitemap-index.xml
-Sitemap: https://kr8tiv.io/sitemap-0.xml
 
 # Machine-readable layer, same facts as the HTML pages:
 # https://kr8tiv.io/llms.txt

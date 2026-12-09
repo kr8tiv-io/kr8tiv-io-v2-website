@@ -150,7 +150,9 @@ A short readable domain can support recall. A QR code can be useful on a surface
 
 Compare materials and construction after the message and placement are clear. Ask the fabricator to specify the actual product, finish, mounting and exposure suitability rather than quoting an unexplained “premium” option.
 
-A flat panel, dimensional letters and illuminated channel letters are not merely price levels. They change how the identity occupies the building and appears after dark. A window graphic and a projecting sign also serve different viewing directions.
+A flat panel, dimensional letters and illuminated channel letters are not merely price levels. They change how the identity occupies the building and appears after dark. A window graphic and a projecting sign also serve different viewing directions. A work truck is a sign that moves, and the same reading-distance rules apply; [vehicle wrap design that reads on the road](/blog/ai-vehicle-wrap-design-edmonton/) covers it.
+
+If the sign is part of a wider push, plan it with your [local advertising in Edmonton](/blog/local-advertising-edmonton-alberta/) so the street, the screen and the ad all say the same thing.
 
 Request maintenance information with the quote. Ask how damaged components are replaced, how the sign is cleaned and what access equipment would be needed for repair. A difficult service location can affect the real cost of keeping the sign presentable.
 

@@ -152,6 +152,8 @@ Check the following together:
 - The owner knows which account receives enquiries and how to update the page.
 - Approved original content and assets remain backed up.
 
+If the site works but nobody arrives, the fix is traffic, not a rebuild. [Local advertising in Edmonton](/blog/local-advertising-edmonton-alberta/) covers budgets and targeting, and [logo or brand](/blog/logo-vs-brand-small-business/) covers the case where visitors arrive and do not recognise you.
+
 Record a pass, a specific fault or a question requiring an owner decision. “Make it better” is not a test result. “The form accepts a submission but nobody receives it” identifies a release blocker.
 
 Use the same task after launch. If the final domain introduces a form or booking problem, a beautiful staging review does not cancel it. Ask about [existing-site improvements](https://kr8tiv.io/services/web-design-edmonton/) when a focused repair can solve the problem without a rebuild.

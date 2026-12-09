@@ -73,7 +73,7 @@ import { SERVICES, vv, videoPoster, disciplineLoop } from '@lib/content';
                   <picture class="svc-poster">
                     <source type="image/avif" srcset={disciplineLoop(s.obj).avifSet} sizes="(max-width: 720px) 128vw, 34vw" />
                     <source type="image/webp" srcset={disciplineLoop(s.obj).webpSet} sizes="(max-width: 720px) 128vw, 34vw" />
-                    <img src={disciplineLoop(s.obj).poster} width="640" height="640" alt=""
+                    <img src={disciplineLoop(s.obj).poster} width="640" height="640" alt={`${s.t} emblem, a 3D ${s.obj} in obsidian, glass and gold`}
                       loading={idx === 0 ? 'eager' : 'lazy'} decoding="async" />
                   </picture>
                   <video class="svc-obj" muted loop playsinline preload="none" data-rm-poster

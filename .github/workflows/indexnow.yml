@@ -1,0 +1,38 @@
+name: IndexNow ping after deploy
+
+# Runs only after "Deploy KR8TIV to Hostinger" finishes successfully on main.
+# It does not build or deploy anything. It tells IndexNow engines (Bing and partners)
+# which public pages changed in the deployed commit.
+on:
+  workflow_run:
+    workflows: ['Deploy KR8TIV to Hostinger']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      range:
+        description: 'Git range to scan, for example HEAD~3..HEAD'
+        required: false
+        default: 'HEAD^1..HEAD'
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 20
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wait for the CDN to serve the new pages
+        run: sleep 60
+      - name: Ping IndexNow
+        run: node scripts/indexnow.mjs --git "${{ github.event.inputs.range || 'HEAD^1..HEAD' }}"

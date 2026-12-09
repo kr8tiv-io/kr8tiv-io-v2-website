@@ -140,7 +140,7 @@ I cover what the money is and is not good for in the [Alberta website and storef
 5. If a grant fits, apply for it before anything is ordered.
 6. Apply for the permit when the design is approved. Book fabrication around the permit, not the other way round.
 
-The design side of this, including how to make a sign readable from a moving car on Gateway Boulevard, is in [storefront sign design in Edmonton](/blog/storefront-sign-design-edmonton/) and [signage that attracts customers](/blog/signage-that-attracts-customers-edmonton/).
+The design side of this, including how to make a sign readable from a moving car on Gateway Boulevard, is in [storefront sign design in Edmonton](/blog/storefront-sign-design-edmonton/) and [signage that attracts customers](/blog/signage-that-attracts-customers-edmonton/). If the logo going on that sign is still a placeholder, sort out [logo or brand first](/blog/logo-vs-brand-small-business/) before you pay a fabricator to cut it in metal.
 
 This is a practical guide, not a ruling. The Development Officer decides, and bylaws change. Check the linked City pages before you submit.
 

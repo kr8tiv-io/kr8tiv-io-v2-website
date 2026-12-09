@@ -134,9 +134,9 @@ Ask about warranty coverage and exclusions, including who pays for access equipm
 
 Keep the identity consistent, but change the supporting information to match the customer’s task. One artwork file rarely works unchanged on every surface.
 
-For trades, vehicle graphics and jobsite signs can reinforce the same name, service, and contact route. A partial wrap or well-designed lettering may serve the brief without covering the entire vehicle. Check artwork against the exact vehicle model and avoid handles, seams, sensors, and restricted areas.
+For trades, vehicle graphics and jobsite signs can reinforce the same name, service, and contact route. A partial wrap or well-designed lettering may serve the brief without covering the entire vehicle. Check artwork against the exact vehicle model and avoid handles, seams, sensors, and restricted areas. The [vehicle wrap design guide](/blog/ai-vehicle-wrap-design-edmonton/) walks through those exact-vehicle checks.
 
-For restaurants, separate permanent identity from changing menus and promotions. Check how the entrance looks after dark and whether window graphics obscure information customers need.
+For restaurants, separate permanent identity from changing menus and promotions. Check how the entrance looks after dark and whether window graphics obscure information customers need. If the sign works and the trouble starts inside the door, read [how to plan a storefront layout](/blog/ai-storefront-layout-design-edmonton/) before you buy more fixtures.
 
 For clinics, prioritise arrival, unit identification, and clear wayfinding. Privacy needs and accessibility requirements deserve their own review. Decorative branding does not replace required building or safety signage.
 
