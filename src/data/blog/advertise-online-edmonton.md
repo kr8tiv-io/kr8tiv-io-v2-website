@@ -6,8 +6,8 @@ meta_description: "Where an Edmonton business can advertise online: Google, Meta
 excerpt: "Edmonton is one city, not the whole province. Here is where a local business can advertise online, who each place suits, and the mistake that burns the first week."
 publish_date: '2026-12-10'
 updated: '2026-12-10'
-draft: true
-status: draft
+draft: false
+status: published
 author: Matt Haynes
 category: Field notes
 tags:

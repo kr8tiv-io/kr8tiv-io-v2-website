@@ -6,8 +6,8 @@ meta_description: "How customers find a local business: Google, the map box, App
 excerpt: "Some businesses show up when a neighbour searches, and others never do. Here is how each door decides, plus a 30-minute check you can run today."
 publish_date: '2026-12-10'
 updated: '2026-12-10'
-draft: true
-status: draft
+draft: false
+status: published
 author: Matt Haynes
 category: Field notes
 tags:

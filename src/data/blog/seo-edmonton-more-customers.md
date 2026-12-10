@@ -6,8 +6,8 @@ meta_description: "A 90-day Edmonton SEO plan: pick buyer searches, finish your 
 excerpt: "Google does not send Edmonton customers because a business exists. Here is 90 days of work: the searches buyers use, the profile, one real page per service, and a call book."
 publish_date: '2026-12-10'
 updated: '2026-12-10'
-draft: true
-status: draft
+draft: false
+status: published
 author: Matt Haynes
 category: Field notes
 tags:

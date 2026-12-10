@@ -6,8 +6,8 @@ meta_description: "How to design a business card people keep: Canadian size, ble
 excerpt: "Most cards lose to a receipt in a coat pocket. Here is how to design one people keep, from the words on it to the paper in the hand."
 publish_date: '2026-12-10'
 updated: '2026-12-10'
-draft: true
-status: draft
+draft: false
+status: published
 author: Matt Haynes
 category: Field notes
 tags:

@@ -6,8 +6,8 @@ meta_description: "How to shoot business photos on a phone for your site, Google
 excerpt: "People decide with their eyes before they read your hours. Here is how to photograph your own business with a phone, so the pictures hold up on your website, on Google, and on social posts."
 publish_date: '2026-12-10'
 updated: '2026-12-10'
-draft: true
-status: draft
+draft: false
+status: published
 author: Matt Haynes
 category: Field notes
 tags:
