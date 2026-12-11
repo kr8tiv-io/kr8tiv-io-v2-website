@@ -47,7 +47,7 @@ const TREE: Record<string, Step> = {
     ]
   },
   human: {
-    msg: `Easiest thing is a 30-min call. <em>No pitch, no obligation</em>. Which works?`,
+    msg: `Easiest thing is a introductory call. <em>No pitch, no obligation</em>. Which works?`,
     options: [
       { label: 'Book a Calendly slot', goto: 'call' },
       { label: 'Email Matt directly', goto: 'email' }

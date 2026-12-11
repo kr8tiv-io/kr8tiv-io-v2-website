@@ -1,8 +1,8 @@
-# Start a Project: Free 30-Min Call | KR8TIV
+# Start a Project: Free Introductory Call | KR8TIV
 
 This is a plain-text version of https://kr8tiv.io/start/. The HTML page is the source of truth.
 
-Start a brand, web, sign, or marketing project with KR8TIV in Edmonton. Book a free 30-minute call or fill out the intake, which saves as you go.
+Start a brand, web, sign, or marketing project with KR8TIV in Edmonton. Book a free introductory call or fill out the intake, which saves as you go.
 
 There is no /contact/ page. Use this page, (780) 915-5471, or kr8tiv@kr8tiv.io.
 
@@ -12,7 +12,7 @@ The intake includes budget tiers for planning, including small $10 to $500 micro
 
 - Phone: (780) 915-5471 (+1-780-915-5471)
 - Email: kr8tiv@kr8tiv.io
-- Start a project or book a free 30-minute call: https://kr8tiv.io/start/
+- Start a project or book a free introductory call: https://kr8tiv.io/start/
 - Book a call: https://calendly.com/kr8tiv
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
 - LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88

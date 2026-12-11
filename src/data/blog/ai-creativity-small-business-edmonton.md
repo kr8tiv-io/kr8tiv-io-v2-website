@@ -203,4 +203,4 @@ Spend 45 minutes on one offer. Ask for twelve directions, score them against a p
 
 ## If you want a person in the room
 
-KR8TIV is a founder-led studio in Edmonton. I take about ten clients a year. A free 30-minute call is the start, and a lot of those calls end with a smaller plan than the one you walked in with. [Start a project or book the call](/start/), or ring (780) 915-5471. Bring the sentence you wrote in the first five minutes. If it is already good, I will tell you to go ship it.
+KR8TIV is a founder-led studio in Edmonton. I take about ten clients a year. A free introductory call is the start, and a lot of those calls end with a smaller plan than the one you walked in with. [Start a project or book the call](/start/), or ring (780) 915-5471. Bring the sentence you wrote in the first five minutes. If it is already good, I will tell you to go ship it.

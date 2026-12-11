@@ -98,7 +98,7 @@ The same system then carries into the physical world. A [storefront sign](/blog/
 
 ## How a KR8TIV branding project runs
 
-You start with the [intake on the start page](/start/), or a free 30-minute call with no obligation and no pitch. Then there is discovery: who you are, who you want to be, what you sell, who buys it and what makes you different.
+You start with the [intake on the start page](/start/), or a free introductory call with no obligation and no pitch. Then there is discovery: who you are, who you want to be, what you sell, who buys it and what makes you different.
 
 Next, I sketch two or three visual directions. Each one is a complete world, not a mood board, so you can see real options before you choose. You pick the one that feels true, and I build it out across the surfaces you need.
 
@@ -136,4 +136,4 @@ Logo and identity work starts from $500 CAD, a Brand Kit is $1,050 CAD and a Ful
 
 ## Ready for a brand that still looks like you with the logo covered?
 
-KR8TIV builds brand identities for businesses in Edmonton, across Alberta and Canada, and beyond. [Start a project or book a free 30-minute call](/start/), or ring Matt at (780) 915-5471. A logo gets you recognised. A brand gets you remembered.
+KR8TIV builds brand identities for businesses in Edmonton, across Alberta and Canada, and beyond. [Start a project or book a free introductory call](/start/), or ring Matt at (780) 915-5471. A logo gets you recognised. A brand gets you remembered.

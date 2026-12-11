@@ -10,7 +10,7 @@ Related monthly floors, published on https://kr8tiv.io/services/: Reviews Care $
 
 - Phone: (780) 915-5471 (+1-780-915-5471)
 - Email: kr8tiv@kr8tiv.io
-- Start a project or book a free 30-minute call: https://kr8tiv.io/start/
+- Start a project or book a free introductory call: https://kr8tiv.io/start/
 - Book a call: https://calendly.com/kr8tiv
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
 - LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88

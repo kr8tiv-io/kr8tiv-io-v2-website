@@ -186,7 +186,7 @@ KR8TIV is in Edmonton, founded in 2023, and works with businesses across Canada.
 
 ## Start an amazing website from $1,950
 
-A full website starts from $1,950 CAD and motion and 3D work starts from $750 CAD. Both are starting points, scope is agreed in writing before I build, and no GST is charged. The work is on the [Edmonton web design page](/services/web-design-edmonton/). If you want to see whether we fit, there is a free 30-minute call.
+A full website starts from $1,950 CAD and motion and 3D work starts from $750 CAD. Both are starting points, scope is agreed in writing before I build, and no GST is charged. The work is on the [Edmonton web design page](/services/web-design-edmonton/). If you want to see whether we fit, there is a free introductory call.
 
 [Start a project](/start/)
 

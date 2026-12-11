@@ -27,7 +27,7 @@ export interface Props {
 }
 
 const {
-  eyebrow = 'NO OBLIGATION · 30 MIN',
+  eyebrow = 'NO OBLIGATION',
   headline,
   sub,
   primaryHref = 'https://calendly.com/kr8tiv',
@@ -233,7 +233,7 @@ const secondaryExt = secondaryHref?.startsWith('http') ? { target: '_blank', rel
   /* --- Small iPhones (320-430) ---------------------------------
      Two problems, both from tracking that was tuned on a desktop:
 
-     · The eyebrow runs .36em. "NO OBLIGATION · 30 MIN" is ~250px at
+     · The eyebrow runs .36em. "NO OBLIGATION" is ~250px at
        that spacing, so on a 320px screen it wrapped and stranded
        "MIN" alone on line two — an orphan in a three-word label.
        Tightening the tracking gets it back on one line; capping the

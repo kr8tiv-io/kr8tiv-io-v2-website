@@ -38,7 +38,7 @@ See https://kr8tiv.io/work/. Published examples include the PrimeTime Contractor
 
 - Phone: (780) 915-5471 (+1-780-915-5471)
 - Email: kr8tiv@kr8tiv.io
-- Start a project or book a free 30-minute call: https://kr8tiv.io/start/
+- Start a project or book a free introductory call: https://kr8tiv.io/start/
 - Book a call: https://calendly.com/kr8tiv
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
 - LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88
@@ -68,7 +68,7 @@ The Edmonton studio designs brands, websites, signs, and marketing. Business AI 
 
 ### How do I start a project with KR8TIV?
 
-The easiest way is to book a 30-minute, no-obligation call at calendly.com/kr8tiv. If we're a fit, we move forward; if we're not, we'll point you somewhere that is. You can also fill out the full intake questionnaire at /start/ or email kr8tiv@kr8tiv.io directly.
+The easiest way is to book a free, no-obligation call at calendly.com/kr8tiv. If we're a fit, we move forward; if we're not, we'll point you somewhere that is. You can also fill out the full intake questionnaire at /start/ or email kr8tiv@kr8tiv.io directly.
 
 ### What does a KR8TIV project cost?
 

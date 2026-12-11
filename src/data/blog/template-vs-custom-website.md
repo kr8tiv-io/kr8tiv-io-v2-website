@@ -80,7 +80,7 @@ If you want to put numbers on it first, the [guide to when a custom website pays
 
 Custom does not mean complicated, and it does not mean flashy for its own sake. It means every choice on the page has a reason behind it.
 
-Here is how a KR8TIV project runs. You fill out an [intake that takes about eight minutes](/start/), or you book a free 30-minute call. Then I sketch three distinct directions instead of one "safe" option, so you can see the range before you pick. After that we work in structured rounds with clear feedback, and I build it. The whole flow is on the [process page](/process/).
+Here is how a KR8TIV project runs. You fill out an [intake that takes about eight minutes](/start/), or you book a free introductory call. Then I sketch three distinct directions instead of one "safe" option, so you can see the range before you pick. After that we work in structured rounds with clear feedback, and I build it. The whole flow is on the [process page](/process/).
 
 At the end, you own everything: the files, the source files, the style guide, and training on how to use it. Payments are split 40% at kickoff, 40% at draft delivery and 20% at final delivery. You talk to me, the person doing the work, every round. No account managers in the middle.
 
