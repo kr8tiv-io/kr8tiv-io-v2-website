@@ -12,7 +12,7 @@
   {
     "order": 2,
     "name": "2240 Speed Shop",
-    "url": "https://2240speedshop.com/",
+    "url": "/work/2240-speed-shop/",
     "category": "WEBSITE",
     "description": "Classic restoration and restomod web presence, with a bold automotive direction.",
     "poster": "/kr8tiv-assets/portfolio/2240speedshop-com-v20261126.webp",
@@ -22,7 +22,7 @@
   {
     "order": 3,
     "name": "Evolve Eco Blasting",
-    "url": "https://www.evolveecoblasting.com/",
+    "url": "/blog/evolve-eco-blasting-case-study/",
     "category": "WEBSITE",
     "description": "A surface-preparation website with a clear industrial identity.",
     "poster": "/kr8tiv-assets/portfolio/evolveecoblasting-com.webp",
@@ -32,7 +32,7 @@
   {
     "order": 4,
     "name": "EVOLVE Apparel",
-    "url": "https://evolveapparel.shop/",
+    "url": "/work/evolve-apparel/",
     "category": "OWN COMPANY / WEBSITE",
     "description": "Apparel for people who would rather be on a logging road than in a lookbook. Made-to-order hoodies, tees and caps, plus a Journal of researched Canadian trip guides. A KR8TIV company, and the shop arm of Evolve Eco Blasting.",
     "poster": "/kr8tiv-assets/portfolio/evolveapparel-shop-v20261126.webp",
@@ -42,9 +42,9 @@
   {
     "order": 5,
     "name": "Final Finish Epoxy",
-    "url": "https://www.finalfinishepoxy.ca/",
-    "category": "WEBSITE",
-    "description": "A polished flooring website, balancing material detail with clear service navigation.",
+    "url": "/work/final-finish-epoxy/",
+    "category": "STAGING / BRANDING + WEBSITE",
+    "description": "An Edmonton flooring brand system, business-card concepts and a staging site that puts the material front and centre.",
     "poster": "/kr8tiv-assets/portfolio/finalfinishepoxy-ca-v20261126.webp",
     "alt": "Final Finish Epoxy homepage hero, A better floor changes the whole space, with a metallic epoxy pour and Request a Quote",
     "video": null
@@ -62,7 +62,7 @@
   {
     "order": 7,
     "name": "PrimeTime Contractors",
-    "url": "https://primetime.contractors/",
+    "url": "/work/primetime-contractors/",
     "category": "WEBSITE",
     "description": "An industrial scaffolding website for an Alberta contractor.",
     "poster": "/kr8tiv-assets/portfolio/primetime-contractors-v20261126.webp",
@@ -82,7 +82,7 @@
   {
     "order": 9,
     "name": "Aurora Ventures",
-    "url": "https://auroraventures.agency/",
+    "url": "/work/aurora-ventures/",
     "category": "OWN COMPANY / WEBSITE",
     "description": "A studio venture web presence.",
     "poster": "/kr8tiv-assets/portfolio/auroraventures-agency-v20261126.webp",
@@ -147,6 +147,16 @@
     "description": "The paired front and reverse from the Shane Dooley Roofing Guru identity system.",
     "poster": "/kr8tiv-assets/portfolio/shane-business-cards.webp",
     "alt": "Shane Dooley Roofing Guru business-card design, front and reverse shown together",
+    "video": null
+  },
+  {
+    "order": 16,
+    "name": "Tina Campbell Photography",
+    "url": "/work/tina-campbell-photography/",
+    "category": "STAGING / PHOTOGRAPHY PORTFOLIO",
+    "description": "A fashion, runway and portrait portfolio paced like a magazine and built around Tina’s photography.",
+    "poster": "/kr8tiv-assets/portfolio/tina-campbell-portfolio.webp",
+    "alt": "Tina Campbell photograph of a model in a crimson gown on a vintage teal pickup",
     "video": null
   }
 ]

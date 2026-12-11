@@ -5,7 +5,7 @@ seo_title: Contractor website Alberta, what homeowners check | KR8TIV
 meta_description: The pages, proof and Alberta-specific details a contractor website needs, built around the checklist the Province tells homeowners to use before they hire.
 excerpt: Alberta tells homeowners exactly what to check before hiring a contractor. A good contractor website answers that list before the homeowner asks. Here is how to build one.
 publish_date: '2026-11-19'
-updated: '2026-11-19'
+updated: '2026-12-10'
 draft: false
 status: published
 author: Matt Haynes
@@ -86,6 +86,8 @@ If you need the licence, put the licence number on your website and in your esti
 Not one services page with eight bullet points. A page for basement development, a page for decks, a page for garage builds. Each one should say what the job involves, what affects the price, how long it usually takes, and show photos of that work.
 
 This is also how search works. Someone typing "basement development Edmonton" is a better match for a page about basements than for a page about everything. That is the core of what we did for Evolve: separate pages for each kind of work, written for the people who buy it.
+
+For an industrial example, see how the [PrimeTime Contractors website](/work/primetime-contractors/) gives buyers a clear route to each scaffolding service.
 
 ### A service area page that tells the truth
 

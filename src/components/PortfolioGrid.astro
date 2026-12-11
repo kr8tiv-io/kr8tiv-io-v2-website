@@ -4,17 +4,14 @@ interface Props { teaser?: boolean }
 const { teaser = false } = Astro.props;
 const items = teaser ? cards.slice(0, 4) : cards;
 const hrefFor = (p: { name: string; url: string }) => {
-  if (!teaser) return p.url;
-  if (p.name === 'PrimeTime Contractors business card') return '/work/primetime-contractors-card/';
-  if (p.name === 'Evolve Eco Blasting') return '/blog/evolve-eco-blasting-case-study/';
-  return '/work/';
+  return teaser && p.url.startsWith('http') ? '/work/' : p.url;
 };
 const ariaLabelFor = (p: { name: string; url: string; category: string }) => {
   const href = hrefFor(p);
   if (href.includes('evolve-eco-blasting-case-study')) return `${p.name}. Read the case study`;
   if (p.category.includes('BUSINESS')) return `${p.name}. View the print study`;
   if (teaser && href === '/work/') return `${p.name}. See this project in Our Work`;
-  if (teaser && href.startsWith('/work/')) return `${p.name}. View the project`;
+  if (href.startsWith('/work/')) return `${p.name}. View the project`;
   return `${p.name}. Visit website`;
 };
 const proofFor: Record<string, string> = {
@@ -101,7 +98,7 @@ const isFullBleed = (p: { name: string; category: string }) =>
       target={!teaser && p.url.startsWith('http') ? '_blank' : undefined}
       rel={!teaser && p.url.startsWith('http') ? 'noopener noreferrer' : undefined}
     >
-      <span>{p.category.includes('BUSINESS') ? 'Examine print study' : (teaser && p.name === 'Evolve Eco Blasting' ? 'Read published case study' : 'Explore project')}</span>
+      <span>{p.category.includes('BUSINESS') ? 'Examine print study' : (p.url.startsWith('/blog/') ? 'Read the case study' : 'Explore project')}</span>
       <span class="portfolio-arrow" aria-hidden="true">↗</span>
     </a>
   </div>

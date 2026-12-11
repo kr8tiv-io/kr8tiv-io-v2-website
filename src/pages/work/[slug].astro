@@ -1,0 +1,102 @@
+---
+import FormLayout from '@layouts/FormLayout.astro';
+import cards from '../../data/gallery.json';
+import { projectStudies } from '../../data/project-studies';
+
+export function getStaticPaths() {
+  return projectStudies.map((project) => {
+    const card = cards.find(({ name }) => name === project.name);
+    if (!card) throw new Error(`Missing portfolio entry for ${project.name}`);
+    return { params: { slug: project.slug }, props: { project, card } };
+  });
+}
+
+const { project, card } = Astro.props;
+const canonical = `/work/${project.slug}/`;
+const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1200, height: 630 } : { width: 1600, height: 1000 };
+---
+<FormLayout
+  title={`${project.title} | KR8TIV`}
+  description={project.description}
+  canonical={canonical}
+  pageType="CaseStudy"
+  article={{ publishedTime: '2026-12-10', section: 'Selected work' }}
+  ogImage={card.poster}
+  ogImageAlt={card.alt}
+  currentNav="work"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Work', url: '/work/' },
+    { name: project.name, url: canonical }
+  ]}
+>
+  <main class="project" id="main">
+    <header class="project-head">
+      <a class="all-work" href="/work/">← All work</a>
+      <p class="project-meta">{project.category} <span>{project.status}</span></p>
+      <h1>{project.name}</h1>
+      <p class="project-dek">{project.description}</p>
+      {project.destination && <a class="project-visit" href={project.destination.href}>{project.destination.label} <span aria-hidden="true">↗</span></a>}
+    </header>
+
+    <figure class="project-figure">
+      <img src={card.poster} alt={card.alt} {...heroDimensions} fetchpriority="high" decoding="async" />
+      <figcaption>{project.caption}</figcaption>
+    </figure>
+
+    <div class="project-notes">
+      {project.sections.map((section) => (
+        <section>
+          <h2>{section.title}</h2>
+          <p>{section.text}</p>
+        </section>
+      ))}
+    </div>
+
+    {project.detail && (
+      <figure class="project-figure project-detail">
+        <img
+          src={`/kr8tiv-assets/portfolio/${project.detail.file}`}
+          alt={project.detail.alt}
+          width={project.detail.width}
+          height={project.detail.height}
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+    )}
+
+    <footer class="project-next">
+      <div>
+        <h2>Have something in mind?</h2>
+        <a class="project-visit" href="/start/">Start a project <span aria-hidden="true">→</span></a>
+      </div>
+      <nav aria-label="Related work and services">
+        {project.related.map((link) => <a href={link.href}>{link.label}</a>)}
+      </nav>
+    </footer>
+  </main>
+</FormLayout>
+<style>
+  .project { max-inline-size: 1240px; margin-inline: auto; padding: clamp(7rem, 12vw, 10rem) clamp(1.125rem, 4vw, 3rem) 6rem; }
+  .project-head { max-inline-size: 64rem; margin-block-end: clamp(2rem, 5vw, 4rem); }
+  .all-work, .project-visit { display: inline-flex; align-items: center; gap: .6em; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .24em; }
+  .project-meta, figcaption { color: var(--ink-muted); font: 400 .75rem/1.6 'JetBrains Mono', monospace; }
+  .project-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin-block: 1.8rem .6rem; }
+  .project-meta span { border: 1px solid var(--edge); border-radius: 100px; padding: .2rem .65rem; }
+  h1, h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; text-wrap: balance; }
+  h1 { margin: 0; font-size: clamp(3.5rem, 9vw, 8.25rem); line-height: .96; letter-spacing: -.032em; }
+  .project-dek { max-inline-size: 58ch; margin-block: 1.2rem .6rem; color: var(--ink-muted); font-size: clamp(1.1rem, 2vw, 1.42rem); line-height: 1.55; }
+  .project-figure { margin: 0; }
+  .project-figure img { display: block; inline-size: 100%; block-size: auto; border: 1px solid var(--edge); }
+  figcaption { margin-block-start: .75rem; }
+  .project-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 6vw, 5rem); margin-block: clamp(3rem, 8vw, 6rem); }
+  .project-notes section { border-block-start: 1px solid var(--edge); padding-block-start: 1rem; }
+  h2 { margin: 0 0 .6rem; font-size: clamp(2.3rem, 4vw, 3.75rem); line-height: 1; }
+  .project-notes p { max-inline-size: 58ch; color: var(--ink-muted); line-height: 1.75; }
+  .project-detail { max-inline-size: 52rem; margin-inline: auto; }
+  .project-next { border-block-start: 1px solid var(--edge); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 3rem; margin-block-start: 4rem; padding-block-start: 2rem; }
+  .project-next nav { display: grid; align-content: start; }
+  .project-next nav a { display: flex; align-items: center; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+  @media (max-width: 660px) { .project-notes { grid-template-columns: 1fr; } }
+</style>

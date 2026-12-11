@@ -16,11 +16,12 @@ export interface Props {
   cta: { label: string; href: string };
   hero: { src: string; alt: string; video?: string };
   sections: Section[];
+  projects?: { label: string; href: string; description: string }[];
   faqs: { q: string; a: string }[];
   finalTitle: string;
   related: { label: string; href: string }[];
 }
-const { eyebrow, h1, intro, price, cta, hero, sections, faqs, finalTitle, related } = Astro.props;
+const { eyebrow, h1, intro, price, cta, hero, sections, projects, faqs, finalTitle, related } = Astro.props;
 ---
 <main class="svp" id="main">
   <header class="svp-hero">
@@ -63,6 +64,22 @@ const { eyebrow, h1, intro, price, cta, hero, sections, faqs, finalTitle, relate
     </section>
   ))}
 
+  {projects && projects.length > 0 && (
+    <section class="svp-sec" aria-labelledby="service-projects">
+      <div class="svp-sec-grid">
+        <div><h2 id="service-projects">See the <em>work</em>.</h2></div>
+        <ul class="svp-projects">
+          {projects.map((project) => (
+            <li>
+              <a href={project.href}>{project.label} <span aria-hidden="true">→</span></a>
+              <p>{project.description}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
   <section class="svp-sec svp-faq" id="faq">
     <div class="svp-sec-grid">
       <div><div class="svp-num">Questions</div><h2>Straight <em>answers</em>.</h2></div>
@@ -81,3 +98,9 @@ const { eyebrow, h1, intro, price, cta, hero, sections, faqs, finalTitle, relate
     </nav>
   </section>
 </main>
+<style>
+  .svp-projects { list-style: none; padding: 0; margin: 0; }
+  .svp-projects li { padding-block: .45rem 1rem; border-block-end: 1px solid var(--edge); }
+  .svp-projects a { display: inline-flex; align-items: center; gap: .5em; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .2em; }
+  .svp-projects p { margin: 0; color: var(--ink-muted); line-height: 1.6; }
+</style>

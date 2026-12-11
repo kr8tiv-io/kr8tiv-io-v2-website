@@ -4,11 +4,20 @@ This is a plain-text version of https://kr8tiv.io/work/. The HTML page is the so
 
 Selected websites, brand identities and business-card design from KR8TIV in Edmonton. Client work, studio ventures and staging projects are labelled on the HTML page.
 
-Client work shown includes: PrimeTime Contractors business card (Ramzi Adam), 2240 Speed Shop, Evolve Eco Blasting, Final Finish Epoxy, AntiHero, PrimeTime Contractors website, and Shane Dooley Roofing Guru.
+Client work shown includes 2240 Speed Shop, Evolve Eco Blasting, AntiHero, PrimeTime Contractors and Shane Dooley Roofing Guru. Final Finish Epoxy and Tina Campbell Photography are staging projects.
 
-Studio ventures shown include Aurora Ventures, Meet Your KIN, KR8TIV AI, and KR8TIV itself.
+Studio ventures shown include EVOLVE Apparel, Aurora Ventures, Meet Your KIN, KR8TIV AI, and KR8TIV itself.
 
-The PrimeTime Contractors card study: https://kr8tiv.io/work/primetime-contractors-card/
+## Project studies
+
+- 2240 Speed Shop website: https://kr8tiv.io/work/2240-speed-shop/
+- PrimeTime Contractors branding and website: https://kr8tiv.io/work/primetime-contractors/
+- PrimeTime Contractors business card: https://kr8tiv.io/work/primetime-contractors-card/
+- Evolve Eco Blasting website: https://kr8tiv.io/blog/evolve-eco-blasting-case-study/
+- EVOLVE Apparel storefront: https://kr8tiv.io/work/evolve-apparel/
+- Aurora Ventures website: https://kr8tiv.io/work/aurora-ventures/
+- Final Finish Epoxy branding and website preview: https://kr8tiv.io/work/final-finish-epoxy/
+- Tina Campbell Photography portfolio demo: https://kr8tiv.io/work/tina-campbell-photography/
 
 ## Contact
 

@@ -60,6 +60,8 @@ Give bidders a sample product spreadsheet, a realistic number of variants, and t
 
 Before signing off, run a paid test order, check a pickup or shipping path, and issue a test refund. Ask who receives the order and what they have to do to fill it. Set a budget for year one using your real order economics. Save the optional features for the second version, when customers have shown you what the first version was missing.
 
+For a working example of how those pieces fit together, see [how KR8TIV built the EVOLVE Apparel shop and Journal](/work/evolve-apparel/).
+
 ## Frequently asked questions
 
 ### What does Shopify Basic cost in Canada?
