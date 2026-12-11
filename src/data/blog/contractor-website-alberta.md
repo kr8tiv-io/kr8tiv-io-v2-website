@@ -42,6 +42,8 @@ I built the brand and website for [Evolve Eco Blasting](/blog/evolve-eco-blastin
 
 Every government source below was checked on 19 November 2026.
 
+For a site that is already live, find [where website enquiries are dropping out](/blog/website-not-getting-calls-edmonton/).
+
 ## What Alberta tells homeowners to check
 
 The Province's [hiring a contractor page](https://www.alberta.ca/hiring-contractor) tells homeowners to:

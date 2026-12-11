@@ -41,6 +41,8 @@ Choose the designer who will put the domain, the hosting and the accounts in the
 
 I design websites for small businesses across Canada. The studio is in Edmonton, where I started KR8TIV in 2023, and clients hire from any province. A domain you cannot open, a file nobody sent, and a contract that only says website cost money later. Every figure below was checked against CIRA, the Office of the Information and Privacy Commissioner of Alberta, the Office of the Privacy Commissioner of Canada, Government of Canada pages on the anti-spam law, the text of that law, the Government of Canada Job Bank, the W3C and Google Search Central on 8 December 2026.
 
+Before requesting quotes, gather the information in [the website design brief checklist](/blog/website-design-brief-checklist/).
+
 ## Should you hire a freelancer, a small studio or an agency?
 
 Ask all three the same questions. A careful freelancer will beat a careless agency on a five-page site.

@@ -40,6 +40,8 @@ An amazing website in 2026 loads fast, moves with a purpose and looks like nobod
 
 I am Matt Haynes. I founded KR8TIV in Edmonton in 2023, and websites, motion and video are what I do all day. I wrote this for owners who have been told they need a "modern website" and want to know what that really means, and for anyone who searched for a website designer in Edmonton and wondered what separates a good one from a template with a logo on it. If you came for prices, the [Edmonton website cost guide](/blog/website-cost-edmonton/) has them, and [the Alberta payoff guide](/blog/website-that-earns-its-keep-alberta/) covers how a site pays you back. This one is about the craft.
 
+If you are replacing a site that already earns traffic, start with [the redesign and SEO migration checklist](/blog/website-redesign-without-losing-seo/).
+
 ## What people expect from a website now
 
 People expect a site to feel alive. They watch product films, scroll pages where an object turns as they move, and see type settle into place. Then they carry that standard to your website without ever knowing they are doing it. Motion, short video and 3D used to live on a handful of studio sites. Now they are part of what a visitor has already seen that morning.

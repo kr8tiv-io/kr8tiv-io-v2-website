@@ -45,6 +45,8 @@ Every small business owner hits this question eventually. You need a website. Yo
 
 Here is how I think it through as someone who builds websites in Edmonton for a living and still tells some people to use a template.
 
+If the page count itself is still unsettled, compare [whether a landing page or a full site fits the job](/blog/landing-page-vs-website-edmonton/).
+
 ## What a template is good at
 
 A template is a ready-made layout. You swap in your logo, your words and your photos, and you are online.
