@@ -1,46 +1,147 @@
 ---
-const tina = '/kr8tiv-assets/portfolio/tina-campbell-cover.webp';
+/**
+ * Prism hero — splash reveal through the KR8TIV logo, then hero UI
+ * fades in with the "design / Too good to ignore / too real to forget"
+ * title (with per-word hover heat-up).
+ */
+import { KR8TIV_LOGO_D } from '@lib/content';
+import ClientTrust from './ClientTrust.astro';
 ---
-<section class="hero hero-cover" id="hero" data-nav-state="body" aria-labelledby="cover-title">
-  <div class="reveal-sticky cover-stage">
-    <div class="hero-bg" aria-hidden="true">
+<script is:inline>
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    document.documentElement.classList.add('hero-intro');
+  }
+</script>
+
+<section class="hero hero-reveal" id="hero" data-nav-state="hero">
+  <div class="reveal-sticky">
+    <div class="hero-bg">
+      <!-- Deferred via preload="none" + post-DOMContentLoaded kick so the
+           video stream never starves critical ES modules on initial load;
+           posters/3-4.webp (preloaded as LCP) + CSS prism bars paint frame 1. -->
       <video data-hero-video muted loop playsinline preload="none" poster="/kr8tiv-assets/posters/3-4.webp">
         <source src="/kr8tiv-assets/3-4-mobile.mp4" type="video/mp4" media="(max-width: 900px)" />
         <source src="/kr8tiv-assets/3-4.webm?v=1" type="video/webm" />
         <source src="/kr8tiv-assets/3-4.mp4?v=2" type="video/mp4" />
       </video>
     </div>
+    <div class="hero-shade"></div>
+    <!-- WebGL liquid-glass overlay. Sits between hero-bg (z:0) and the
+         reveal SVG cover (z:2). pointer-events:none so it never blocks
+         the prism mouse interaction on the bars below. Gated by
+         IntersectionObserver inside the module so GPU goes idle when
+         the hero scrolls out. -->
     <canvas id="prism-webgl" class="prism-webgl" aria-hidden="true"></canvas>
-    <div class="hero-fx" aria-hidden="true">
+    <div class="hero-fx">
       <div class="prism-bars" id="prism-bars">
-        {[0, 30, 60, 120, 180, 220, 270, 320].map((hue) => <div class="prism-bar" style={`--hue:${hue}`}></div>)}
+        <div class="prism-bar" style="--hue:0"></div>
+        <div class="prism-bar" style="--hue:30"></div>
+        <div class="prism-bar" style="--hue:60"></div>
+        <div class="prism-bar" style="--hue:120"></div>
+        <div class="prism-bar" style="--hue:180"></div>
+        <div class="prism-bar" style="--hue:220"></div>
+        <div class="prism-bar" style="--hue:270"></div>
+        <div class="prism-bar" style="--hue:320"></div>
       </div>
       <div class="prism-caustic" id="prism-caustic"></div>
+      <div class="prism-sweep"></div>
     </div>
-    <div class="cover-grid">
-      <div class="cover-copy">
-        <p class="cover-eyebrow"><span aria-hidden="true">侍</span> Edmonton brand, web &amp; motion studio</p>
-        <h1 id="cover-title">Too good to <em>ignore,</em><br /> too real to forget.</h1>
-        <p class="cover-intro">Immersive visuals. A brand that fits. A plan to find your next customer.</p>
-        <div class="cover-actions">
-          <a class="cover-primary" href="/work/">View work <span aria-hidden="true">↗</span></a>
-          <a class="cover-secondary" href="/book/">Book a call <span aria-hidden="true">→</span></a>
+
+    <!-- SVG reveal cover: a dark rect with a logo-shaped hole. -->
+    <svg class="reveal-svg"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1920 1080"
+      preserveAspectRatio="xMidYMid slice"
+      shape-rendering="geometricPrecision">
+      <defs>
+        <mask id="reveal-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080" style="mask-type:luminance">
+          <rect width="1920" height="1080" fill="white" />
+          <g transform="translate(960 540)">
+            <g id="logo-mask-group">
+              <path id="logo-mask-path"
+                transform="translate(-330 -110) scale(0.36666667)"
+                fill="#000"
+                fill-rule="evenodd"
+                d={KR8TIV_LOGO_D} />
+            </g>
+          </g>
+        </mask>
+      </defs>
+      <rect id="reveal-cover" width="1920" height="1080" fill="#050507" mask="url(#reveal-mask)"></rect>
+    </svg>
+
+    <div class="samurai-mark">
+      <div class="samurai-kanji">侍</div>
+      <div class="samurai-label">design samurai</div>
+    </div>
+
+    <div class="logo-glow" id="logo-glow"></div>
+    <div class="logo-hover-zone" id="logo-hover-zone"></div>
+    <div class="kanji-glow" id="kanji-glow"></div>
+    <div class="kanji-hover-zone" id="kanji-hover-zone"></div>
+
+    <div class="reveal-cue">
+      <div class="reveal-music-hint" aria-hidden="true">studio audio · tap or click</div>
+      <svg class="reveal-cue-icon" viewBox="0 0 96 104" width="84" height="92" aria-hidden="true">
+        <circle class="rc-ring" cx="48" cy="46" r="40" fill="none" stroke-dasharray="3 9" stroke-linecap="round" />
+        <g class="rc-ticks" stroke-linecap="round">
+          <line x1="48" y1="2" x2="48" y2="10" />
+          <line x1="92" y1="46" x2="84" y2="46" />
+          <line x1="48" y1="90" x2="48" y2="82" />
+          <line x1="4" y1="46" x2="12" y2="46" />
+        </g>
+        <rect class="rc-outer" x="20" y="18" width="56" height="56" fill="none" stroke-linejoin="round" />
+        <rect class="rc-inner" x="34" y="32" width="28" height="28" fill="none" stroke-linejoin="round" />
+        <circle class="rc-echo" cx="48" cy="46" r="6" fill="none" stroke="rgba(255,45,74,.55)" stroke-width="0.8" />
+        <g class="rc-note" id="music-note" role="button" tabindex="0" aria-label="Play music">
+          <ellipse cx="46" cy="51" rx="4" ry="2.8" transform="rotate(-22 46 51)" />
+          <rect x="49.1" y="38" width="1.4" height="13.2" />
+          <path d="M50.5 38 Q54.4 39.2 54.4 43.4 Q52.6 41.2 50.5 41.2 Z" />
+          <circle cx="48" cy="46" r="13" fill="transparent" />
+        </g>
+        <path class="rc-chev" d="M36 92 L48 102 L60 92" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <div class="reveal-hint">
+        <span class="b"></span>
+        <span>SCROLL TO ENTER</span>
+        <span class="b"></span>
+      </div>
+    </div>
+
+    <div class="hero-ui">
+      <div class="hero-top">
+        <div class="meta">
+          <strong>(VIII) PRISM 侍</strong>
+          Immersive visuals. A brand that fits. A plan to find your next customer.
+        </div>
+        <div class="right">
+          <span class="dot"></span>ON AIR<br />
+          BY APPOINTMENT, BY INSTINCT<br />
+          VIII &middot; PRISM
         </div>
       </div>
-      <div class="cover-work" aria-label="Featured project">
-        <a class="cover-feature" href="/work/tina-campbell-photography/">
-          <img src={tina} alt="A model in a crimson gown on a vintage teal pickup, photographed by Tina Campbell" width="1920" height="1080" fetchpriority="high" decoding="async" />
-          <span class="cover-credit"><span>Featured project<br /><strong>Tina Campbell Photography</strong></span><span aria-hidden="true">↗</span></span>
+      <h1 class="hero-title">
+        <span class="line eyebrow"><span>Edmonton brand, web &amp; motion studio</span></span>
+        <span class="line"><span><span class="w">Too</span> <span class="w">good</span> <span class="w">to</span> <span class="it w">ignore,</span></span></span>
+        <span class="line"><span><span class="w">too</span> <span class="w">real</span> <span class="w">to</span> <span class="w">forget.</span></span></span>
+      </h1>
+      <div class="hero-call-row">
+        <a class="hero-call" href="tel:+17809155471" data-cursor="magnetic">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.5 2.9 3.7 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+          <span class="hero-call-num">CALL 780-915-5471</span>
         </a>
-        <div class="cover-projects">
-          <a href="/work/2240-speed-shop/">2240 Speed Shop <span aria-hidden="true">↗</span></a>
-          <a href="/work/primetime-contractors/">PrimeTime Contractors <span aria-hidden="true">↗</span></a>
-          <a href="/work/aura-homes/">Aura Homes <span aria-hidden="true">↗</span></a>
-        </div>
+        <span class="hero-call-sub">STRAIGHT TO MATT · NO PHONE TREE</span>
+      </div>
+      <div class="hero-bot">
+        <div class="cue"><span>KEEP SCROLLING</span><span class="b"></span></div>
       </div>
     </div>
+
+    <div class="hero-fade-black" aria-hidden="true"></div>
   </div>
 </section>
+
+<ClientTrust />
 
 <p class="entity-line">
   KR8TIV is a founder-led studio in Edmonton. Matt Haynes works with about ten clients a year on websites, brands, signs, packaging, motion, and marketing. Full websites start from $1,950 CAD. Landing pages start from $850 CAD. Business AI systems and company brains are built with the sister lab, <a href="https://kr8tiv.ai/">KR8TIV AI</a>.
@@ -61,14 +162,49 @@ const tina = '/kr8tiv-assets/portfolio/tina-campbell-cover.webp';
 </div>
 
 <script>
+  import { initReveal } from '@lib/reveal';
   import { initPrism } from '@lib/prism';
   import { isPhoneClassTouch } from '@lib/devicePolicy';
 
-  const isDev = import.meta.env.DEV;
+  // Resilience + diagnostics: one throw here previously left the hero
+  // stuck at initial CSS state (samurai-mark shows its red drop-shadow
+  // glow, prism-webgl never gets its .prism-gl-active class, CSS
+  // fallback bars also never initialize). Wrap each init so one
+  // failure can't take down the others, and log status loud enough
+  // to find in devtools.
   const cap = 'color:#ff6ad5;font:600 11px monospace;';
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (!reduced.matches && !document.documentElement.classList.contains('motion-off') && !isPhoneClassTouch()) {
+  const isDev = import.meta.env.DEV;
+  const intro = document.documentElement.classList.contains('hero-intro');
+  if (intro) {
+    try {
+      initReveal();
+      if (isDev) console.log('%c[KR8·hero] reveal init OK', cap);
+    } catch (err) {
+      document.documentElement.classList.remove('hero-intro');
+      console.error('[KR8·hero] reveal init FAILED:', err);
+    }
+  }
+
+  // Full WebGL prism — real chromatic refraction of the hero video
+  // with cursor-driven caustics, Lenis velocity tilt, audio-level
+  // pulse. Returns null on reduced-motion or missing canvas.
+  //
+  // Important: previously CSS bars only ran when WebGL bailed — once
+  // WebGL succeeded, prism-gl-active hid them and the splash dimmed
+  // out within ~1 frame (Firefox reported this most clearly). Now
+  // BOTH initialise: WebGL paints chromatic refraction on top of the
+  // CSS bars, and `initPrism()` keeps the bars cursor-reactive
+  // (mouse-driven tilt/shift/scale) so the splash stays alive whether
+  // GL is bright or dim. The CSS in `prism-gl-active` mode dims the
+  // bars ~25% so the two layers don't read as a single oversaturated
+  // wall — they read as glass refraction over a rainbow source.
+  // Always run the CSS bar animation immediately so frame 1 is alive
+  // before Three.js / hero video bytes even start streaming.
+  try {
     initPrism();
+    if (isDev) console.log('%c[KR8·hero] CSS prism bars init OK', cap);
+  } catch (err) {
+    console.error('[KR8·hero] CSS prism init FAILED:', err);
   }
 
   // Defer hero video stream + Three.js prismGL shader until right after
@@ -76,10 +212,10 @@ const tina = '/kr8tiv-assets/portfolio/tina-campbell-cover.webp';
   // instead of competing with multi-MB media over HTTP/3.
   const bootHeroMedia = () => {
     const heroVid = document.querySelector<HTMLVideoElement>('.reveal-sticky > .hero-bg video');
-    if (heroVid && !isPhoneClassTouch() && !window.matchMedia('(max-width: 750px)').matches) {
+    if (heroVid && intro) {
       heroVid.muted = true;
       heroVid.playsInline = true;
-      const motionOff = () => reduced.matches || document.documentElement.classList.contains('motion-off');
+      const motionOff = () => document.documentElement.classList.contains('motion-off');
       let loaded = false;
       const ensureLoaded = () => {
         if (loaded) return;
@@ -92,12 +228,9 @@ const tina = '/kr8tiv-assets/portfolio/tina-campbell-cover.webp';
         ensureLoaded();
         heroVid.play().catch(() => {});
       };
+      kick();
       heroVid.addEventListener('loadedmetadata', kick, { once: true });
-      const playback = new IntersectionObserver(([entry]) => {
-        if (entry?.isIntersecting) kick();
-        else heroVid.pause();
-      });
-      playback.observe(heroVid);
+      document.addEventListener('pointerdown', kick, { once: true });
       new MutationObserver(() => {
         if (motionOff()) {
           heroVid.pause();
@@ -106,7 +239,7 @@ const tina = '/kr8tiv-assets/portfolio/tina-campbell-cover.webp';
       }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
     }
 
-    if (!isPhoneClassTouch() && !reduced.matches && !document.documentElement.classList.contains('motion-off')) {
+    if (intro && !isPhoneClassTouch()) {
       import('@lib/prismGL').then(({ initPrismGL }) => {
         try {
           const gl = initPrismGL('#prism-webgl');
@@ -126,47 +259,99 @@ const tina = '/kr8tiv-assets/portfolio/tina-campbell-cover.webp';
     requestAnimationFrame(bootHeroMedia);
   }
 
+  // Logo + kanji hover glow zones
+  const zone = document.getElementById('logo-hover-zone');
+  const glow = document.getElementById('logo-glow');
+  zone?.addEventListener('pointerenter', () => glow?.classList.add('on'));
+  zone?.addEventListener('pointerleave', () => glow?.classList.remove('on'));
+  const kzone = document.getElementById('kanji-hover-zone');
+  const kglow = document.getElementById('kanji-glow');
+  kzone?.addEventListener('pointerenter', () => kglow?.classList.add('on'));
+  kzone?.addEventListener('pointerleave', () => kglow?.classList.remove('on'));
 </script>
 
 <style>
-  .hero.hero-cover { display: block; position: relative; height: auto; min-height: 0; padding: 0; background: #08070c; color: #f7f2f0; }
-  .cover-stage { display: grid; min-height: 100svh; align-items: center; height: auto; isolation: isolate; cursor: auto; }
-  .cover-stage::before { display: none; }
-  .cover-stage::after { content: ''; position: absolute; z-index: 2; inset: 0; pointer-events: none; background: linear-gradient(112deg, #08070cbd 4%, #08070c71 39%, #0c091022 81%), linear-gradient(0deg, #08070c, transparent 35%); }
-  .cover-stage :is(.hero-bg, .hero-fx, canvas) { pointer-events: none; }
-  .cover-grid { position: relative; z-index: 4; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(1.25rem, 3.5vw, 3.5rem); align-items: center; inline-size: min(100%, 1560px); margin-inline: auto; padding: clamp(6.5rem, 11vh, 8rem) clamp(1.15rem, 5vw, 5rem) 3.75rem; }
-  .cover-copy {
-    padding: clamp(1.4rem, 3.1vw, 3.2rem);
-    background: linear-gradient(140deg, #1b1220, #0c0a10 74%);
-    border: 1px solid #dfb9d239;
-    border-block-start-color: #f4a6d79c;
-    box-shadow: 0 1.25rem 3.5rem #08070c63;
+  .hero-ui {
+    --type-shade: #08060eae;
+    --type-shadow: 0 1px 2px #09060cee, 0 3px 14px #09060ca6;
+    min-block-size: 0;
   }
-  .cover-eyebrow { display: flex; align-items: center; gap: .65rem; margin: 0 0 1rem; color: #e8dce7; font: 500 .74rem/1.45 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .09em; }
-  .cover-eyebrow span { color: #ff82d8; }
-  h1 { margin: 0; color: #f7f2f0; font: 400 clamp(2.9rem, 5.2vw, 5.5rem)/.98 'Instrument Serif', Georgia, serif; letter-spacing: -.034em; text-wrap: balance; }
-  h1 em { color: #ffaadf; font-weight: 400; }
-  .cover-intro { max-inline-size: 44ch; margin: clamp(.8rem, 2vw, 1.4rem) 0 0; font: 400 clamp(1rem, 1.4vw, 1.23rem)/1.55 'Inter Tight', sans-serif; color: #f0e4eb; }
-  .cover-actions { display: flex; flex-wrap: wrap; gap: .5rem .85rem; margin-top: clamp(1rem, 2.5vw, 1.85rem); }
-  .cover-actions a { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 44px; color: #f7f2f0; padding: .65rem 1rem; border: 1px solid #b7a8b5; font: 600 1rem/1.2 'Inter Tight', sans-serif; }
-  .cover-actions .cover-primary { background: #fff0f8; border-color: #fff0f8; color: #1d1019; }
-  .cover-actions a:hover { border-color: #ff96de; }
-  .cover-grid a:focus-visible { outline: 2px solid #ffb6e7; outline-offset: 4px; }
-  .cover-feature { position: relative; overflow: hidden; display: grid; border: 1px solid #ffdcf04a; background: #15101b; }
-  .cover-feature img { display: block; width: 100%; height: auto; aspect-ratio: 2.5; object-fit: cover; object-position: center top; }
-  .cover-credit { display: flex; justify-content: space-between; align-items: end; gap: 1rem; padding: .75rem 1rem; color: #f7f2f0; font: 400 .68rem/1.45 'JetBrains Mono', monospace; }
-  .cover-credit strong { font: 400 clamp(1.3rem, 2.6vw, 2.05rem)/1 'Instrument Serif', serif; }
-  .cover-projects { display: flex; flex-wrap: wrap; margin-top: .4rem; gap: 0 1.15rem; padding-inline: 1rem; background: #15101b; }
-  .cover-projects a { display: inline-flex; align-items: center; gap: .45em; min-height: 44px; color: #e8dce7; font: 500 .88rem/1.2 'Inter Tight', sans-serif; text-decoration: underline; text-underline-offset: .22em; }
-  @media (max-width: 750px) {
-    .cover-grid { grid-template-columns: 1fr; gap: 1.45rem; padding-top: 5.5rem; padding-bottom: 1.6rem; }
-    h1 { font-size: clamp(2.8rem, 9.6vw, 5.3rem); }
-    .cover-credit { padding: .5rem .75rem; }
+
+  /* Let the prism show through the soft edges of the scrim. */
+  .hero-title {
+    align-self: flex-start;
+    max-inline-size: 100%;
+    position: relative;
+    isolation: isolate;
+    text-shadow: var(--type-shadow);
   }
-  @media (max-width: 360px) {
-    .cover-grid { gap: 1.1rem; padding-top: 5rem; }
-    .cover-eyebrow { margin-bottom: .65rem; }
-    .cover-copy { padding: 1.15rem; }
-    h1 { font-size: 2.52rem; }
+
+  .hero-title::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: -1em -.7em -.8em -.8em;
+    background: radial-gradient(ellipse, var(--type-shade) 22%, var(--type-shade) 45%, transparent 72%);
+    pointer-events: none;
+  }
+
+  .hero-title .it {
+    color: #ffa5df;
+    text-shadow: var(--type-shadow);
+  }
+
+  .hero-top .meta,
+  .hero-top .right,
+  .hero.hero-reveal .hero-call-sub,
+  .hero-bot .cue {
+    color: #fff5fb;
+    text-shadow: var(--type-shadow);
+  }
+
+  .hero-top :is(.meta, .right) {
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.7;
+  }
+
+  .hero-top .meta strong { color: #ffa5df; }
+  .reveal-music-hint { opacity: .85; }
+
+  @media (max-width: 380px) {
+    .hero.hero-reveal .hero-ui {
+      gap: 12px;
+      padding-bottom: max(65px, env(safe-area-inset-bottom, 0px));
+    }
+
+    .hero-top { gap: 14px; }
+    .hero-top :is(.meta, .right) { font-size: 10px; line-height: 1.5; }
+    .hero.hero-reveal .hero-call-row { margin-top: 8px; }
+  }
+  .hero-call { text-shadow: var(--type-shadow); }
+
+  :global(html[data-theme='light']) .hero-ui {
+    --type-shade: #f5f2eadb;
+    --type-shadow: 0 1px 2px #fff, 0 2px 10px #fff8;
+  }
+
+  :global(html[data-theme='light']) .hero-reveal :is(.hero-top .meta, .hero-top .right, .hero-call-sub) {
+    color: #211321;
+  }
+
+  :global(html[data-theme='light']) .hero-reveal :is(.hero-title .it, .hero-top .meta strong, .hero-title .line.eyebrow > span) {
+    color: #9b215f;
+  }
+
+  :global(html:not(.hero-intro)) :is(.reveal-svg, .samurai-mark, .reveal-cue, .logo-hover-zone, .kanji-hover-zone) {
+    display: none;
+  }
+
+  :global(html.hero-intro) .hero-ui { visibility: hidden; }
+
+  :global(html:not(.hero-intro)) .hero-ui {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    pointer-events: auto;
   }
 </style>

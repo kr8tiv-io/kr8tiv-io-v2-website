@@ -19,9 +19,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 export function initReveal(): void {
-  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-  window.scrollTo(0, 0);
-
   const group = document.getElementById('logo-mask-group');
   const cover = document.getElementById('reveal-cover');
   if (!group || !cover) return;
@@ -51,7 +48,7 @@ export function initReveal(): void {
   gsap.set(cover, { attr: { 'fill-opacity': 1 }, opacity: 1 });
   gsap.set('.samurai-mark', { opacity: 1, scale: 1, y: 0 });
   gsap.set('.reveal-hint', { opacity: 1, y: 0 });
-  gsap.set('.hero-reveal .hero-ui', { opacity: 0, y: 18, pointerEvents: 'none' });
+  gsap.set('.hero-reveal .hero-ui', { autoAlpha: 0, y: 18, pointerEvents: 'none' });
 
   const tl = gsap.timeline({
     defaults: { ease: 'none' },
@@ -74,5 +71,5 @@ export function initReveal(): void {
   tl.to('.reveal-cue', { opacity: 0, y: 24, duration: 0.28 }, 0);
   tl.to('.samurai-mark', { opacity: 0, scale: 0.92, y: -30, duration: 0.36 }, 0.14);
   tl.to(cover, { attr: { 'fill-opacity': 0 }, ease: 'power1.inOut', duration: 0.38 }, 0.54);
-  tl.to('.hero-reveal .hero-ui', { opacity: 1, y: 0, pointerEvents: 'auto', ease: 'power2.out', duration: 0.42 }, 0.56);
+  tl.to('.hero-reveal .hero-ui', { autoAlpha: 1, y: 0, pointerEvents: 'auto', ease: 'power2.out', duration: 0.42 }, 0.56);
 }

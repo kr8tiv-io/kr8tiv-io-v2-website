@@ -1,0 +1,121 @@
+---
+const clients = [
+  { name: '2240 Speed Shop', slug: '2240-speed-shop', width: 228, height: 155 },
+  { name: 'PrimeTime Contractors', slug: 'primetime-contractors', width: 350, height: 97, tone: 'ink' },
+  { name: 'Tina Campbell Photography', slug: 'tina-campbell-photography', width: 225, height: 155, tone: 'paper' },
+];
+---
+<section class="client-trust" aria-labelledby="client-trust-heading">
+  <h2 id="client-trust-heading">Trusted by brands like</h2>
+  <ul class="client-trust-rail">
+    {clients.map(({ name, slug, width, height, tone }) => (
+      <li>
+        <a href={`/work/${slug}/`}>
+          <span class="client-mark">
+            <img
+              src={`/kr8tiv-assets/portfolio/client-marks/${slug}.webp`}
+              alt=""
+              width={width}
+              height={height}
+              data-tone={tone}
+              loading="lazy"
+              decoding="async"
+            />
+          </span>
+          <span>{name} <span class="client-arrow" aria-hidden="true">↗</span></span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .client-trust {
+    display: grid;
+    grid-template-columns: minmax(9rem, .65fr) minmax(0, 3fr);
+    align-items: center;
+    gap: .75rem clamp(1rem, 5vw, 5rem);
+    padding: 1.25rem clamp(1.15rem, 4vw, 4rem);
+    color: var(--ink);
+    background: var(--bg);
+    border-block: 1px solid var(--edge);
+  }
+
+  h2 {
+    margin: 0;
+    font: 500 .7rem/1.5 'JetBrains Mono', monospace;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+
+  .client-trust-rail {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .55rem;
+    margin: 0;
+    padding: .35rem;
+    list-style: none;
+  }
+
+  a {
+    display: grid;
+    justify-items: center;
+    gap: .4rem;
+    padding: .45rem .6rem .65rem;
+    min-block-size: 78px;
+    text-align: center;
+    font-size: .85rem;
+    font-weight: 600;
+  }
+
+  a:is(:hover, :focus-visible) { color: var(--accent-1); }
+  a:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+  .client-arrow { padding-inline-start: .15em; }
+
+  .client-mark {
+    display: grid;
+    place-items: center;
+    block-size: 54px;
+    inline-size: 100%;
+  }
+
+  img {
+    display: block;
+    inline-size: auto;
+    block-size: auto;
+    max-inline-size: min(100%, 9rem);
+    max-block-size: 54px;
+    object-fit: contain;
+  }
+
+  img[data-tone='ink'] { filter: invert(1); }
+  :global(html[data-theme='light']) img[data-tone='ink'] { filter: none; }
+  :global(html[data-theme='light']) img[data-tone='paper'] { filter: invert(1); }
+
+  @media (max-width: 45rem) {
+    .client-trust { grid-template-columns: minmax(0, 1fr); }
+    .client-trust-rail {
+      grid-template-columns: none;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(8.75rem, 44%);
+      overflow-x: auto;
+      scroll-snap-type: inline proximity;
+    }
+    li { scroll-snap-align: start; }
+  }
+
+  @supports (animation-timeline: view()) {
+    @media (min-width: 45.001rem) and (prefers-reduced-motion: no-preference) {
+      :global(html:not(.motion-off)) .client-mark {
+        animation: client-mark-enter 1ms linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 32%;
+      }
+    }
+  }
+
+  @keyframes client-mark-enter {
+    from { transform: translateX(1.75rem); }
+    to { transform: translateX(0); }
+  }
+</style>
