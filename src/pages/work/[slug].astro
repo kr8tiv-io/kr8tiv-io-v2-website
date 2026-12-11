@@ -13,7 +13,9 @@ export function getStaticPaths() {
 
 const { project, card } = Astro.props;
 const canonical = `/work/${project.slug}/`;
-const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1200, height: 630 } : { width: 1600, height: 1000 };
+const projectCover = project.cover
+  ? { ...project.cover, src: `/kr8tiv-assets/portfolio/${project.cover.file}` }
+  : { src: card.poster, alt: card.alt, width: 1600, height: 1000 };
 ---
 <FormLayout
   title={`${project.title} | KR8TIV`}
@@ -41,7 +43,7 @@ const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1
     </header>
 
     <figure class="project-figure">
-      <img src={card.poster} alt={card.alt} {...heroDimensions} fetchpriority="high" decoding="async" />
+      <img src={projectCover.src} alt={projectCover.alt} width={projectCover.width} height={projectCover.height} fetchpriority="high" decoding="async" />
       <figcaption>{project.caption}</figcaption>
     </figure>
 
@@ -53,6 +55,27 @@ const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1
         </section>
       ))}
     </div>
+
+    {project.gallery && (
+      <section class="project-gallery" aria-labelledby="project-gallery-heading">
+        <h2 id="project-gallery-heading">Inside the portfolio</h2>
+        <div class="project-gallery-grid">
+          {project.gallery.map(({ file, alt, width, height, caption }) => (
+            <figure class="project-figure">
+              <img
+                src={`/kr8tiv-assets/portfolio/${file}`}
+                alt={alt}
+                width={width}
+                height={height}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>{caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
 
     {project.detail && (
       <figure class="project-figure project-detail">
@@ -98,9 +121,19 @@ const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1
   .project-notes section { border-block-start: 1px solid var(--edge); padding-block-start: 1rem; }
   h2 { margin: 0 0 .6rem; font-size: clamp(2.3rem, 4vw, 3.75rem); line-height: 1; }
   .project-notes p { max-inline-size: 58ch; color: var(--ink-muted); line-height: 1.75; }
+  .project-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.5rem, 4vw, 3rem);
+    margin-block-start: clamp(1.25rem, 4vw, 2.5rem);
+    align-items: start;
+  }
+  .project-gallery-grid .project-figure:first-child { grid-column: 1 / -1; }
   .project-detail { max-inline-size: 52rem; margin-inline: auto; }
   .project-next { border-block-start: 1px solid var(--edge); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 3rem; margin-block-start: 4rem; padding-block-start: 2rem; }
   .project-next nav { display: grid; align-content: start; }
   .project-next nav a { display: flex; align-items: center; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
-  @media (max-width: 660px) { .project-notes { grid-template-columns: 1fr; } }
+  @media (max-width: 660px) {
+    .project-notes, .project-gallery-grid { grid-template-columns: 1fr; }
+  }
 </style>

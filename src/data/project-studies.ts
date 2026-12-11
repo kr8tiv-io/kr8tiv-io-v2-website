@@ -1,4 +1,5 @@
 type ProjectLink = { label: string; href: string };
+type ProjectImage = { file: string; alt: string; width: number; height: number };
 
 type ProjectStudy = {
   slug: string;
@@ -11,7 +12,9 @@ type ProjectStudy = {
   description: string;
   caption: string;
   sections: { title: string; text: string }[];
-  detail?: { file: string; alt: string; width: number; height: number };
+  cover?: ProjectImage;
+  detail?: ProjectImage;
+  gallery?: (ProjectImage & { caption: string })[];
   destination?: ProjectLink;
   related: ProjectLink[];
 };
@@ -125,7 +128,36 @@ export const projectStudies: ProjectStudy[] = [
     status: 'Staging demo',
     scope: 'Photography portfolio design, runway and editorial galleries, motion, and shoot inquiry flow.',
     description: 'A fashion, runway and portrait photography portfolio for Tina Campbell that uses editorial pacing, a film-strip archive and the Edmonton skyline as part of the story.',
-    caption: 'The staging portfolio opens with a crimson gown from Tina Campbell’s photography. Photograph by Tina Campbell.',
+    caption: 'The opening pairs Tina’s moving red gown with a magazine-style masthead. Photography by Tina Campbell.',
+    cover: {
+      file: 'tina-site-cover.webp',
+      alt: 'Tina Campbell Photography homepage with a model in a red gown on a teal truck above the large serif masthead',
+      width: 1440,
+      height: 900
+    },
+    gallery: [
+      {
+        file: 'tina-site-red-in-snow.webp',
+        alt: 'Red in Snow feature with a black serif title beside a framed crimson portrait',
+        width: 1440,
+        height: 900,
+        caption: 'The dark opening gives way to a white editorial spread that frames Red in Snow like a print.'
+      },
+      {
+        file: 'tina-site-contact-sheet.webp',
+        alt: 'Work page with category filters, a frame count and a red loupe over a black-and-white contact sheet',
+        width: 1440,
+        height: 900,
+        caption: 'The Work archive borrows from a photographic contact sheet, with category filters and a red loupe.'
+      },
+      {
+        file: 'tina-site-runway.webp',
+        alt: 'Runway gallery with three fashion photographs and a red film-strip progress line',
+        width: 1440,
+        height: 900,
+        caption: 'A horizontal film strip carries the runway photographs, with a red line marking progress.'
+      }
+    ],
     sections: [
       { title: 'Lead with the work Tina wants to be hired for.', text: 'Tina’s runway and editorial photography set the direction. We opened with her red-gown work and built the portfolio around the change of pace you get turning from a cover into a magazine spread. Runway and editorial have clear routes, alongside portraits and the rest of her photography.' },
       { title: 'Give motion a job.', text: 'Film-strip transitions carry visitors from the opening to the archive. The individual series have their own pages for a closer look, with a clear route to inquire about a shoot. When motion is reduced, the photographs still carry the story.' }

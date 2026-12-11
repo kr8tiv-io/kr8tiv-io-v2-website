@@ -73,7 +73,8 @@ def main():
             page.screenshot(path=args.out / f"{name}-copy.png")
             links = page.locator(".client-trust-rail a")
             assert [link.get_attribute("href") for link in links.all()] == [
-                "/work/2240-speed-shop/", "/work/primetime-contractors/", "/work/tina-campbell-photography/"
+                "/work/2240-speed-shop/", "/work/primetime-contractors/", "/work/tina-campbell-photography/",
+                "/work/aura-homes/", "/work/final-finish-epoxy/", "/work/evolve-apparel/", "https://meetyourkin.com/",
             ]
             page.locator(".client-trust").scroll_into_view_if_needed()
             if width == 390 and javascript and theme == "dark":
