@@ -16,6 +16,7 @@
 const env = (import.meta as unknown as { env?: Record<string, string | undefined> }).env ?? {};
 const FORM_ID = (env.PUBLIC_INTAKE_FORMSUBMIT_ID || 'kr8tiv@kr8tiv.io').trim();
 const CC = (env.PUBLIC_INTAKE_CC || '').trim();
+const DELIVERY_TIMEOUT_MS = 60000;
 export const INTAKE_ENDPOINT = `https://formsubmit.co/ajax/${FORM_ID}`;
 
 /** Minimum time a human needs before submitting (bots post instantly). */
@@ -33,9 +34,13 @@ export async function sendIntake(fields: Record<string, string>, opts: { subject
     _source: opts.site,
   };
   if (CC) body._cc = CC;
+
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), DELIVERY_TIMEOUT_MS);
   try {
     const resp = await fetch(INTAKE_ENDPOINT, {
       method: 'POST',
+      signal: controller.signal,
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(body),
     });
@@ -46,6 +51,8 @@ export async function sendIntake(fields: Record<string, string>, opts: { subject
     return { ok: true };
   } catch (err) {
     return { ok: false, reason: err instanceof Error ? err.message : String(err) };
+  } finally {
+    window.clearTimeout(timeout);
   }
 }
 

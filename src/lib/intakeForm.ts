@@ -282,12 +282,16 @@ export function initIntake(): void {
     if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Sending…'; }
     if (statusEl) { statusEl.textContent = 'Sending…'; statusEl.classList.remove('is-error'); }
 
+    const sendingNotice = window.setTimeout(() => {
+      if (statusEl) statusEl.textContent = 'Still sending. Keep this page open while the mail service responds.';
+    }, 8000);
     const res = await sendIntake(flat, {
       subject: `KR8TIV intake · ${data['name'] ?? 'unknown'} · ${data['company'] ?? ''}`.trim(),
       replyTo: String(data['email'] ?? ''),
       site: 'kr8tiv.io/start',
     });
 
+    window.clearTimeout(sendingNotice);
     submitting = false;
     const summaryEl = document.querySelector<HTMLElement>('#intake-summary');
     const pre = document.querySelector<HTMLElement>('#intake-summary-text');
@@ -314,9 +318,9 @@ export function initIntake(): void {
     } else {
       console.error('[intake] delivery failed:', res.reason);
       if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = 'Try again ↳'; }
-      if (statusEl) { statusEl.textContent = "Couldn't send. Your answers are saved: try again, or email them below."; statusEl.classList.add('is-error'); }
+      if (statusEl) { statusEl.textContent = "Delivery couldn’t be confirmed. Your answers are saved, and you can email them below."; statusEl.classList.add('is-error'); }
       if (title) title.textContent = 'Not sent yet.';
-      if (lead) lead.textContent = 'Something blocked the send (ad-blocker, network, or our form service). Your answers are saved in this browser. Email them to Matt with one click, or copy the summary.';
+      if (lead) lead.textContent = 'The mail service didn’t confirm delivery. Your answers are saved in this browser. You can email them to Matt or copy the summary.';
       if (openBtn) {
         openBtn.hidden = false; openBtn.textContent = 'Email it to Matt ↳';
         const subject = encodeURIComponent(`KR8TIV intake · ${data['name'] ?? ''} · ${data['company'] ?? ''}`);
