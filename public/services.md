@@ -36,7 +36,7 @@ KR8TIV is a creative studio in Edmonton, Alberta. Matt Haynes and the studio des
 - Phone: (780) 915-5471 (+1-780-915-5471)
 - Email: kr8tiv@kr8tiv.io
 - Start a project or book a free introductory call: https://kr8tiv.io/start/
-- Book a call: https://calendly.com/kr8tiv
+- Book a call: https://kr8tiv.io/book/
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
 - LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88
 - Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM/

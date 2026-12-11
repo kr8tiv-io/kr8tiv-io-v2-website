@@ -15,7 +15,8 @@
     var url = new URL(link.href);
     var method = '';
     if (url.protocol === 'tel:' && url.pathname === '+17809155471') method = 'phone';
-    else if (url.origin === 'https://calendly.com' && /^\/kr8tiv(?:\/|$)/.test(url.pathname)) method = 'calendly';
+    else if ((url.origin === location.origin && url.pathname === '/book/') ||
+             (url.origin === 'https://calendly.com' && /^\/kr8tiv(?:\/|$)/.test(url.pathname))) method = 'calendly';
     if (!method) return;
     gtag('event', 'contact_click', { method: method });
   });

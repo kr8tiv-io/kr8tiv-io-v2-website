@@ -1,0 +1,67 @@
+---
+import FormLayout from '@layouts/FormLayout.astro';
+
+const bookingUrl = 'https://calendly.com/kr8tiv/1-hour-meeting';
+---
+<FormLayout
+  title="Book an Introductory Call | KR8TIV"
+  description="Pick a time to talk with Matt Haynes about a web, brand, or design project."
+  canonical="/book/"
+  pageType="ContactPage"
+  currentNav="start"
+  breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Book a call', url: '/book/' }]}
+>
+  <main id="main" class="booking">
+    <header>
+      <h1>Book a call.</h1>
+      <p>Pick a time to talk with Matt about what you’re building.</p>
+    </header>
+    <div class="calendly-inline-widget" data-url={bookingUrl} data-resize="true"></div>
+    <footer>
+      <a href={bookingUrl}>Open Calendly directly <span aria-hidden="true">↗</span></a>
+      <a href="/start/">Send a project inquiry</a>
+    </footer>
+  </main>
+</FormLayout>
+
+<script>
+  const widget = document.querySelector<HTMLElement>('.calendly-inline-widget');
+
+  if (widget) {
+    const checkedInvitees = new Set<string>();
+
+    window.addEventListener('message', (message) => {
+      if (message.origin !== 'https://calendly.com' ||
+          message.source !== widget.querySelector('iframe')?.contentWindow) return;
+      if (message.data?.event !== 'calendly.event_scheduled') return;
+
+      const invitee = message.data.payload?.invitee?.uri;
+      if (typeof invitee !== 'string' || !invitee.startsWith('https://api.calendly.com/scheduled_events/')) return;
+      if (checkedInvitees.has(invitee)) return;
+
+      const track = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+      if (!track) return;
+
+      // Keep the vendor identifier local. GA4 receives only the event and booking source.
+      checkedInvitees.add(invitee);
+      track('event', 'invitee_meeting_scheduled', { booking_source: 'calendly_embed' });
+    });
+
+    const script = document.createElement('script');
+    script.src = 'https://assets.calendly.com/assets/external/widget.js';
+    script.async = true;
+    script.addEventListener('error', () => { widget.hidden = true; }, { once: true });
+    document.head.append(script);
+  }
+</script>
+
+<style>
+  .booking { max-inline-size: 1160px; margin-inline: auto; padding: clamp(7rem, 12vw, 9rem) 0 5rem; }
+  header, footer { padding-inline: clamp(1rem, 4vw, 3rem); }
+  header { margin-block-end: 1.75rem; }
+  h1 { margin: 0 0 .5rem; font: 400 clamp(3.75rem, 10vw, 7rem)/1 'Instrument Serif', Georgia, serif; }
+  p { color: var(--ink-muted); line-height: 1.55; }
+  .calendly-inline-widget:not(:empty) { block-size: 800px; }
+  footer { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-block-start: 1rem; }
+  a { display: inline-flex; align-items: center; gap: .45em; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .24em; }
+</style>

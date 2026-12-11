@@ -43,7 +43,7 @@ const LABELS: KinItem[] = [
   { x: 16, y: 76, my: 66, anchor: 'left',   text: 'PROCESS',     href: '/process/' },
   { x: 86, y: 74, my: 66, anchor: 'right',  text: 'START ↳',     href: '/start/' },
   { x: 30, y: 90, my: 79, anchor: 'left',   text: 'BUILD NOTES', href: '/build-notes/' },
-  { x: 70, y: 90, my: 79, anchor: 'right',  text: 'BOOK CALL ↳', href: 'https://calendly.com/kr8tiv', ext: true }
+  { x: 70, y: 90, my: 79, anchor: 'right',  text: 'BOOK CALL ↳', href: '/book/' }
 ];
 
 export function initKintsugi(): void {
