@@ -11,9 +11,7 @@
  *                            scrolls into view
  *  3. Page stitch reveal  — gold hairline draws across each section
  *                            border-top on view
- *  4. Marquee vinyl       — scroll velocity modulates the K-word
- *                            marquee speed; click a word → smooth
- *                            scroll to that step section
+ *  4. Marquee navigation  — click a K-word to jump to its process step
  *  5. Floating gold dust  — Three.js canvas with ambient particles
  *                            (offloaded to ./goldDust.ts)
  *  6. Battle cry hover    — battle-cry words pick up the same
@@ -267,37 +265,12 @@ function initStitchReveal(): void {
 
 /* ────────────────────────────────────────────────────────────
  * 4 · MARQUEE VINYL
- * Scroll velocity modulates animation-duration on the kword strips.
  * Hover a word → pause its strip + chromatic split. Click → smooth-
  * scroll to that step's section if its key matches a step ID.
  * ──────────────────────────────────────────────────────────── */
 function initMarqueeVinyl(): void {
   const strips = document.querySelectorAll<HTMLElement>('.kword-strip');
   if (!strips.length) return;
-
-  /* Velocity tracking — read scroll deltas at 60fps via rAF. */
-  let lastY = window.scrollY;
-  let lastT = performance.now();
-  let velNorm = 0;
-  const onScroll = (): void => {
-    const now = performance.now();
-    const dy = window.scrollY - lastY;
-    const dt = Math.max(1, now - lastT);
-    const v = Math.abs(dy) / dt;
-    velNorm = velNorm * 0.7 + Math.min(v / 4, 1) * 0.3;
-    lastY = window.scrollY;
-    lastT = now;
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-
-  const tick = (): void => {
-    const speed = 1 + velNorm * 4; // 1..5×
-    document.documentElement.style.setProperty('--marquee-speed', speed.toFixed(2));
-    /* Decay velocity when scrolling stops */
-    velNorm *= 0.94;
-    requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
 
   /* Hover + click on individual K-words */
   strips.forEach((strip) => {

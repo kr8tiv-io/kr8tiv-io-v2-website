@@ -124,7 +124,8 @@ nav .nav-mid {
   transition: opacity .5s cubic-bezier(.22, 1, .36, 1), transform .5s cubic-bezier(.22, 1, .36, 1);
 }
 nav .nav-mid a { color: var(--ink); opacity: .7; transition: opacity .4s var(--ease), color .4s var(--ease); }
-nav .nav-mid a:hover { opacity: 1; }
+nav .nav-mid a:hover,
+nav .nav-mid a:focus-visible { opacity: 1; }
 
 /* --- Multi-State behaviors: hero | body | final --- */
 nav[data-nav-state="hero"] { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
@@ -962,15 +963,8 @@ html.motion-off .marquee-inner span:hover { transform: none; }
 .svc-counter .n { display: block; font-family: 'Instrument Serif', serif; font-weight: 400; font-style: italic; font-size: 72px; color: var(--ink); letter-spacing: -.03em; line-height: .9; margin-bottom: 10px; }
 
 /* === Why === */
-/* Reduced from 200vh → 135vh after the user reported scroll feeling
-   sticky in this section. With the section at 200vh and .why-pin
-   sticky at 100vh, the user had to scroll 1 full extra viewport with
-   the pin held — compounded with .reel doing the same right after,
-   that was 2 full extra viewports of pin-time on the homepage scroll
-   path. 135vh keeps the sticky-pin reveal effect (~35vh of pin) but
-   releases the user 65vh sooner. */
-.why { position: relative; height: 135vh; isolation: isolate; }
-.why-pin { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+.why { position: relative; isolation: isolate; scroll-margin-block-start: 84px; }
+.why-atmosphere { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .why-bg { position: absolute; inset: 0; z-index: 0; }
 /* Opacity history: .4 (initial) → .62 (user asked brighter) → .37
    (user asked 40% less visible from the bright state). This softer
@@ -981,11 +975,11 @@ html.motion-off .marquee-inner span:hover { transform: none; }
   filter: contrast(1.04) saturate(1.08) brightness(1.08);
   transform: scale(1.06); transform-origin: 50% 68%;
 }
-.why-inner { position: relative; z-index: 2; height: 100%; display: grid; grid-template-columns: 1fr 1fr; align-items: center; max-width: 1440px; margin: 0 auto; padding: 0 64px; gap: 80px; }
+.why-inner { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; max-width: 1440px; margin: 0 auto; padding: clamp(4rem, 9svh, 8rem) clamp(2rem, 4.5vw, 4rem); gap: clamp(2rem, 5vw, 5rem); }
 .why-left .kanji { font-family: 'JetBrains Mono', monospace; font-size: 120px; color: var(--accent); line-height: 1; margin-bottom: 32px; filter: drop-shadow(0 0 40px rgba(255, 45, 74, .4)); }
 .why-left h2 { font-family: 'Instrument Serif', serif; font-size: clamp(72px, 9vw, 160px); line-height: .92; margin: 0; font-weight: 400; letter-spacing: -.03em; }
 .why-left h2 .it { font-style: italic; color: var(--blue); }
-.why-right { display: flex; flex-direction: column; gap: 48px; }
+.why-right { display: grid; gap: clamp(1.75rem, 4svh, 3rem); padding: clamp(1rem, 2.4vw, 2.25rem); background: color-mix(in srgb, var(--bg) 88%, transparent); }
 .why-right .q { border-left: 1px solid var(--edge); padding-left: 32px; }
 .why-right .q .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .3em; color: var(--ink-muted); text-transform: uppercase; margin-bottom: 16px; display: block; }
 .why-right .q p { font-family: 'Instrument Serif', serif; font-size: clamp(20px, 2.4vw, 34px); line-height: 1.3; font-weight: 400; letter-spacing: -.015em; margin: 0 0 12px; max-width: 32ch; }

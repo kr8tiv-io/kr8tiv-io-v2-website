@@ -1,23 +1,8 @@
 ---
-/**
- * Why / III · MANIFESTO section.
- *
- * Layering (back → front):
- *   0  .why-bg video       — full-bleed manifesto background loop
- *      .why-prism          — subtle chromatic bars overlay (softer than hero)
- *      .why-fade-top       — top fade-to-black, blends into prior section
- *      .why-fade-bot       — bottom fade-to-black, blends into next section
- *   2  .why-inner          — copy (kanji + title + 3 statement cards)
- *
- * The prism overlay here is deliberately ~60% the intensity of the hero
- * shader — this is a reading section, not a splash, so the chromatic
- * effect should feel like lit-from-behind stained glass rather than a
- * light show. Uses pure CSS gradients (no WebGL cost) keyed off a hue
- * ramp so it cycles magenta → gold across the width.
- */
+/** The manifesto text flows independently of the prism and video behind it. */
 ---
-<section class="why" id="why">
-  <div class="why-pin">
+<section class="why" id="why" aria-labelledby="why-heading">
+  <div class="why-atmosphere" aria-hidden="true">
     <div class="why-bg">
       {/* contactheader-1.mp4 — pulled from kr8tiv.io/contact/ as the
           hero loop the user wanted under the Why manifesto. 1920×1062,
@@ -41,44 +26,39 @@
       <span style="--h:320"></span>
     </div>
 
-    <!-- Fade-to-black gradients, top and bottom. Anchored to the pin
-         so they stay locked while the section scrolls its 200vh depth. -->
     <div class="why-fade why-fade-top" aria-hidden="true"></div>
     <div class="why-fade why-fade-bot" aria-hidden="true"></div>
+  </div>
 
-    <div class="why-inner">
-      <div class="why-left">
-        <div class="chapter-label mono" style="margin-bottom:24px"><span class="b"></span>III / MANIFESTO</div>
-        <div class="kanji">侍</div>
-        <h2 class="serif">
-          <span class="line"><span>Why do</span></span>
-          <span class="line"><span>we <span class="it">exist?</span></span></span>
-        </h2>
+  <div class="why-inner">
+    <div class="why-left">
+      <div class="chapter-label mono" style="margin-bottom:24px"><span class="b"></span>III / MANIFESTO</div>
+      <div class="kanji" aria-hidden="true">侍</div>
+      <h2 id="why-heading" class="serif">Why do<br />we <em class="it">exist?</em></h2>
+    </div>
+    {/* Rewritten. Every one of the three quotes here used to be a
+        compressed restatement of Doctrine 001 / 002 / 004 — the same
+        business card, the same partner we wished we had, the same
+        two whiskeys. A manifesto that repeats the doctrine is padding
+        with a chapter number on it. These three say what the doctrine
+        cannot: how the studio actually runs, and what it turns away.
+        Every claim is already true and stated elsewhere on the site
+        (ten clients a year, no account managers, 90 days on call). */}
+    <div class="why-right">
+      <div class="q">
+        <div class="tag">WHO DOES THE WORK</div>
+        <p>The person who shows you the work is the person who <em>made</em> it. No account layer, no handoff to a junior, nobody learning on your budget.</p>
+        <cite>Matt, founder</cite>
       </div>
-      {/* Rewritten. Every one of the three quotes here used to be a
-          compressed restatement of Doctrine 001 / 002 / 004 — the same
-          business card, the same partner we wished we had, the same
-          two whiskeys. A manifesto that repeats the doctrine is padding
-          with a chapter number on it. These three say what the doctrine
-          cannot: how the studio actually runs, and what it turns away.
-          Every claim is already true and stated elsewhere on the site
-          (ten clients a year, no account managers, 90 days on call). */}
-      <div class="why-right">
-        <div class="q">
-          <div class="tag">WHO DOES THE WORK</div>
-          <p>The person who shows you the work is the person who <em>made</em> it. No account layer, no handoff to a junior, nobody learning on your budget.</p>
-          <cite>Matt, founder</cite>
-        </div>
-        <div class="q">
-          <div class="tag">WHAT WE TURN DOWN</div>
-          <p>Ten clients a year. The number <em>is</em> the product: it is the only way the founder stays in every room and on every draft.</p>
-          <cite>Studio policy</cite>
-        </div>
-        <div class="q">
-          <div class="tag">WHEN WE SAY NO</div>
-          <p>Plenty of calls end with <em>you don&rsquo;t need us for this</em>. That answer costs us a project and earns the three that follow.</p>
-          <cite>Matt, founder</cite>
-        </div>
+      <div class="q">
+        <div class="tag">WHAT WE TURN DOWN</div>
+        <p>Ten clients a year. The number <em>is</em> the product: it is the only way the founder stays in every room and on every draft.</p>
+        <cite>Studio policy</cite>
+      </div>
+      <div class="q">
+        <div class="tag">WHEN WE SAY NO</div>
+        <p>Plenty of calls end with <em>you don&rsquo;t need us for this</em>. That answer costs us a project and earns the three that follow.</p>
+        <cite>Matt, founder</cite>
       </div>
     </div>
   </div>
@@ -193,9 +173,7 @@
   :global(.why-right .q) {
     position: relative;
     transition:
-      border-left-color .6s cubic-bezier(.22, 1, .36, 1),
-      padding-left .6s cubic-bezier(.22, 1, .36, 1),
-      transform .6s cubic-bezier(.22, 1, .36, 1);
+      border-left-color .6s cubic-bezier(.22, 1, .36, 1);
     cursor: default;
   }
   :global(.why-right .q::before) {
@@ -215,8 +193,6 @@
   }
   :global(.why-right .q:hover) {
     border-left-color: var(--accent-1);
-    padding-left: 44px;
-    transform: translateX(2px);
   }
   :global(.why-right .q:hover::before) { opacity: 1; }
   :global(.why-right .q p em) {
@@ -241,41 +217,5 @@
       transition: none;
     }
     :global(.why-left .kanji:hover) { transform: none; }
-    :global(.why-right .q:hover) { transform: none; }
   }
 </style>
-
-<script>
-  import { isPhoneClassTouch } from '@lib/devicePolicy';
-  // On mobile, responsive.css unpins the section (height: auto,
-  // position: relative). Don't create the ScrollTrigger pin either
-  // — it would manufacture extra scroll height that doesn't match
-  // the new layout. Keep the static prism/video composition, but
-  // skip downloading GSAP/ScrollTrigger when the section is unpinned.
-  const whyMobile =
-    window.matchMedia('(max-width: 960px)').matches ||
-    isPhoneClassTouch();
-  if (document.querySelector('.why') && !whyMobile) {
-    Promise.all([import('gsap'), import('gsap/ScrollTrigger')]).then(([gsapMod, stMod]) => {
-      const gsap = gsapMod.gsap;
-      const ScrollTrigger = stMod.ScrollTrigger;
-      gsap.registerPlugin(ScrollTrigger);
-      ScrollTrigger.create({
-        trigger: '.why', start: 'top top', end: 'bottom bottom',
-        pin: '.why-pin', pinSpacing: false
-      });
-      gsap.fromTo('.why-bg video',
-        { scale: 1.06 },
-        { scale: 1.16, ease: 'none',
-          scrollTrigger: { trigger: '.why', start: 'top top', end: 'bottom top', scrub: true }
-        });
-      gsap.utils.toArray('.why-right .q').forEach((q: unknown, i: number) => {
-        gsap.fromTo(q as Element,
-          { opacity: 0, x: 40 },
-          { opacity: 1, x: 0, duration: 1.1, ease: 'power3.out', delay: i * 0.14,
-            scrollTrigger: { trigger: q as Element, start: 'top 80%' }
-          });
-      });
-    }).catch((err) => console.error('[KR8·why] GSAP import failed:', err));
-  }
-</script>

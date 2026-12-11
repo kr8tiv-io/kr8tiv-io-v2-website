@@ -18,6 +18,7 @@ Studio ventures shown include EVOLVE Apparel, Aurora Ventures, Meet Your KIN, KR
 - Aurora Ventures website: https://kr8tiv.io/work/aurora-ventures/
 - Final Finish Epoxy branding and website preview: https://kr8tiv.io/work/final-finish-epoxy/
 - Tina Campbell Photography portfolio demo: https://kr8tiv.io/work/tina-campbell-photography/
+- Aura Homes concept design, architectural renders, brand kit and website: https://kr8tiv.io/work/aura-homes/
 
 ## Contact
 

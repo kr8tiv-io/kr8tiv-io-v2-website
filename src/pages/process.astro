@@ -252,8 +252,10 @@ const processFaqs = [
   <!-- ============================ KWORD MARQUEE ROW 1 ============================ -->
   <div class="kword-strip" aria-hidden="true">
     <div class="kword-inner">
-      {[...kwords, ...kwords].map((w) => (
-        <><span class="k">{w}</span><span class="dot">●</span></>
+      {[0, 1].map(() => (
+        <div class="kword-group">
+          {kwords.map((w) => <><span class="k">{w}</span><span class="dot">●</span></>)}
+        </div>
       ))}
     </div>
   </div>
@@ -275,8 +277,10 @@ const processFaqs = [
   <!-- ============================ KWORD MARQUEE ROW 2 (reverse) ============================ -->
   <div class="kword-strip reverse" aria-hidden="true">
     <div class="kword-inner">
-      {[...kwords.slice().reverse(), ...kwords.slice().reverse()].map((w) => (
-        <><span class="k">{w}</span><span class="dot">●</span></>
+      {[0, 1].map(() => (
+        <div class="kword-group">
+          {kwords.map((w) => <><span class="k">{w}</span><span class="dot">●</span></>)}
+        </div>
       ))}
     </div>
   </div>

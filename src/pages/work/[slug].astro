@@ -20,7 +20,7 @@ const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1
   description={project.description}
   canonical={canonical}
   pageType="CaseStudy"
-  article={{ publishedTime: '2026-12-10', section: 'Selected work' }}
+  article={{ publishedTime: project.published ?? '2026-12-10', modifiedTime: '2026-12-11', section: 'Selected work' }}
   ogImage={card.poster}
   ogImageAlt={card.alt}
   currentNav="work"
@@ -36,6 +36,7 @@ const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1
       <p class="project-meta">{project.category} <span>{project.status}</span></p>
       <h1>{project.name}</h1>
       <p class="project-dek">{project.description}</p>
+      <dl class="project-scope"><dt>What we made</dt><dd>{project.scope}</dd></dl>
       {project.destination && <a class="project-visit" href={project.destination.href}>{project.destination.label} <span aria-hidden="true">↗</span></a>}
     </header>
 
@@ -87,6 +88,9 @@ const heroDimensions = project.slug === 'tina-campbell-photography' ? { width: 1
   h1, h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; text-wrap: balance; }
   h1 { margin: 0; font-size: clamp(3.5rem, 9vw, 8.25rem); line-height: .96; letter-spacing: -.032em; }
   .project-dek { max-inline-size: 58ch; margin-block: 1.2rem .6rem; color: var(--ink-muted); font-size: clamp(1.1rem, 2vw, 1.42rem); line-height: 1.55; }
+  .project-scope { margin-block: .85rem .2rem; max-inline-size: 58ch; }
+  .project-scope dt { font-weight: 600; margin-block-end: .2rem; }
+  .project-scope dd { margin: 0; color: var(--ink-muted); line-height: 1.55; }
   .project-figure { margin: 0; }
   .project-figure img { display: block; inline-size: 100%; block-size: auto; border: 1px solid var(--edge); }
   figcaption { margin-block-start: .75rem; }

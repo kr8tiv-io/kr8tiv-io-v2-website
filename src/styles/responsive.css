@@ -22,10 +22,9 @@
   .stmt .n { font-size: 14px; }
 
   /* Why / Manifesto — stack kanji+title above the three quotes */
-  .why { height: auto; }
-  .why-pin { position: relative; height: auto; min-height: 100vh; padding: 80px 0; }
+  .why { scroll-margin-block-start: 76px; }
   .why-inner {
-    grid-template-columns: 1fr; padding: 0 32px; gap: 40px;
+    grid-template-columns: 1fr; padding-inline: 32px; gap: 40px;
     align-items: start;
   }
   .why-left .kanji { font-size: 88px; margin-bottom: 20px; }
@@ -275,8 +274,7 @@
   /* === Why / Manifesto === */
   .why-left .kanji { font-size: 72px; }
   .why-left h2 { font-size: clamp(40px, 10vw, 72px) !important; }
-  .why-inner { padding: 0 24px; }
-  .why-right { max-width: 100%; overflow: hidden; }
+  .why-inner { padding-inline: 24px; }
   .why-right .q { padding-left: 20px; }
   .why-right .q,
   .why-right .q .tag { max-width: 100%; }
@@ -454,7 +452,7 @@
   }
 
   .kword-strip { padding: 18px 0; }
-  .kword-inner { font-size: 34px; gap: 28px; }
+  .kword-inner { font-size: 34px; }
   .battle-cry { padding: 80px 20px; gap: 28px; }
   .battle-cry h2 { font-size: clamp(48px, 13vw, 96px) !important; }
   .battle-cry .tag { font-size: 11px; padding-left: 16px; }
@@ -580,6 +578,15 @@
   .reel-inner h2 { font-size: clamp(36px, 11vw, 64px) !important; }
 }
 
+
+/* Compact lockup keeps the menu and call pill fully inside narrow screens. */
+@media (max-width: 380px) {
+  nav { padding-inline: 12px; column-gap: 8px; }
+  nav .brand { gap: 0; font-size: 0; letter-spacing: 0; }
+  nav .brand em { font-size: 16px; margin-inline-end: 0; }
+}
+
+
 /* =====================================================================
    Landscape phones (≤ 900w × ≤ 500h) — many clamps rely on vh, be
    careful with tall titles in short landscape. Reduce vertical padding
@@ -588,7 +595,6 @@
 @media (max-height: 500px) and (max-width: 900px) {
   .hero.hero-reveal { height: 100vh; min-height: 480px; }
   .hero.hero-reveal .hero-title { font-size: clamp(28px, 6vw, 44px) !important; }
-  .why-pin { min-height: auto; padding: 40px 0; }
   .big-cta { padding: 50px 20px 80px; }
 }
 

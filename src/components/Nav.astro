@@ -18,9 +18,10 @@
  *   · current — active page key. One of: 'home' | 'process' | 'start' | 'other'
  */
 export interface Props {
+  initialState?: 'hero' | 'body';
   current?: 'home' | 'process' | 'start' | 'work' | 'terms' | 'services' | 'other';
 }
-const { current = 'home' } = Astro.props;
+const { current = 'home', initialState = 'hero' } = Astro.props;
 const base = current === 'home' ? '' : '/';
 
 const midLinks = [
@@ -37,7 +38,7 @@ const midLinks = [
   { href: '/services/',       label: 'SERVICES', key: 'services' }
 ];
 ---
-<nav data-nav-state="hero">
+<nav data-nav-state={initialState}>
   <div class="brand">
     <em>侍</em> KR8TIV /
     <svg class="brand-mark" viewBox="0 0 1800 600" aria-label="kr8tiv">

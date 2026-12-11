@@ -68,7 +68,7 @@ The Edmonton studio designs brands, websites, signs, and marketing. Business AI 
 
 ### How do I start a project with KR8TIV?
 
-The easiest way is to book a free, no-obligation call on our booking page. If we're a fit, we move forward; if we're not, we'll point you somewhere that is. You can also fill out the full intake questionnaire at /start/ or email kr8tiv@kr8tiv.io directly.
+The easiest way is to book a free, no-obligation call on our booking page. If we're a fit, we move forward; if we're not, we'll point you somewhere that is. You can also fill out the short project inquiry at /start/ or email kr8tiv@kr8tiv.io directly.
 
 ### What does a KR8TIV project cost?
 

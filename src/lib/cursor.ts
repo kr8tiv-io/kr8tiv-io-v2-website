@@ -101,7 +101,7 @@ export function initCursor(): CursorController | null {
 
   // Default targets. Consumers can add `data-cursor="..."` to any element
   // to opt into a state without code changes.
-  document.querySelectorAll<HTMLElement>('nav .nav-mid a').forEach((a) => registerZone(a, 'link', a.textContent?.trim().toLowerCase() ?? ''));
+  // Keep navigation labels in the header. The expanded cursor can cover its neighbors.
   document.querySelectorAll<HTMLElement>('#music-btn, #theme-btn, #motion-toggle, .white-light-btn').forEach((el) => registerZone(el, 'magnetic'));
   document.querySelectorAll<HTMLElement>('.work-card, .svc-frame').forEach((el) => registerZone(el, 'media', 'play'));
   document.querySelectorAll<HTMLElement>('.variant-bar a').forEach((el) => registerZone(el, 'link', el.getAttribute('title')?.split(':')[1]?.trim().toLowerCase() ?? ''));

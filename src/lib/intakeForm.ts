@@ -3,8 +3,6 @@
  *
  * Responsibilities:
  *   • Choice / tier button state toggling (radio + multi-select)
- *   • Section scroll-spy for the sticky sidebar nav
- *   • Progress bar synced to field-completion percentage
  *   • LocalStorage autosave so progress survives refresh
  *   • Drag-and-drop file list
  *   • Submit: serialize to text summary, prefill mailto, copy-to-clipboard
@@ -60,52 +58,20 @@ export function initIntake(): void {
     }
   } catch {}
 
-  // ============ Choice / tier buttons ============
-  // Each `.choice` has a hidden <input>. Clicking toggles checked state and
-  // updates the underlying input.value so form.serialize picks it up.
-  const updateChoice = (el: HTMLElement): void => {
-    const input = el.querySelector<HTMLInputElement>('input');
+  // Restore draft selections and let native labels and inputs handle activation.
+  const choices = root.querySelectorAll<HTMLLabelElement>('.choice');
+  choices.forEach((choice) => {
+    const input = choice.querySelector('input');
     if (!input) return;
-    const name = input.name;
-    const type = input.type;
-    if (type === 'radio') {
-      // Uncheck siblings with same name.
-      root.querySelectorAll<HTMLElement>(`.choice input[name="${CSS.escape(name)}"]`).forEach((sib) => {
-        const parent = sib.closest<HTMLElement>('.choice');
-        if (parent) parent.classList.remove('checked');
-      });
-      el.classList.add('checked');
-      input.checked = true;
-    } else {
-      el.classList.toggle('checked');
-      input.checked = el.classList.contains('checked');
-    }
-    autosave();
-  };
-
-  // Restore checked state from storage + wire click handlers.
-  root.querySelectorAll<HTMLElement>('.choice, .tier').forEach((el) => {
-    const input = el.querySelector<HTMLInputElement>('input');
-    if (!input) return;
-    const name = input.name;
-    const val = input.value;
-    const saved = state.fields[name];
-    if (saved !== undefined) {
-      if (Array.isArray(saved)) {
-        if (saved.includes(val)) { el.classList.add('checked'); input.checked = true; }
-      } else if (saved === val) {
-        el.classList.add('checked'); input.checked = true;
-      }
-    }
-    el.addEventListener('click', (e) => {
-      // Only fire when the click isn't on the underlying input (prevents double-toggle).
-      if ((e.target as HTMLElement).tagName === 'INPUT') return;
-      // .choice is a <label>: without this, the label's native activation
-      // re-toggles the checkbox right after we set it, so multi-select
-      // options looked selected but were never actually checked or sent.
-      e.preventDefault();
-      updateChoice(el);
-    });
+    const saved = state.fields[input.name];
+    input.checked = Array.isArray(saved) ? saved.includes(input.value) : saved === input.value;
+    choice.classList.toggle('checked', input.checked);
+  });
+  root.querySelectorAll<HTMLInputElement>('.intake-consent input').forEach((input) => {
+    input.checked = state.fields[input.name] === input.value;
+  });
+  root.addEventListener('change', () => {
+    choices.forEach((choice) => choice.classList.toggle('checked', choice.querySelector('input')?.checked === true));
   });
 
   // ============ Plain inputs / textareas / selects ============
@@ -116,8 +82,6 @@ export function initIntake(): void {
     if (!name) return;
     const saved = state.fields[name];
     if (saved !== undefined && typeof saved !== 'object') { el.value = String(saved); }
-    el.addEventListener('input', autosave);
-    el.addEventListener('change', autosave);
   });
 
   // ============ Range sliders — update numeric label ============
@@ -184,65 +148,34 @@ export function initIntake(): void {
     });
   }
 
-  // ============ Section scroll-spy + progress ============
-  const sections = root.querySelectorAll<HTMLElement>('.intake-section');
-  const navLinks = document.querySelectorAll<HTMLAnchorElement>('.intake-nav a');
-  const progBar = document.querySelector<HTMLElement>('#intake-progress-fill');
-
-  const spy = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (!e.isIntersecting) return;
-      const id = (e.target as HTMLElement).id;
-      navLinks.forEach((a) => {
-        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
-      });
+  const details = root.querySelector<HTMLDetailsElement>('#intake-more');
+  const detailNames = new Set(Array.from(details?.querySelectorAll<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>('[name]') ?? [], (field) => field.name));
+  const defaultRanges = new Map(Array.from(details?.querySelectorAll<HTMLInputElement>('input[type="range"]') ?? [], (field) => [field.name, field.defaultValue]));
+  if (details) {
+    details.open = attachments.length > 0 || [...detailNames].some((key) => {
+      const saved = state.fields[key];
+      return Boolean(saved && saved !== defaultRanges.get(key));
     });
-  }, { rootMargin: '-45% 0px -45% 0px' });
-  sections.forEach((s) => spy.observe(s));
-
-  function updateProgress(): void {
-    const required = root.querySelectorAll<HTMLInputElement>('[required]');
-    let filled = 0;
-    required.forEach((el) => {
-      if (el.type === 'radio' || el.type === 'checkbox') {
-        const name = el.name;
-        if (root.querySelector(`[name="${CSS.escape(name)}"]:checked`)) filled++;
-      } else if ((el.value ?? '').trim()) { filled++; }
-    });
-    const pct = required.length ? (filled / required.length) * 100 : 0;
-    if (progBar) progBar.style.width = pct.toFixed(0) + '%';
-    const pctText = document.querySelector<HTMLElement>('#intake-pct');
-    if (pctText) pctText.textContent = pct.toFixed(0) + '%';
   }
 
   function autosave(): void {
-    const data = serialize();
-    state.fields = data;
+    if (delivered) return;
+    state.fields = serialize();
     state.attachments = attachments;
     saveState(state);
-    updateProgress();
-    // Mark sections "done" in nav if all their required fields are filled.
-    sections.forEach((s) => {
-      const reqs = s.querySelectorAll<HTMLInputElement>('[required]');
-      let allFilled = reqs.length > 0;
-      reqs.forEach((el) => {
-        if (el.type === 'radio' || el.type === 'checkbox') {
-          if (!root.querySelector(`[name="${CSS.escape(el.name)}"]:checked`)) allFilled = false;
-        } else if (!(el.value ?? '').trim()) { allFilled = false; }
-      });
-      const link = document.querySelector(`.intake-nav a[href="#${s.id}"]`);
-      if (link) link.classList.toggle('done', allFilled);
-    });
   }
+
+  let delivered = false;
+  let submitting = false;
   root.addEventListener('input', autosave);
-  updateProgress();
-  autosave();
+  root.addEventListener('change', autosave);
 
   // ============ Serialize to object ============
-  function serialize(): Record<string, string | string[]> {
+  function serialize(includeDetails = true): Record<string, string | string[]> {
     const fd = new FormData(root);
     const out: Record<string, string | string[]> = {};
     for (const [key, raw] of fd.entries()) {
+      if (!includeDetails && detailNames.has(key)) continue;
       const val = String(raw);
       if (out[key] === undefined) out[key] = val;
       else if (Array.isArray(out[key])) (out[key] as string[]).push(val);
@@ -256,6 +189,7 @@ export function initIntake(): void {
   const errorBox = document.querySelector<HTMLElement>('#intake-errors');
   const statusEl = document.querySelector<HTMLElement>('#intake-status');
   const submitBtn = root.querySelector<HTMLButtonElement>('button[type="submit"]');
+  if (submitBtn) submitBtn.disabled = false;
 
   const labelFor = (el: HTMLElement): string => {
     const field = el.closest('.field, .consent');
@@ -294,7 +228,7 @@ export function initIntake(): void {
     root.querySelectorAll<HTMLInputElement>('[data-required-group]').forEach((el) =>
       groupCheck(el, 'Pick at least one.'));
     root.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[required]').forEach((el) => {
-      if (el.type === 'radio' || el.type === 'checkbox') { groupCheck(el as HTMLInputElement, 'Choose one option.'); return; }
+      if (el.type === 'radio' || el.type === 'checkbox') { groupCheck(el as HTMLInputElement, 'Please agree to be contacted about this project.'); return; }
       const v = (el.value || '').trim();
       if (!v) { const msg = `${labelFor(el)} is required.`; flag(el, msg); errs.push({ el, msg }); return; }
       if (el.type === 'email' && !EMAIL_RE.test(v)) { const msg = 'Enter a valid email address.'; flag(el, msg); errs.push({ el, msg }); }
@@ -315,9 +249,10 @@ export function initIntake(): void {
 
   // ============ Submit ============
   // Delivery goes through FormSubmit's AJAX route (see intakeDelivery.ts).
-  // The success panel only appears after FormSubmit answers success:"true".
+  // A lead event is recorded after FormSubmit accepts the inquiry.
   root.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (submitting || delivered) return;
     const errs = validate();
     if (errs.length) {
       errorBox?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -326,22 +261,24 @@ export function initIntake(): void {
       if (statusEl) { statusEl.textContent = 'Not sent yet. Fix the highlighted fields.'; statusEl.classList.add('is-error'); }
       return;
     }
-    const data = serialize();
+    const data = serialize(details?.open === true);
+    const includedAttachments = details?.open ? attachments : [];
     // Spam guards: honeypot filled, or submitted faster than a human could.
     const honey = String(data['_honey'] ?? '').trim();
     if (honey || Date.now() - startedAt < MIN_FILL_MS) {
       if (statusEl) { statusEl.textContent = 'Hmm, that was fast. Give it a second and try again.'; statusEl.classList.add('is-error'); }
       return;
     }
-    const summary = buildSummary(data, attachments);
+    const summary = buildSummary(data, includedAttachments);
     const flat: Record<string, string> = {};
     for (const [k, v] of Object.entries(data)) {
-      if (k.startsWith('_') || k === 'attachments') continue;
+      if (k.startsWith('_') || k === 'attachments' || !v) continue;
       flat[k] = Array.isArray(v) ? v.join(', ') : v;
     }
-    if (attachments.length) flat['attachments_to_follow'] = attachments.map((f) => f.name).join(', ');
+    if (includedAttachments.length) flat['attachments_to_follow'] = includedAttachments.map((f) => f.name).join(', ');
     flat['summary'] = summary;
 
+    submitting = true;
     if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Sending…'; }
     if (statusEl) { statusEl.textContent = 'Sending…'; statusEl.classList.remove('is-error'); }
 
@@ -351,6 +288,7 @@ export function initIntake(): void {
       site: 'kr8tiv.io/start',
     });
 
+    submitting = false;
     const summaryEl = document.querySelector<HTMLElement>('#intake-summary');
     const pre = document.querySelector<HTMLElement>('#intake-summary-text');
     const openBtn = document.querySelector<HTMLButtonElement>('#intake-mail-open');
@@ -364,11 +302,12 @@ export function initIntake(): void {
     };
 
     if (res.ok) {
+      delivered = true;
       try { localStorage.removeItem(STORAGE_KEY); } catch {}
       const track = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
       track?.('event', 'generate_lead', { method: 'intake_submit' });
       if (title) title.textContent = 'Intake sent.';
-      if (lead) lead.textContent = 'Matt has your brief and replies within 24h on weekdays. A copy of what you sent is below. Attachments: reply to his email or send them to kr8tiv@kr8tiv.io with your name in the subject.';
+      if (lead) lead.textContent = 'Matt has your brief and replies within 24h on weekdays. A copy of what you sent is below.';
       if (openBtn) openBtn.hidden = true;
       if (submitBtn) submitBtn.textContent = '✓ Sent';
       if (statusEl) statusEl.textContent = 'Sent. Matt replies within 24h on weekdays.';
@@ -399,7 +338,7 @@ export function initIntake(): void {
 
   function buildSummary(data: Record<string, string | string[]>, files: Attachment[]): string {
     const sectionOrder = [
-      ['HELLO', ['name', 'email', 'company', 'role']],
+      ['HELLO', ['name', 'email', 'company', 'role', 'phone', 'where']],
       ['PROJECT BASICS', ['project_type', 'project_stage', 'project_desc']],
       ['TIMELINE', ['start_date', 'launch_date', 'urgency']],
       ['BUDGET', ['budget_tier', 'payment_pref']],
@@ -408,12 +347,14 @@ export function initIntake(): void {
       ['COMPETITORS', ['competitor_1', 'competitor_1_note', 'competitor_2', 'competitor_2_note', 'competitor_3', 'competitor_3_note']],
       ['TECH', ['current_site', 'cms_pref', 'integrations']],
       ['DESIGN', ['tone_luxury', 'tone_volume', 'tone_era', 'references', 'avoid']],
-      ['FINAL', ['process_ack', 'mailing_list', 'privacy_consent']]
+      ['CONSENT', ['privacy_consent']]
     ] as const;
     let out = 'KR8TIV INTAKE FORM\n' + '='.repeat(50) + '\n\n';
     sectionOrder.forEach(([title, keys]) => {
+      const included = keys.filter((k) => data[k]);
+      if (!included.length) return;
       out += '─── ' + title + ' ───\n';
-      keys.forEach((k) => {
+      included.forEach((k) => {
         const v = data[k];
         if (v === undefined || v === '') return;
         const display = Array.isArray(v) ? v.join(', ') : v;

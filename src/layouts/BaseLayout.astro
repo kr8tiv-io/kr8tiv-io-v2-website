@@ -38,6 +38,7 @@ export interface Props {
   faqs?: FaqItem[];
   howTo?: { name: string; description: string; totalTime?: string; steps: HowToStep[] };
   keywords?: string[];
+  navInitial?: 'hero' | 'body';
   currentNav?: 'home' | 'process' | 'start' | 'work' | 'terms' | 'services' | 'other';
   /** Above-the-fold image to preload for LCP (e.g. a hero poster). */
   lcpImage?: string;
@@ -61,12 +62,13 @@ const {
   howTo,
   keywords,
   currentNav = 'home',
+  navInitial,
   lcpImage,
   noIndex = false
 } = Astro.props;
 ---
 <!DOCTYPE html>
-<html lang="en-CA" data-theme="dark" data-variant={variant}>
+<html lang="en-CA" data-theme="dark" data-variant={variant} data-nav-initial={navInitial}>
 <head>
   <!-- Theme bootstrap: runs before first paint so there is no flash.
        Dark is ALWAYS the first-visit default, whatever the OS setting.
@@ -164,7 +166,7 @@ const {
   <div class="cur" id="cur"><span class="l" id="cur-l"></span></div>
   <div class="prog" id="prog"></div>
 
-  <Nav current={currentNav} />
+  <Nav current={currentNav} initialState={navInitial} />
 
   <main>
     <slot />

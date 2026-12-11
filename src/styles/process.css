@@ -193,14 +193,20 @@ html.motion-off .process-hero-fx .prism-sweep { display: none; }
 .kword-strip.reverse .kword-inner { animation-direction: reverse; }
 .kword-inner {
   display: flex;
-  white-space: nowrap;
-  gap: 42px;
-  animation: kword-scroll 34s linear infinite;
+  width: max-content;
+  animation: kword-scroll 160s linear infinite;
   font-family: 'Instrument Serif', serif;
   font-style: italic;
   font-size: clamp(40px, 6.4vw, 108px);
   line-height: 1;
   letter-spacing: -.02em;
+}
+.kword-group {
+  display: flex;
+  flex: none;
+  white-space: nowrap;
+  gap: clamp(20px, 3vw, 42px);
+  padding-inline-end: clamp(20px, 3vw, 42px);
 }
 .kword-inner .k { color: var(--ink); transition: color .6s cubic-bezier(.22, 1, .36, 1); }
 .kword-inner .k:hover { color: var(--accent-1); }
@@ -909,11 +915,6 @@ html[data-theme="light"] .kin-thread-anchor.lit line {
 .stitch-on::before { width: min(880px, 88vw); }
 
 /* ──── 4 · MARQUEE VINYL ─────────────────────────────────────────── */
-/* Speed comes from a CSS variable updated by JS based on scroll
-   velocity. Strip animation-duration is 60s ÷ uMarqueeSpeed. */
-.kword-strip .kword-inner {
-  animation-duration: calc(60s / var(--marquee-speed, 1)) !important;
-}
 .kword-strip.paused .kword-inner {
   animation-play-state: paused;
 }

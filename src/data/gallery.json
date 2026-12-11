@@ -158,5 +158,15 @@
     "poster": "/kr8tiv-assets/portfolio/tina-campbell-portfolio.webp",
     "alt": "Tina Campbell photograph of a model in a crimson gown on a vintage teal pickup",
     "video": null
+  },
+  {
+    "order": 17,
+    "name": "Aura Homes",
+    "url": "/work/aura-homes/",
+    "category": "STUDIO PROJECT / CONCEPT + BRAND",
+    "description": "A creative concept for rooms close to nature, from the first render and brand kit to the finished website.",
+    "poster": "/kr8tiv-assets/portfolio/aura-homes-meadow.webp",
+    "alt": "An Aura Homes concept render of a dark room with a warm interior in a meadow",
+    "video": null
   }
 ]

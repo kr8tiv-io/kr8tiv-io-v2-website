@@ -6,6 +6,8 @@ type ProjectStudy = {
   title: string;
   category: string;
   status: string;
+  scope: string;
+  published?: string;
   description: string;
   caption: string;
   sections: { title: string; text: string }[];
@@ -21,6 +23,7 @@ export const projectStudies: ProjectStudy[] = [
     title: '2240 Speed Shop Website Design',
     category: 'Automotive web design',
     status: 'Live website',
+    scope: 'Automotive website design, workshop art direction, restoration service pages and project inquiries.',
     description: 'KR8TIV built a website for an east Edmonton restoration shop that lets the cars do the talking and gives owners a clear way to start a build.',
     caption: 'The live homepage puts the workshop and the cars in the foreground.',
     sections: [
@@ -39,6 +42,7 @@ export const projectStudies: ProjectStudy[] = [
     title: 'PrimeTime Contractors Branding & Website',
     category: 'Industrial brand identity and web design',
     status: 'Live website and print design',
+    scope: 'Logo and visual identity, industrial contractor website, business cards, letterhead and email signature.',
     description: 'A brand identity and website for Ramzi Adam’s Alberta scaffolding company, built around a wordmark with a detail straight off the job site.',
     caption: 'Scaffolding and the Alberta landscape set the tone for PrimeTime’s website.',
     sections: [
@@ -59,6 +63,7 @@ export const projectStudies: ProjectStudy[] = [
     title: 'Aurora Ventures Website & Art Direction',
     category: 'Venture studio website',
     status: 'Live studio project',
+    scope: 'Venture studio positioning, web design, motion and digital art direction.',
     description: 'A cinematic web identity for Aurora Ventures, a blockchain venture studio with a portfolio of its own projects and a practice that works with founders.',
     caption: 'The Aurora wordmark and cold light establish the venture studio’s visual language.',
     sections: [
@@ -78,6 +83,7 @@ export const projectStudies: ProjectStudy[] = [
     category: 'Outdoor apparel ecommerce',
     status: 'Live studio project',
     description: 'A standalone online shop and Canadian field journal for EVOLVE Apparel, a Western Canadian outdoor label with made-to-order clothing.',
+    scope: 'Outdoor apparel brand, ecommerce storefront, product pages and a Canadian travel journal.',
     caption: 'The EVOLVE storefront opens with the Western Canadian landscape that shaped the brand.',
     sections: [
       { title: 'Start with a place people recognize.', text: 'The line runs from prairie to peaks and boreal forest to coast. The storefront pairs that idea with a dark palette, a silver wordmark and a flash of aurora green. Pieces like the Believer tee give the label its own personality. The product details and size choices stay practical, even when Bigfoot is in the picture.' },
@@ -97,6 +103,7 @@ export const projectStudies: ProjectStudy[] = [
     title: 'Final Finish Epoxy Branding & Website Preview',
     category: 'Brand system, print and website',
     status: 'Staging project',
+    scope: 'Brand kit, business-card concepts, flooring website and motion-led material studies.',
     description: 'A website rebuild and brand system for an Edmonton floor-coating company, designed to show what a finished floor looks like before a customer asks for a quote.',
     caption: 'The KR8TIV staging build leads with the coating itself and a visible quote path.',
     sections: [
@@ -116,6 +123,7 @@ export const projectStudies: ProjectStudy[] = [
     title: 'Tina Campbell Photography Portfolio Design',
     category: 'Photography portfolio and motion',
     status: 'Staging demo',
+    scope: 'Photography portfolio design, runway and editorial galleries, motion, and shoot inquiry flow.',
     description: 'A fashion, runway and portrait photography portfolio for Tina Campbell that uses editorial pacing, a film-strip archive and the Edmonton skyline as part of the story.',
     caption: 'The staging portfolio opens with a crimson gown from Tina Campbell’s photography. Photograph by Tina Campbell.',
     sections: [
@@ -126,6 +134,28 @@ export const projectStudies: ProjectStudy[] = [
     related: [
       { label: 'Edmonton web design', href: '/services/web-design-edmonton/' },
       { label: 'Motion and 3D', href: '/services/motion-3d-edmonton/' }
+    ]
+  },
+  {
+    slug: 'aura-homes',
+    name: 'Aura Homes',
+    title: 'Aura Homes Concept Design, Renders & Branding',
+    category: 'Creative concept, visual identity and website',
+    status: 'Studio concept',
+    published: '2026-12-11',
+    description: 'An imaginative brand for rooms close to nature. KR8TIV developed the Aura Homes concepts, architectural renders, brand kit, copy and website.',
+    scope: 'Creative concept design, architectural rendering, art direction, visual identity, brand kit, brand language and website.',
+    caption: 'An exterior concept render of an Aura room set low in a meadow.',
+    sections: [
+      { title: 'Design the room from the outside in.', text: 'Aura started with the idea of adding one finished room to land someone already has. We made a series of architectural renders so people could picture it from the field, from the doorway and from a seat inside. The smoked exterior sits back in the landscape. Oak and warm light pull you in. The sequence lets someone imagine using the room before they get to the specifications.' },
+      { title: 'A quiet identity with a little mischief.', text: 'The brand kit pairs the triangular mark with obsidian, alabaster and bronze. We wrote the language around a simple idea: one beautiful room at a time. The website carries that voice from the first scene into the room collection and the waitlist. This is a creative concept and brand study. The images show how the spaces were envisioned.' }
+    ],
+    detail: { file: 'aura-homes-interior.webp', alt: 'Aura Homes interior concept render showing warm oak and an open view of the meadow', width: 1440, height: 900 },
+    destination: { label: 'Visit Aura Homes', href: 'https://aurahomes.fun/' },
+    related: [
+      { label: 'Brand identity design', href: '/services/branding/' },
+      { label: 'Motion and 3D', href: '/services/motion-3d-edmonton/' },
+      { label: 'Edmonton web design', href: '/services/web-design-edmonton/' }
     ]
   }
 ];

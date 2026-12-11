@@ -113,6 +113,8 @@ Build the site around the different buyers you actually have. Say where you work
 
 KR8TIV’s [web design](/services/web-design-edmonton/) and [branding](/services/branding/) work follows that same order: the offer and the evidence, then the look. Evolve is one live example, with the numbers above according to KR8TIV.
 
+For another Alberta example, see how the [PrimeTime Contractors website](/work/primetime-contractors/) gives industrial buyers a clear path to the service they need. [EVOLVE Apparel](/work/evolve-apparel/) tells a separate story about building a storefront and field journal around a related brand.
+
 ## Frequently asked questions
 
 ### Who built the Evolve Eco Blasting website?
