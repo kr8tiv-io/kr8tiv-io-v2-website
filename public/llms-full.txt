@@ -100,6 +100,12 @@ Each line is a title, one sentence, and the URL. Read the page for the full answ
 - Packaging that still works when printed. The standout mark has to survive the dieline, the stock, and the shelf. https://kr8tiv.io/blog/packaging-design-that-stands-out-canada/
 - Signage that attracts customers. The sign has to be readable by the person who is actually walking or driving past. https://kr8tiv.io/blog/signage-that-attracts-customers-edmonton/
 
+- Website handoff. Verify business access to the domain, platform and search accounts, save a backup, and test a live enquiry. https://kr8tiv.io/blog/website-handoff-checklist/
+- Business card print files. Check the printer’s trim, bleed, safe area and finish rules. Review a proof at actual size. https://kr8tiv.io/blog/business-card-print-file-checklist/
+- Small business marketing budget. Work back from direct job costs and your close rate, then run one capped test. https://kr8tiv.io/blog/small-business-marketing-budget-canada/
+- A small business social media calendar. Use four weeks to answer customer questions and show real work in eight posts. https://kr8tiv.io/blog/social-media-content-calendar-small-business/
+- Replacing an Edmonton storefront sign. Compare a new face, repair and replacement after checking landlord criteria and the permit path. https://kr8tiv.io/blog/replace-storefront-sign-edmonton/
+
 ## Studio pages
 
 - Home: https://kr8tiv.io/

@@ -9,6 +9,14 @@ The Field Notes include practical guides on websites, storefront signs, campaign
 
 Some articles use worked examples with assumed media spend or a client's own job costs. Those figures are not KR8TIV service prices. Published KR8TIV floors are listed on https://kr8tiv.io/services/.
 
+## Recent Field Notes
+
+- [Who owns your website when the project is over?](https://kr8tiv.io/blog/website-handoff-checklist/)
+- [How to send a business card to print without buying 500 mistakes](https://kr8tiv.io/blog/business-card-print-file-checklist/)
+- [How to set a small business marketing budget you can defend](https://kr8tiv.io/blog/small-business-marketing-budget-canada/)
+- [A 30-day social media plan for a small business with a day job](https://kr8tiv.io/blog/social-media-content-calendar-small-business/)
+- [Can you reuse the old sign when you take over an Edmonton storefront?](https://kr8tiv.io/blog/replace-storefront-sign-edmonton/)
+
 ## Contact
 
 - Phone: (780) 915-5471 (+1-780-915-5471)
