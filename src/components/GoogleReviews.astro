@@ -1,0 +1,58 @@
+---
+/**
+ * GoogleReviews: real Google reviews only, quoted from the public KR8TIV
+ * Business Profile. No AggregateRating or star schema (standing SEO rule,
+ * DEC-20261124-05). Add a review here only after it is live on the profile.
+ */
+interface Props { variant?: 'home' | 'service'; id?: string }
+const { variant = 'service', id = 'google-reviews' } = Astro.props;
+const MAPS = 'https://www.google.com/maps?cid=2460003998146545917';
+const WRITE = 'https://g.page/r/Cf3IkEeasCMiEBM/review';
+---
+<section class={`gr gr-${variant}`} id={id} aria-labelledby={`${id}-h`}>
+  <div class="gr-head">
+    <h2 id={`${id}-h`}>What clients say on Google</h2>
+    <p class="gr-score"><span class="gr-stars" aria-hidden="true">★★★★★</span> <span>Rated 5.0 on Google</span></p>
+  </div>
+  <div class="gr-grid">
+    <figure class="gr-card">
+      <blockquote>
+        <p>I just can’t be much or more grateful to Matt, out of word to describe how I feel about his well done job, going above and beyond<br />Making sure of every small detail</p>
+        <p>I’m very happy and appreciative of how you helped with making my vision come to reality</p>
+      </blockquote>
+      <figcaption><strong>Ramzi Adam</strong> · Google review, November 2026</figcaption>
+    </figure>
+    <figure class="gr-card">
+      <blockquote>
+        <p>Matt and his team at Kr8tiv have been absolutely outstanding! They built my company website, online apparel store, and a custom worksite app that helps me track jobs, manage projects, and keep my employees organized and set up for success.</p>
+        <p>… Highly recommend Matt and Kr8tiv to any business owner looking to grow and streamline their operations.</p>
+      </blockquote>
+      <figcaption><strong>Tap P</strong> · Google review, November 2026</figcaption>
+    </figure>
+  </div>
+  <p class="gr-links">
+    <a href={MAPS} target="_blank" rel="noopener noreferrer">See our Google reviews <span aria-hidden="true">↗</span></a>
+    <a href={WRITE} target="_blank" rel="noopener noreferrer">Worked with Matt? Leave a review <span aria-hidden="true">↗</span></a>
+  </p>
+  <p class="gr-note">Quoted from the public KR8TIV Google Business Profile.</p>
+</section>
+<style>
+  .gr { padding: clamp(2.2rem, 6vh, 4rem) 6vw; border-block: 1px solid var(--edge); color: var(--ink); background: var(--bg); }
+  .gr-home { padding-inline: clamp(1.15rem, 4vw, 4rem); }
+  .gr-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1.5rem; margin-block-end: 1.25rem; }
+  .gr h2 { margin: 0; max-width: none; line-height: 1.5; font: 500 .7rem/1.5 'JetBrains Mono', monospace; letter-spacing: .14em; text-transform: uppercase; }
+  .gr-score { margin: 0; display: inline-flex; align-items: center; gap: .6em; font: 500 .8rem/1.4 'JetBrains Mono', monospace; letter-spacing: .06em; color: var(--ink-muted); }
+  .gr-stars { color: var(--accent-1, #ff6ad5); letter-spacing: .12em; font-size: 1rem; }
+  .gr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.5rem); }
+  .gr-card { margin: 0; padding: clamp(1rem, 2vw, 1.6rem); border: 1px solid var(--edge); border-radius: 4px; display: flex; flex-direction: column; gap: .9rem; }
+  .gr-card blockquote { margin: 0; }
+  .gr-card blockquote p { margin: 0 0 .7em; max-width: 62ch; font-size: clamp(.98rem, 1.2vw, 1.1rem); line-height: 1.6; }
+  .gr-card blockquote p:last-child { margin-block-end: 0; }
+  .gr-card figcaption { margin-block-start: auto; font: 500 .72rem/1.5 'JetBrains Mono', monospace; letter-spacing: .08em; color: var(--ink-muted); }
+  .gr-card figcaption strong { color: var(--ink); font-weight: 600; }
+  .gr-links { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin: 1.1rem 0 .2rem; }
+  .gr-links a { display: inline-flex; align-items: center; gap: .4em; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+  .gr-links a:is(:hover, :focus-visible) { color: var(--accent-1, #ff6ad5); }
+  .gr-note { margin: 0; font-size: .75rem; color: var(--ink-muted); }
+  @media (max-width: 45rem) { .gr-grid { grid-template-columns: minmax(0, 1fr); } }
+</style>

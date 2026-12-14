@@ -5,6 +5,7 @@
  */
 import '@styles/services.css';
 import AnimatedPlate from '@components/AnimatedPlate.astro';
+import GoogleReviews from '@components/GoogleReviews.astro';
 export interface Card { k: string; t: string; d: string; }
 export interface Step { t: string; d: string; }
 export interface Section {
@@ -32,8 +33,11 @@ const { eyebrow, h1, intro, price, cta, hero, sections, projects, faqs, finalTit
       <p class="svp-intro">{intro}</p>
       {price && <p class="svp-price">{price}</p>}
       <a class="svp-cta" href={cta.href}>{cta.label} <span aria-hidden="true">→</span></a>
+      <p class="svp-badge"><a href="#google-reviews"><span class="svp-badge-stars" aria-hidden="true">★★★★★</span> Rated 5.0 on Google</a></p>
     </div>
   </header>
+
+  <GoogleReviews variant="service" />
 
   {sections.map((s) => (
     <section class="svp-sec" id={s.id}>
@@ -58,7 +62,7 @@ const { eyebrow, h1, intro, price, cta, hero, sections, projects, faqs, finalTit
       </div>
       {s.cards && (
         <div class="svp-cards">
-          {s.cards.map((c) => <div class="svp-card"><span class="k">{c.k}</span><h3>{c.t}</h3><p>{c.d}</p></div>)}
+          {s.cards.map((c) => <div class="svp-card"><span class="k">{c.k}</span><h3>{c.t}</h3><p set:html={c.d} /></div>)}
         </div>
       )}
     </section>
@@ -99,6 +103,10 @@ const { eyebrow, h1, intro, price, cta, hero, sections, projects, faqs, finalTit
   </section>
 </main>
 <style>
+  .svp-badge { margin: 1rem 0 0; }
+  .svp-badge a { display: inline-flex; align-items: center; gap: .6em; min-block-size: 44px; font: 500 .75rem/1.4 'JetBrains Mono', monospace; letter-spacing: .08em; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+  .svp-badge a:is(:hover, :focus-visible) { color: var(--accent-1, #ff6ad5); }
+  .svp-badge-stars { color: var(--accent-1, #ff6ad5); letter-spacing: .12em; }
   .svp-projects { list-style: none; padding: 0; margin: 0; }
   .svp-projects li { padding-block: .45rem 1rem; border-block-end: 1px solid var(--edge); }
   .svp-projects a { display: inline-flex; align-items: center; gap: .5em; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .2em; }

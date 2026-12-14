@@ -10,6 +10,7 @@
  */
 import FormLayout from '@layouts/FormLayout.astro';
 import ScopeEstimator from '@components/ScopeEstimator.astro';
+import GoogleReviews from '@components/GoogleReviews.astro';
 import '@styles/services.css';
 
 const disciplines = [
@@ -66,6 +67,8 @@ const faqs = [
         <a class="svp-cta" href="/start/">Start a project <span aria-hidden="true">→</span></a>
       </div>
     </header>
+
+    <GoogleReviews variant="service" />
 
     <section class="svp-sec" aria-labelledby="disciplines">
       <h2 id="disciplines" class="svp-num">The eleven disciplines</h2>
