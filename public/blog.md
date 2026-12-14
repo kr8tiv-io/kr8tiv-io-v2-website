@@ -11,6 +11,12 @@ Some articles use worked examples with assumed media spend or a client's own job
 
 ## Recent Field Notes
 
+- [How to get your Edmonton business seen without spending a dollar on ads](https://kr8tiv.io/blog/free-business-exposure-edmonton/)
+- [What is the best AI for designing a business card or a website?](https://kr8tiv.io/blog/best-ai-business-card-website-design/)
+- [The best business networking events in Edmonton and Alberta, and how to turn them into work](https://kr8tiv.io/blog/business-networking-events-edmonton-alberta/)
+- [How to get customers from Facebook without spending a dollar on ads](https://kr8tiv.io/blog/facebook-customers-without-ads/)
+- [The best places to take photos in Edmonton, in every season](https://kr8tiv.io/blog/best-photo-spots-edmonton/)
+- [How to take product photos for your online store that make people want to buy](https://kr8tiv.io/blog/product-photography-online-store/)
 - [Who owns your website when the project is over?](https://kr8tiv.io/blog/website-handoff-checklist/)
 - [How to send a business card to print without buying 500 mistakes](https://kr8tiv.io/blog/business-card-print-file-checklist/)
 - [How to set a small business marketing budget you can defend](https://kr8tiv.io/blog/small-business-marketing-budget-canada/)
