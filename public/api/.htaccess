@@ -1,0 +1,7 @@
+# Keep the generated secret config file private. Only create-checkout.php may read it.
+<Files "config.php">
+  Require all denied
+</Files>
+<Files "create-checkout.php">
+  Header set Cache-Control "no-store"
+</Files>

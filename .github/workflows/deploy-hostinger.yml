@@ -32,6 +32,22 @@ jobs:
       - name: Build static site
         run: npm run build
 
+      - name: Write Stripe checkout config (not committed)
+        env:
+          STRIPE_CHECKOUT_KEY: ${{ secrets.STRIPE_CHECKOUT_KEY }}
+        run: |
+          if [ -n "$STRIPE_CHECKOUT_KEY" ]; then
+            python3 - <<'PY'
+          import os
+          key = os.environ['STRIPE_CHECKOUT_KEY'].strip()
+          with open('dist/api/config.php', 'w') as f:
+              f.write("<?php\nreturn ['stripe_key' => " + repr(key) + "];\n")
+          PY
+            echo "Wrote dist/api/config.php"
+          else
+            echo "STRIPE_CHECKOUT_KEY not set; card checkout will answer 503 until it is"
+          fi
+
       - name: Create deploy archive
         run: |
           python3 - <<'PY'
