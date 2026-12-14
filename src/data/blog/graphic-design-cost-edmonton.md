@@ -66,7 +66,7 @@ There is no KR8TIV card-only price, and none for social management. Cards sit wi
 
 ## What do graphic designers earn, and why is the invoice higher?
 
-A wage is what an employee is paid. An invoice is what you pay. Job Bank updated [graphic designers and illustrators, NOC 52120](https://www.jobbank.gc.ca/marketreport/wages-occupation/5703/geo25349), on 18 November 2026.
+A wage is what an employee is paid. An invoice is what you pay. Job Bank updated [graphic designers and illustrators, NOC 52120](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116), on 18 November 2026.
 
 | Place | Low ($/hour) | Median ($/hour) | High ($/hour) |
 |---|---|---|---|
@@ -74,7 +74,7 @@ A wage is what an employee is paid. An invoice is what you pay. Job Bank updated
 | Alberta | 19.45 | 28.00 | 46.15 |
 | Edmonton Region | 20.01 | 28.85 | 59.31 |
 
-Edmonton at $28.85 is above Alberta and below Canada. The local high, $59.31, beats the national high. Paycheques, not a coupon. Canada and Alberta are on the [national wage table](https://www.jobbank.gc.ca/wagereport/occupation/5703). [Methodology](https://www.jobbank.gc.ca/trend-analysis/search-wages/wage-methodology): low is usually the 10th percentile, high the 90th, wages before tax, benefits excluded. Labour Force Survey years are 2024 and 2025 when that is the source. The Edmonton row names no source. The page says 91 per cent of these workers in Canada, and 75.7 per cent in Alberta, get at least one benefit. No official markup is published.
+Edmonton at $28.85 is above Alberta and below Canada. The local high, $59.31, beats the national high. Paycheques, not a coupon. Canada and Alberta are on the [national wage table](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116). Methodology: low is usually the 10th percentile, high the 90th, wages before tax, benefits excluded. Labour Force Survey years are 2024 and 2025 when that is the source. The Edmonton row names no source. The page says 91 per cent of these workers in Canada, and 75.7 per cent in Alberta, get at least one benefit. No official markup is published.
 
 ## Should you pay by the hour or by the project?
 
@@ -121,7 +121,7 @@ That studio menu allows two days for a logo, card, or flyer, five for a brochure
 
 Choose who still has the file in six months. A freelancer is enough for one piece: take the source files before a quiet July, because a laptop in a truck is not a backup. A studio fits when the mark must work on a card, a screen, and a sign. [Logo and identity](/services/branding/) starts from $500 CAD. More is in [a logo or a brand](/blog/logo-vs-brand-small-business/).
 
-A print shop is the right hire for the sheet it will print. One Calgary printer [includes basic design in some prices](https://www.flyershop.com/brochures/) and bills more time at $75 an hour, in 15 minute steps. Ask what basic covers. One Edmonton shop will [make art if you have none](https://glenwoodprint.ca/get-a-quote/). No fee is printed, so ask if layout is inside the print price and if the file is yours. For a sign, measure first. [Sign design](/services/print-signage-design/) is the drawing. A fabricator builds and hangs it.
+A print shop is the right hire for the sheet it will print. One Calgary printer includes basic design in some prices and bills more time at $75 an hour, in 15 minute steps. Ask what basic covers. One Edmonton shop will [make art if you have none](https://glenwoodprint.ca/get-a-quote/). No fee is printed, so ask if layout is inside the print price and if the file is yours. For a sign, measure first. [Sign design](/services/print-signage-design/) is the drawing. A fabricator builds and hangs it.
 
 ## Mistakes that cost money
 
@@ -131,7 +131,7 @@ A print shop is the right hire for the sheet it will print. One Calgary printer 
 
 **No signed assignment.** Section 13 of the Copyright Act makes the author the first owner. An employer owns employee work made on the job, unless agreed otherwise. An assignment must be written and signed by the owner or their agent. The invoice is not that paper. A 2012 repeal removed the old rule that gave buyers copyright in a commissioned engraving, photograph, or portrait.
 
-**The font you cannot open.** The small trap. [Google Fonts](https://fonts.google.com/faq) are free for commercial use, logos included, and most use the SIL Open Font License. [Adobe Fonts](https://helpx.adobe.com/fonts/web/font-licensing/font-licensing.html), updated 27 March 2026, needs no second licence when type is embedded or rasterised in a PDF, JPEG, or PNG. Editing the live file needs your own licence. Ask for the names before you approve.
+**The font you cannot open.** The small trap. [Google Fonts](https://fonts.google.com/faq) are free for commercial use, logos included, and most use the SIL Open Font License. Adobe Fonts, updated 27 March 2026, needs no second licence when type is embedded or rasterised in a PDF, JPEG, or PNG. Editing the live file needs your own licence. Ask for the names before you approve.
 
 **Working files billed later.** Ask before the deposit. Paying to look, then paying so a printer can open the file, is the second project.
 

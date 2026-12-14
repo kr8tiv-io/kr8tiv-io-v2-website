@@ -85,7 +85,7 @@ Staples prices below are Canadian dollars from that day. One chain, not a nation
 
 The page shows 25 brochures at $1.20 each and 50 at $1.26 each. The drop arrives at 250. One thousand is $900.99, which pays off only if the phone number outlives the box.
 
-[Job Bank](https://www.jobbank.gc.ca/wagereport/occupation/5703) puts graphic designers and illustrators (NOC 52120) at a Canadian median of $33.33 an hour (low $21.92, high $52.40), updated 18 November 2026 from the Labour Force Survey for 2024 to 2025. That is an employee wage, not a project price.
+[Job Bank wage data](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116) puts graphic designers and illustrators (NOC 52120) at a Canadian median of $33.33 an hour (low $21.92, high $52.40), updated 18 November 2026 from the Labour Force Survey for 2024 to 2025. That is an employee wage, not a project price.
 
 ## Where do the sizes come from?
 

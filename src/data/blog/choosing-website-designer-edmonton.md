@@ -53,7 +53,7 @@ Put the registrar, the host and the files in your name before a freelancer takes
 
 At KR8TIV a full website starts from $1,950 CAD and a landing page from $850 CAD, or $1,250 CAD with search setup. No GST is charged. Scope is agreed in writing before work starts. Website Care is $75 a month. Published floors from website design companies in Edmonton, and the monthly builder plans, are in [how much a website costs in Edmonton](/blog/website-cost-edmonton/). Compare pages, copy, photos, revisions and training.
 
-[Job Bank](https://www.jobbank.gc.ca/marketreport/wages-occupation/17899/ca) lists hourly wages for web designers (the page says web site designer), updated 18 November 2026. That is pay for the employed occupation. A project quote is separate. Use the median as an hours ruler.
+[Job Bank wage data, published on the Open Government Portal](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116), lists hourly wages for web designers (the page says web site designer), updated 18 November 2026. That is pay for the employed occupation. A project quote is separate. Use the median as an hours ruler.
 
 | Place | Low ($/hour) | Median ($/hour) | High ($/hour) |
 |---|---|---|---|
@@ -70,7 +70,7 @@ At KR8TIV a full website starts from $1,950 CAD and a landing page from $850 CAD
 | Newfoundland and Labrador | 18.49 | 30.24 | 52.29 |
 | Prince Edward Island | 25.26 | 33.20 | 49.30 |
 
-The Edmonton row is from the [Edmonton wage report](https://www.jobbank.gc.ca/marketreport/wages-occupation/17898/22312), same update. The territories have no published figure.
+The Edmonton row is from the [Edmonton wage data](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116), same update. The territories have no published figure.
 
 Fourteen hours at the Canada median of $36.32 is $508.48, so a $500 quote is under 14 hours before meetings and late photos. Fair for one page with the words done. Ask, in writing, if it also includes a form, revisions and a handoff.
 
@@ -124,7 +124,7 @@ PIPEDA, from the [Office of the Privacy Commissioner](https://www.priv.gc.ca/en/
 
 Alberta, British Columbia and Quebec have substantially similar laws, so collection inside the province generally follows the provincial statute. A cross-border transfer is under PIPEDA anyway, and so are banks, airlines, telecoms and organizations in the territories. Ask which law the notice uses, and where the form is stored.
 
-CASL applies in every province. The [consent guide](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email) requires a yes you can prove before a commercial email or text. [Section 10](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation), current to 12 November 2026, gives two years after a purchase and six months after an inquiry. [Section 11](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation) requires a free unsubscribe within 10 business days, on a link valid at least 60 days. A quote form is not a newsletter. Leave the box empty. Each message needs the business name, a mailing address, and a phone, email or website.
+CASL applies in every province. The [consent guide](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email) requires a yes you can prove before a commercial email or text. [Section 10](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation), current to 12 November 2026, gives two years after a purchase and six months after an inquiry. [Section 11](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation) requires a free unsubscribe within 10 business days, on a link valid at least 60 days. A quote form is not a newsletter. Leave the box empty. Each message needs the business name, a mailing address, and a phone, email or website.
 
 [WCAG 2.2](https://www.w3.org/TR/WCAG22/) is the W3C Recommendation of 12 December 2024. It is a specification, not a statute. Level AA: text contrast at least 4.5:1 (3:1 for large text, logos exempt), resize to 200 percent, non-text contrast at least 3:1, targets at least 24 by 24 CSS pixels, with the exceptions in each criterion. Labels are Level A. For prices and reviews on an Alberta site, read [what the law expects from an Alberta business website](/blog/alberta-business-website-law/).
 

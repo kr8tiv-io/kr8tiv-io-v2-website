@@ -131,7 +131,7 @@ A blank back is a meeting you paid for and skipped. Give it one job.
 
 Good backs: three photos to send before a roof quote, four lines of salon aftercare, how to reheat a take-home order, what to wear in January light, or three questions for a first call. If it needs glasses on a doorstep, cut it.
 
-Or one referral you can check: "Hand this to a neighbour. When they book and say your name, you both get the Tuesday rate on the site." A later promo email has to follow [Canada's anti-spam rules](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email): consent, your identity, an unsubscribe. A mixer card is not a signup. Look for a do not contact note. An inquiry can imply consent for six months, an existing customer for up to two years.
+Or one referral you can check: "Hand this to a neighbour. When they book and say your name, you both get the Tuesday rate on the site." A later promo email has to follow [Canada's anti-spam rules](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email): consent, your identity, an unsubscribe. A mixer card is not a signup. Look for a do not contact note. An inquiry can imply consent for six months, an existing customer for up to two years.
 
 Or put a sentence beside the code: "Book a 20-minute look at your kitchen." Skip a date that will lie. An Oilers playoff offer printed on the card is embarrassing in September. "Scan for this week's stall" stays true if the page is what changes.
 

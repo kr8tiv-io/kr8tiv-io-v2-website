@@ -65,9 +65,9 @@ A promo or feature video starts from $400 CAD. Motion and 3D starts from $750 CA
 
 ## Should you hire an employee, a freelancer or an agency?
 
-The closest Job Bank group is NOC 11202, Professional occupations in advertising, marketing and public relations. The [classification](https://noc.esdc.gc.ca/Structure/NocProfile?code=11202&version=2021.0) lists social media specialist and social media coordinator. The wage covers that whole group.
+The closest Job Bank group is NOC 11202, Professional occupations in advertising, marketing and public relations. The [Statistics Canada NOC 2021 classification](https://www.statcan.gc.ca/en/subjects/standard/noc/2021/indexV1) lists social media specialist and social media coordinator. The wage covers that whole group.
 
-From the [Job Bank report for NOC 11202](https://www.jobbank.gc.ca/wagereport/occupation/24720), updated 18 November 2026:
+From the [Job Bank wage data for NOC 11202, published on the Open Government Portal](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116), updated 18 November 2026:
 
 | Place | Low ($/hour) | Median ($/hour) | High ($/hour) |
 |---|---|---|---|
@@ -79,7 +79,7 @@ From the [Job Bank report for NOC 11202](https://www.jobbank.gc.ca/wagereport/oc
 
 Twenty hours at the Canadian median of $36.42 is $728.40 a week, or $3,156.40 a month over 52 weeks, before benefits, vacation pay and employer contributions. Forty hours is $6,312.80. Against that median, $399 is about 11 hours in the month, $800 about 22, $1,200 about 33, and $2,500 about 69, near 16 hours a week. That arithmetic is mine. Ask which tasks those hours cover. Software and the gaps between clients sit on the firm side of the ledger.
 
-NOC 10022 lists social media community manager. The [report](https://www.jobbank.gc.ca/wagereport/occupation/12309), same update date, shows a Canadian median of $57.69 an hour and an Alberta median of $61.48. Edmonton is blank. Forty hours at $57.69 is $9,999.60 a month before benefits. That arithmetic is mine.
+NOC 10022 lists social media community manager. The [wage data for that group](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116), same update date, shows a Canadian median of $57.69 an hour and an Alberta median of $61.48. Edmonton is blank. Forty hours at $57.69 is $9,999.60 a month before benefits. That arithmetic is mine.
 
 An employee fits a steady week, with the Page opened in your name. A posting package fits a calendar and a set number of posts. The ads tier fits once you already accept the monthly spend. Film plus account setup, with posting left to you, is a project.
 

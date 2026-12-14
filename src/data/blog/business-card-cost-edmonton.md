@@ -94,7 +94,7 @@ Print on a plain double-sided card is often under $60 before shipping. Design is
 
 A printer template is fair when the logo, colours and type already exist. Inventing a brand on Tuesday for a Thursday breakfast means the box is recycling in March.
 
-The [Job Bank wage report](https://www.jobbank.gc.ca/wagereport/occupation/5703) for graphic designers and illustrators was updated on 18 November 2026, for 2024 to 2025. Hourly wages, not a card quote. Do not multiply the median by a guessed hour count and call it a fee.
+The [Job Bank wage data](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116) for graphic designers and illustrators was updated on 18 November 2026, for 2024 to 2025. Hourly wages, not a card quote. Do not multiply the median by a guessed hour count and call it a fee.
 
 | Place | Low | Median | High |
 |---|---|---|---|

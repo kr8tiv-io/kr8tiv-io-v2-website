@@ -86,7 +86,7 @@ Turn the grid on. On an iPhone: Settings, then Camera. Keep doors upright, subje
 
 On an iPhone, tap the face or product, hold until AE/AF Lock appears, drag exposure a little, then tap to release it. On many Android phones, tap, move the slider, and lock it. Skip the lock and a dark jacket can blow the window out.
 
-[Portrait mode](https://support.apple.com/en-ca/102398) keeps one subject sharp and blurs the rest. Hair, glasses, and thin tools often look cut out, and some iPhones will not take a rear portrait until they see a face. Use normal photo mode for products, groups, and before-and-after shots. If the person looks pasted on, drop the effect.
+Portrait mode keeps one subject sharp and blurs the rest. Hair, glasses, and thin tools often look cut out, and some iPhones will not take a rear portrait until they see a face. Use normal photo mode for products, groups, and before-and-after shots. If the person looks pasted on, drop the effect.
 
 Do not pinch past the 2x or 3x button. Walk closer. If a bright-and-dark blend makes the face flat, lock exposure on the face. Shoot the keeper horizontal for the site and Google, then vertical for a story or feed, before you move.
 
