@@ -2,68 +2,107 @@
 import FormLayout from '@layouts/FormLayout.astro';
 import ServicePage from '@components/ServicePage.astro';
 const faqs = [
-  { q: 'How much does a website cost?', a: 'Full website design starts from $1,950 CAD and focused landing pages from $850 CAD. Those are starting points, not packages. Final deliverables, ongoing costs and exclusions are agreed in writing before the build. No GST charged.' },
-  { q: 'Who supplies the copy, photos and other assets?', a: 'That is decided in the scope. Bring what you already have; if words, imagery or brand pieces are missing, we flag them early and agree who creates them.' },
-  { q: 'Who owns and updates the site after launch?', a: 'Ownership, accounts, updates and handoff are agreed before work starts, so you know exactly what you receive and who maintains it.' },
+  { q: 'How much does web design cost in Edmonton?', a: 'At KR8TIV, a full website of up to six pages starts from $1,950 CAD, a landing page from $850 CAD, and a landing page with search and AI search set-up is $1,250 CAD. No GST is charged. Other Edmonton studios publish starting prices from about $500 to $1,200 for a small site, so compare what is included and not only the number. Scope, deliverables and exclusions are agreed in writing before the build.' },
+  { q: 'What is the difference between a landing page and a full website?', a: 'A landing page is one focused page with one offer and one clear next step. A full website has several pages, usually a home page, service pages, an about page and a contact path, so people and search engines can find the right answer for each question. If you are unsure, start with the job the site needs to do and pick the smallest build that does it well.' },
+  { q: 'Who supplies the copy, photos and other assets?', a: 'That is decided in the scope. Bring what you already have. If words, imagery or brand pieces are missing, we flag them early and agree who creates them.' },
+  { q: 'Who owns and updates the site after launch?', a: 'You own everything at final delivery. Ownership, accounts, updates and handoff are agreed before work starts, so you know exactly what you receive and who maintains it. Website Care is $75 a month if you would rather not touch it yourself.' },
   { q: 'How long does a website take?', a: 'It depends on the scope and how quickly content and feedback arrive. Matt confirms the timeline with you once the scope is clear rather than promising a generic turnaround.' },
-  { q: 'Do you only work with Edmonton businesses?', a: 'KR8TIV is based in Edmonton and works with businesses across Alberta and Canada remotely. Meetings and delivery are planned around the real project.' },
-  { q: 'Will a new website get me to the top of Google?', a: 'No one can honestly promise a ranking or an AI recommendation. The scope can cover page structure, titles, descriptions, internal links, readable HTML and search setup so the site explains itself clearly.' }
+  { q: 'Do you only work with Edmonton businesses?', a: 'KR8TIV is based in Edmonton and serves Sherwood Park, St. Albert and Spruce Grove, plus businesses across Alberta and Canada remotely. Meetings are by call or by appointment, planned around the real project.' },
+  { q: 'Will a new website get me to the top of Google?', a: 'No one can honestly promise a ranking or an AI recommendation. The scope can cover page structure, titles, descriptions, internal links, readable HTML and search setup so the site explains itself clearly. Rankings also depend on competition, reviews and your Google Business Profile.' },
+  { q: 'Can you improve my existing website without losing my Google traffic?', a: 'Yes. For an existing site we start with what is confusing or broken, and we plan the old addresses, titles and redirects before anything changes so the new version keeps what already works. Website refreshes start from $650 CAD.' },
+  { q: 'Do you build online stores?', a: 'Yes. Ecommerce store setup starts from $1,500 CAD. The platform is chosen to fit what you sell and how you want to run it.' },
+  { q: 'Do I pay GST on a KR8TIV website?', a: 'No GST is charged on KR8TIV invoices. The price in the scope is the price you pay.' },
+  { q: 'What do you need from me to get started?', a: 'A short brief: what you sell, who buys it and what a good enquiry looks like. The quickest start is a free 30-minute call or the short form on the start page.' }
 ];
 ---
 <FormLayout
-  title="Website Designer in Edmonton, Web Design for Canada | KR8TIV"
-  description="Matt Haynes is a website designer in Edmonton for businesses across Canada. Clear offers and search foundations. Full websites from $1,950 CAD."
+  title="Web Design Edmonton | Website Design from $1,950 | KR8TIV"
+  description="Edmonton website design from a founder-led studio. Full websites from $1,950 CAD, landing pages from $850. Real prices, a clear process and no GST."
   canonical="/services/web-design-edmonton/"
   ogImage="/kr8tiv-assets/og-card-v2.png"
   service={{ name: 'Web design in Edmonton', serviceType: 'Website design', priceFrom: 1950, priceCurrency: 'CAD' }}
   breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Services', url: '/services/' }, { name: 'Web design in Edmonton', url: '/services/web-design-edmonton/' }]}
   faqs={faqs}
-  keywords={['web design Edmonton', 'website design Alberta', 'landing page design Edmonton', 'small business website Canada', 'website designer edmonton', 'website design companies edmonton']}
+  keywords={['web design Edmonton', 'Edmonton website design', 'website design Edmonton', 'website designer Edmonton', 'website design companies Edmonton', 'website design Alberta', 'landing page design Edmonton', 'small business website Canada']}
 >
   <ServicePage
     eyebrow="Edmonton · Web design"
     h1="Web design in Edmonton. <em>Built to be remembered.</em>"
-    intro="Matt Haynes is a website designer in Edmonton working with businesses across Canada. Your website should feel like your business on its best day, and make it obvious how to hire you. Work directly with Matt on the look, the words and the route from curious visitor to real conversation."
-    price="Full websites from $1,950 CAD · Landing pages from $850 CAD · No GST charged · Scope agreed before the build"
+    intro="KR8TIV is an Edmonton website design studio run by Matt Haynes. You work with the person who designs and builds your site, from the first call to the last tweak. Full websites start from $1,950 CAD, landing pages from $850, and you see the scope in writing before anything starts."
+    price="Full websites from $1,950 CAD · Landing pages from $850 CAD · Website Care $75 / month · No GST charged"
     cta={{ label: 'Show Matt what needs to change', href: '/start/' }}
     hero={{ src: '/kr8tiv-assets/services/web-design-edmonton-hero.webp', video: '/kr8tiv-assets/services/web-design-edmonton-hero.mp4', alt: 'Dark atelier scene with glowing website layouts suspended in light' }}
     sections={[
       { num: '01 · Clarity', title: 'Pretty is the invitation. <em>Clear</em> is what gets the call.',
-        body: ['We connect the visual direction to the questions a customer actually has: what do you do, is it right for me, and what happens next? Useful service pages, readable copy and a working enquiry path belong in the brief, not as an afterthought.'],
+        body: [
+          'A visitor gives your website a few seconds to answer three questions: what do you do, is it right for me, and what happens next? Edmonton website design that skips those answers can look lovely and still bring in no calls. So we start with the answers and design around them.',
+          'Useful service pages, readable copy and a working enquiry path belong in the brief from day one, not at the end. If you want to see how we think, read <a href="/blog/website-not-getting-calls-edmonton/">why your Edmonton website is not getting calls</a> and <a href="/blog/website-that-earns-its-keep-alberta/">when a custom website pays off for an Alberta business</a>.'
+        ],
         plate: { src: '/kr8tiv-assets/services/web-design-edmonton-support.webp', video: '/kr8tiv-assets/services/web-design-edmonton-support.mp4', alt: 'Close detail of a website wireframe on a dark drafting surface' } },
-      { num: '02 · Scope', title: 'One good page, or a <em>whole new world</em>?',
-        body: ['Start with the job the site needs to do. Then pick the smallest build that does it well.'],
+      { num: '02 · Price', title: 'What a website costs, in <em>real numbers</em>.',
+        body: [
+          'These are the starting prices KR8TIV publishes, in Canadian dollars. No GST is charged. The deliverables, the exclusions and the ongoing costs are agreed in writing before the build, and payment runs 40% at kickoff, 40% when the draft is delivered and 20% at final delivery.',
+          'Want to see how that compares? We put the published prices of Edmonton studios side by side, ours included, in <a href="/blog/website-cost-edmonton/">how much a website costs in Edmonton</a>. Not sure whether you need one page or many? <a href="/blog/landing-page-vs-website-edmonton/">Landing page or full website</a> walks through the choice.'
+        ],
         cards: [
           { k: 'From $850 CAD', t: 'Landing page', d: 'One focused offer and one clear next step. Scoped to the job.' },
-          { k: 'From $1,950 CAD', t: 'Full website', d: 'The broader brand, service and enquiry experience. Scoped to the job.' },
-          { k: 'Quoted to the work', t: 'Existing-site improvements', d: 'Start with what is confusing or broken. We quote the fix rather than promising a rebuild everyone needs.' }
+          { k: '$1,250 CAD', t: 'Landing page + search setup', d: 'The same focused page, with search and AI search set-up so it can be found and understood.' },
+          { k: 'From $1,950 CAD', t: 'Full website', d: 'Up to six pages with search set-up on every page, ready for a blog. The broader brand, service and enquiry experience.' },
+          { k: 'From $650 CAD', t: 'Website refresh', d: 'Already have a site? Start with what is confusing or broken and fix that, instead of rebuilding what works.' },
+          { k: '$75 / month', t: 'Website Care', d: 'Monthly care for changes and upkeep after launch, if you would rather not touch it yourself.' },
+          { k: 'From $1,500 CAD', t: 'Online store', d: 'Selling products? See <a href="/services/ecommerce-website-edmonton/">ecommerce setups</a>.' }
         ] },
-      { num: '03 · Foundations', title: 'Make the foundations as good as the <em>front door</em>.',
-        body: ['The scope can cover page structure, titles and descriptions, internal links, readable HTML and search setup. That helps the site explain itself to people and to search engines.', 'It does not buy a Google position or guarantee an AI recommendation. Anyone who promises that is selling something else.'] },
+      { num: '03 · Findability', title: 'Built so Edmonton can <em>find it</em>.',
+        body: [
+          'The scope can cover page structure, titles and descriptions, internal links, readable HTML and search setup. That helps the site explain itself to people and to search engines, including the AI tools that now answer questions about local businesses.',
+          'Your website and your Google Business Profile should tell the same story: same name, same services, same service area. If your profile is not appearing, start with <a href="/blog/google-business-profile-not-showing/">why a Google Business Profile does not show</a>. For the bigger picture, <a href="/blog/seo-edmonton-more-customers/">how to get more customers from Google in Edmonton</a> explains what actually moves the needle.',
+          'It does not buy a Google position or guarantee an AI recommendation. Anyone who promises that is selling something else.'
+        ] },
       { num: '04 · Process', title: 'How a site <em>gets made</em>.',
+        body: ['The same human steps every time, with no surprises. The <a href="/process/">full nine-step process</a> has the detail.'],
         steps: [
-          { t: 'Brief', d: 'What you sell, who buys it, and what a good enquiry looks like.' },
-          { t: 'Direction', d: 'Look, structure and words agreed before anything is built.' },
-          { t: 'Build', d: 'Pages, content and enquiry path built and reviewed with you.' },
-          { t: 'Handoff', d: 'Accounts, ownership and updates handed over as agreed.' }
+          { t: 'A real call', d: 'A free 30-minute introductory call. No pitch deck. If we are not the right fit, we say so and point you to someone who is.' },
+          { t: 'The brief', d: 'What you sell, who buys it, and what a good enquiry looks like. Mood boards, competitors you love and competitors you hate all count.' },
+          { t: 'Three directions', d: 'Three distinct concepts, not one safe option, so you react to something real.' },
+          { t: 'Agreement and kickoff', d: 'A simple, human-readable agreement and 40% to start.' },
+          { t: 'Build', d: 'Pages, content and enquiry path built and reviewed with you in structured rounds.' },
+          { t: 'Draft delivery', d: 'A near-final site, walked through with you and plugged into your stack. Second 40% is due here.' },
+          { t: 'Final delivery', d: 'Files, accounts, style guide and training. You own everything. Final 20%.' },
+          { t: 'Touch-ups', d: 'Up to two minor revisions once you have lived with the site for a week.' }
+        ] },
+      { num: '05 · Fit', title: 'Who this is <em>for</em>, and who it is not.',
+        body: [
+          'KR8TIV is a good fit when you want one person accountable for the design, the words and the build: trades and contractors, shops and garages, photographers, local service companies and growing online brands. Here is <a href="/blog/contractor-website-alberta/">what an Alberta contractor website needs to win the job</a>.',
+          'It may not be the right fit if you only need a five-page template site at the lowest price. Several Edmonton studios publish starting prices in that range, and for some businesses that is the smart call. <a href="/blog/template-vs-custom-website/">Template or custom website</a> helps you decide, and if you do not need us, we will say so.'
+        ] },
+      { num: '06 · Nearby', title: 'Edmonton, and the <em>towns around it</em>.',
+        body: [
+          'KR8TIV is based in Edmonton and works by call, video and appointment. We serve Sherwood Park, St. Albert and Spruce Grove, and businesses across Alberta and Canada remotely.',
+          'Two of those places have their own pages with local detail: <a href="/services/web-design-sherwood-park/">web design in Sherwood Park</a> and <a href="/services/web-design-st-albert/">web design in St. Albert</a>.'
         ] }
     ]}
     faqs={faqs}
     finalTitle="Ready for a site that <em>does its job</em>?"
     projects={[
       { label: '2240 Speed Shop', href: '/work/2240-speed-shop/', description: 'A restoration shop’s website that makes it easy to explore the builds and start your own.' },
-      { label: 'PrimeTime Contractors', href: '/work/primetime-contractors/', description: 'A scaffolding site for buying teams working on industrial projects across Alberta.' },
-      { label: 'Tina Campbell Photography', href: '/work/tina-campbell-photography/', description: 'A fashion photography portfolio with the pace of an editorial spread.' }
+      { label: 'PrimeTime Contractors', href: '/work/primetime-contractors/', description: 'A scaffolding brand and site for buying teams working on industrial projects across Alberta.' },
+      { label: 'Tina Campbell Photography', href: '/work/tina-campbell-photography/', description: 'A fashion photography portfolio with the pace of an editorial spread.' },
+      { label: 'EVOLVE Apparel (studio venture)', href: '/work/evolve-apparel/', description: 'A standalone online shop and Canadian field journal for a made-to-order outdoor label.' },
+      { label: 'Aura Homes (studio concept)', href: '/work/aura-homes/', description: 'Concept renders, brand kit, copy and a website for a brand built around rooms close to nature.' }
     ]}
     related={[
+      { label: 'Web design in Sherwood Park', href: '/services/web-design-sherwood-park/' },
+      { label: 'Web design in St. Albert', href: '/services/web-design-st-albert/' },
       { label: 'Branding', href: '/services/branding/' },
       { label: 'Storefront + sign design', href: '/services/print-signage-design/' },
       { label: 'Ecommerce setups', href: '/services/ecommerce-website-edmonton/' },
       { label: 'UX/UI design', href: '/services/ux-ui-design-edmonton/' },
       { label: 'What a website costs in Edmonton', href: '/blog/website-cost-edmonton/' },
+      { label: 'Choosing a website designer in Edmonton', href: '/blog/choosing-website-designer-edmonton/' },
       { label: 'Contractor websites in Alberta', href: '/blog/contractor-website-alberta/' },
+      { label: 'Redesign without losing Google traffic', href: '/blog/website-redesign-without-losing-seo/' },
       { label: 'Website law for Alberta businesses', href: '/blog/alberta-business-website-law/' },
-      { label: 'Alberta website grants, checked', href: '/blog/alberta-website-grants/' },
+      { label: 'Alberta website grants', href: '/blog/alberta-website-grants/' },
       { label: 'Field notes', href: '/blog/' },
       { label: 'Process', href: '/process/' },
       { label: 'Work', href: '/work/' }
