@@ -125,6 +125,7 @@ $params = [
     'billing_address_collection' => 'auto',
     'adaptive_pricing' => ['enabled' => 'false'],
     'payment_method_types' => ['card'],
+    'consent_collection' => ['terms_of_service' => 'required'],
     'line_items' => [[
         'quantity' => 1,
         'price_data' => [
