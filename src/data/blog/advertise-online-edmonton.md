@@ -75,7 +75,7 @@ On every other platform, read the control before you pay. Edmonton is not Albert
 | Local news and newsletters | Readers who trust a local masthead | One section or one letter | One placement, one link you can count | A logo and no offer |
 | Sponsored group posts | One neighbourhood that already talks | That group's area only | Ask the admin, label it sponsored | A fake "few spots left" |
 
-Run one row. The wider campaign shape is in [planning a marketing campaign in Edmonton](/blog/marketing-campaign-edmonton/).
+Run one row. The wider campaign shape is in [planning a marketing campaign in Edmonton](/blog/marketing-campaign-edmonton/). Not sure how much to put behind it? [Set the budget first](/blog/small-business-marketing-budget-canada/).
 
 ## What about the listing you do not pay for?
 
@@ -118,7 +118,7 @@ YouTube ads are bought inside Google Ads, with the same map and no minimum spend
 
 ## What about TikTok?
 
-A face and a fast job: baker, barber, detailer, a fix you can show. TikTok's [daily budget](https://ads.tiktok.com/help/article/about-daily-budgets) page says a campaign must exceed 50 USD, and an ad group daily budget must exceed 20 USD. Lifetime at the ad group is at least 20 USD times the scheduled days. You cannot switch daily and lifetime after publish. If that floor is too high for a test, post the clip without paying. The pitfall is a brand film in a currency you missed.
+A face and a fast job: baker, barber, detailer, a fix you can show. TikTok's [daily budget](https://ads.tiktok.com/resources/help/article/about-daily-budgets) page says a campaign must exceed 50 USD, and an ad group daily budget must exceed 20 USD. Lifetime at the ad group is at least 20 USD times the scheduled days. You cannot switch daily and lifetime after publish. If that floor is too high for a test, post the clip without paying. The pitfall is a brand film in a currency you missed.
 
 ## Should a local business use Reddit?
 

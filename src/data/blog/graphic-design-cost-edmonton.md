@@ -129,7 +129,7 @@ A print shop is the right hire for the sheet it will print. One Calgary printer 
 
 **A shared template.** Ask if the licence is exclusive to you. If it is not, another business can use the same mark.
 
-**No signed assignment.** [Section 13 of the Copyright Act](https://laws-lois.justice.gc.ca/eng/acts/C-42/section-13.html) makes the author the first owner. An employer owns employee work made on the job, unless agreed otherwise. An assignment must be written and signed by the owner or their agent. The invoice is not that paper. A 2012 repeal removed the old rule that gave buyers copyright in a commissioned engraving, photograph, or portrait.
+**No signed assignment.** Section 13 of the Copyright Act makes the author the first owner. An employer owns employee work made on the job, unless agreed otherwise. An assignment must be written and signed by the owner or their agent. The invoice is not that paper. A 2012 repeal removed the old rule that gave buyers copyright in a commissioned engraving, photograph, or portrait.
 
 **The font you cannot open.** The small trap. [Google Fonts](https://fonts.google.com/faq) are free for commercial use, logos included, and most use the SIL Open Font License. [Adobe Fonts](https://helpx.adobe.com/fonts/web/font-licensing/font-licensing.html), updated 27 March 2026, needs no second licence when type is embedded or rasterised in a PDF, JPEG, or PNG. Editing the live file needs your own licence. Ask for the names before you approve.
 

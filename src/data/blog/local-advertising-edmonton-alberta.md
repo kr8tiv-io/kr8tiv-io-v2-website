@@ -55,7 +55,7 @@ Start with one channel if the budget cannot support a meaningful test on both. C
 
 ## How much should an Alberta small business spend on ads?
 
-Set a test budget from the question you need answered, the likely cost of reaching buyers, and the loss you can tolerate. Separate media spend from creative production, setup, management, and landing-page work.
+Set a test budget from the question you need answered, the likely cost of reaching buyers, and the loss you can tolerate. Separate media spend from creative production, setup, management, and landing-page work. For the budget behind the test, see [how to set a small business marketing budget you can defend](/blog/small-business-marketing-budget-canada/).
 
 Here is an illustrative paid-search media scenario, not a KR8TIV fee and not a market benchmark. Media spend is what you pay the advertising platform, and it is separate from KR8TIV's published Ads and acquisition engagement floor of $900+. At an assumed CAD $5 per click, a CAD $600 media budget paid to the platform buys about 120 clicks. At an assumed 5% click-to-enquiry rate, that produces six enquiries. If half qualify, you have three qualified opportunities before considering sales.
 

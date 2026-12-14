@@ -73,7 +73,7 @@ After registration, Alberta's page says a federal business number is emailed to 
 
 ## Step 4. Sort out the CRA business number and GST
 
-You need a [CRA business number](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/you-need-a-business-number-a-program-account.html) for GST/HST, payroll and other CRA accounts. You add those program accounts once you have the number.
+You need a [CRA business number](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account/need-bn.html) for GST/HST, payroll and other CRA accounts. You add those program accounts once you have the number.
 
 On GST, the CRA's [small supplier rule](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html) means you do not have to register until your taxable sales pass $30,000 in a single calendar quarter or over four consecutive quarters. Many new businesses register early anyway, so they can claim back the GST on equipment and start-up costs. Ask your accountant which way suits you.
 
@@ -136,7 +136,7 @@ For an Alberta example, see how [PrimeTime Contractors carried its new identity 
 
 ## Where to get help that costs nothing
 
-[Business Link](https://businesslink.ca/) offers one-to-one guidance and events for Alberta small businesses at no cost. The City's Business-Friendly Support covers licensing and locations. [Futurpreneur](https://www.futurpreneur.ca/en/) offers start-up financing of up to $75,000 with mentoring. Its age and eligibility rules have been changing, so check them on its site. For funding, my [Alberta grants reality check](/blog/alberta-website-grants/) lists what is open right now and what has closed.
+[Business Link](https://businesslink.ca/) offers one-to-one guidance and events for Alberta small businesses at no cost. The City's Business-Friendly Support covers licensing and locations. [Futurpreneur](https://futurpreneur.ca/en/) offers start-up financing of up to $75,000 with mentoring. Its age and eligibility rules have been changing, so check them on its site. For funding, my [Alberta grants reality check](/blog/alberta-website-grants/) lists what is open right now and what has closed.
 
 ## Frequently asked questions
 

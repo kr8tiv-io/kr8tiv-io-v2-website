@@ -104,7 +104,7 @@ A useful fabrication discussion asks what the method changes: edge quality, fini
 
 ## Do you need a sign permit in Edmonton?
 
-Check the sign type and property rules before manufacturing. The City says signs on private property generally require a sign permit, with specified exemptions. Signs with an electrical connection also require an electrical permit.
+Check the sign type and property rules before manufacturing. The City says signs on private property generally require a sign permit, with specified exemptions. Signs with an electrical connection also require an electrical permit. Taking over an existing unit? [Check whether the old sign can be reused](/blog/replace-storefront-sign-edmonton/) first.
 
 Start with the City’s [permanent-sign guidance](https://www.edmonton.ca/city_government/bylaws/permanent-signs). The property zone, overlays, sign type, and location affect what is allowed. The City identifies additional considerations for places such as Old Strathcona and signs extending over City property.
 

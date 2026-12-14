@@ -48,7 +48,7 @@ CDAP was the program behind most "get a grant for your website" advice in 2022 a
 * **Grow Your Business Online**, with grants of up to $2,400 toward adopting e-commerce and other digital tools.
 * **Boost Your Business Technology**, which covered up to 90 per cent of the cost of a digital adoption plan from an approved advisor, to a maximum of $15,000.
 
-Both are finished. The federal government's [ISED Info Source update](https://ised-isde.canada.ca/site/atip-services/en/ised-info-source-updates/info-source-2025-update) says both streams concluded on 31 March 2025. [BDC's CDAP page](https://www.bdc.ca/en/canada-digital-adoption-program) says Boost Your Business Technology stopped taking new applications on 19 February 2024.
+Both are finished. The federal government's [ISED Info Source update](https://ised-isde.canada.ca/site/ised/en/transparency/atip-services/ised-info-source-updates/info-source-2025-update) says both streams concluded on 31 March 2025. [BDC's CDAP page](https://www.bdc.ca/en/canada-digital-adoption-program) says Boost Your Business Technology stopped taking new applications on 19 February 2024.
 
 If someone offers to get you a CDAP grant today, walk away.
 
@@ -92,7 +92,7 @@ These pay for your physical frontage, not your website. But a good sign and a cl
 ## Not grants, but useful
 
 * **[Business Link](https://businesslink.ca/)** gives Alberta small businesses one-to-one guidance, webinars and market research at no cost.
-* **[Futurpreneur](https://www.futurpreneur.ca/en/)** offers start-up loans of up to $75,000, with mentoring. It is a loan, so it has to be repaid.
+* **[Futurpreneur](https://futurpreneur.ca/en/)** offers start-up loans of up to $75,000, with mentoring. It is a loan, so it has to be repaid.
 * **Tax.** A website is a business expense. How you claim it, and whether any part counts as a capital cost, is a question for your accountant.
 
 ## How to spot a grant pitch that is not real

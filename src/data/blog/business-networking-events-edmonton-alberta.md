@@ -43,7 +43,7 @@ Here are the groups and events worth your time, how referral groups actually wor
 
 ## Referral groups: the weekly habit that pays
 
-**[BNI Alberta North](https://bnialberta.ca/)** is the best known structured referral group in the Edmonton region. Chapters meet every week, in person, online or hybrid. Each member gives a short pitch about who they want to meet, and the group passes referrals to each other. The important rule: only one person from each professional specialty can join a chapter, so if you get the plumber seat, you are the plumber for that whole room. BNI Alberta North says its members passed more than 21,000 referrals in 2025.
+**[BNI Alberta North](https://bnialberta.ca/en-CA/index)** is the best known structured referral group in the Edmonton region. Chapters meet every week, in person, online or hybrid. Each member gives a short pitch about who they want to meet, and the group passes referrals to each other. The important rule: only one person from each professional specialty can join a chapter, so if you get the plumber seat, you are the plumber for that whole room. BNI Alberta North says its members passed more than 21,000 referrals in 2025.
 
 Referral groups suit service businesses that live on trust: trades, real estate, mortgages, insurance, cleaning, photography, design and accounting. They ask for real commitment. You pay membership fees, you attend every week, and you are expected to bring referrals as well as receive them. The philosophy is "Givers Gain", which sounds like a fridge magnet but is genuinely how it works. If you will not give the time, do not join.
 
@@ -53,7 +53,7 @@ There are also independent referral and leads groups around Edmonton, St. Albert
 
 Chambers are less intense than referral groups and better for meeting a broad mix of businesses, suppliers and decision makers.
 
-- **[Edmonton Chamber of Commerce](https://business.edmontonchamber.com/chamber-events-calendar).** Runs a monthly Coffee with the Chamber on Friday mornings, plus networking mixers, lunch and learns and bigger events through the year. The coffee mornings are relaxed and a good first step.
+- **[Edmonton Chamber of Commerce](https://www.edmontonchamber.com/).** Runs a monthly Coffee with the Chamber on Friday mornings, plus networking mixers, lunch and learns and bigger events through the year. The coffee mornings are relaxed and a good first step.
 - **[Sherwood Park and District Chamber of Commerce](https://sherwoodparkchamber.com/).** Breakfast Networks, After Hours Mixers, the Business Awards and the Great Canadian Trade Fair and Sale. Excellent if you serve Strathcona County.
 - **St. Albert, Spruce Grove, Leduc and Fort Saskatchewan chambers.** Smaller rooms, which often means you get to know people faster.
 - **[Calgary Chamber](https://calgarychamber.com/).** Its Business After Hours series moves between member locations around Calgary, which is useful if you sell province-wide.

@@ -52,7 +52,7 @@ For an Edmonton storefront, start outside. The best place to diagnose a weak sig
 
 ## Diagnose the problem before replacing the sign
 
-Walk the customer journey with someone who has never visited. Give them the business name and address, but do not tell them which door to use. Ask them to describe where they become uncertain.
+Walk the customer journey with someone who has never visited. Give them the business name and address, but do not tell them which door to use. Ask them to describe where they become uncertain. If the sign came with the unit, [find out whether you can reuse it](/blog/replace-storefront-sign-edmonton/) before you spend anything.
 
 Look for different problems:
 

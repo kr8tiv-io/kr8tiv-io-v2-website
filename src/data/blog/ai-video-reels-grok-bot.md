@@ -88,7 +88,7 @@ On our reels we give it six jobs.
 
 xAI's use-case page keeps sending, publishing, purchasing and production changes behind an approval. A bot that can post is an accident with your login.
 
-Which plan is worth paying for, when the work is marketing, is in [which AI marketing tools are worth paying for in 2026](/blog/ai-marketing-tools-2026/). Grok Bot is included on Premium, Super and Ultra. Plus does not include it. Premium is listed at $30 a month or $300 a year, before sales tax. I rechecked [the X Subscription pricing page](https://docs.x.ai/x-subscription/pricing) on 27 November 2026. The page does not print a currency code, so read the checkout before you pay.
+Which plan is worth paying for, when the work is marketing, is in [which AI marketing tools are worth paying for in 2026](/blog/ai-marketing-tools-2026/). Grok Bot is included on Premium, Super and Ultra. Plus does not include it. Premium is listed at $30 a month or $300 a year, before sales tax. I rechecked [the X Subscription pricing page](https://docs.grok.com/x-subscription/pricing) on 27 November 2026. The page does not print a currency code, so read the checkout before you pay.
 
 ## What does Grok Imagine actually make?
 
@@ -316,12 +316,12 @@ Checked 27 November 2026 unless a line names another date.
 * YouTube Blog, 19 August 2026. From 24 August, a view counts from the first frame. An engaged view is clicking to watch, or watching past the initial seconds. https://blog.youtube/inside-youtube/engaged-views-youtube-explained/
 * Meta Newsroom, published 28 January 2026. Fourth-quarter 2025 Facebook video and Reels figures cited above. https://about.fb.com/news/2026/01/2026-ai-drives-performance/
 * DataReportal, Digital 2027: Canada, Simon Kemp, 4 November 2026. Ad reach and GWI figures cited above. https://datareportal.com/reports/digital-2027-canada
-* xAI, X Subscription pricing, opened 27 November 2026. Grok Bot on Premium, Super and Ultra, not Plus. List prices before sales tax. The page does not print a currency code. https://docs.x.ai/x-subscription/pricing
-* xAI, How Grok Bot works. A teammate with a cloud computer. https://docs.x.ai/grok-bot/how-grok-bot-works
-* xAI, Grok Bot use cases. Sending, publishing, purchasing and production changes stay behind approval. https://docs.x.ai/grok-bot/use-cases
-* xAI video docs. Native 1080p image-to-video, clips from 1 to 15 seconds, first-and-last-frame counted as reference-to-video, reference mode up to 720p. https://docs.x.ai/developers/model-capabilities/video/image-to-video and https://docs.x.ai/developers/model-capabilities/video/overview and https://docs.x.ai/developers/model-capabilities/video/reference-to-video
+* xAI, X Subscription pricing, opened 27 November 2026. Grok Bot on Premium, Super and Ultra, not Plus. List prices before sales tax. The page does not print a currency code. https://docs.grok.com/x-subscription/pricing
+* xAI, How Grok Bot works. A teammate with a cloud computer. https://docs.grok.com/grok-bot/how-grok-bot-works
+* xAI, Grok Bot use cases. Sending, publishing, purchasing and production changes stay behind approval. https://docs.grok.com/grok-bot/use-cases
+* xAI video docs. Native 1080p image-to-video, clips from 1 to 15 seconds, first-and-last-frame counted as reference-to-video, reference mode up to 720p. https://docs.grok.com/developers/model-capabilities/video/image-to-video and https://docs.grok.com/developers/model-capabilities/video/overview and https://docs.grok.com/developers/model-capabilities/video/reference-to-video
 * Mixkit licence index and the Stock Music Free License modal, opened 27 November 2026. https://mixkit.co/license/#musicFree and https://mixkit.co/license/modal/musicFree/ and https://mixkit.co/free-stock-music/hip-hop/
-* Pixabay, as logged for the Ogopogo short on 25 October 2026. The page returned 403 on 27 November 2026, so that line is the log. https://pixabay.com/music/funk-feel-good-funk-beat-574581/
+* Pixabay, as logged for the Ogopogo short on 25 October 2026. The page returned 403 on 27 November 2026, so that line is the log.
 * KR8TIV services list and the video, motion and studio pages. Floors cited above. No GST charged.
 
 The method in this note is the one we use on our own reels. If you want it pointed at your offer, [start a project](/start/).

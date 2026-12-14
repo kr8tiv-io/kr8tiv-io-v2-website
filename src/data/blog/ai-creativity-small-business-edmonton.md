@@ -61,7 +61,7 @@ Each one gets a straight answer below, then a 45-minute drill you can run tonigh
 
 ## Can AI design my logo?
 
-It can sketch directions. It cannot hand you a finished logo.
+It can sketch directions. It cannot hand you a finished logo. The same question for cards and sites is in [the best AI for designing a business card or a website](/blog/best-ai-business-card-website-design/).
 
 A logo is a name, set in letters someone drew on purpose, that still works on a truck door, a website tab, an invoice, and a hat. A generated picture of a logo is a picture. It usually misspells the name, invents a symbol you do not own, and falls apart the moment a printer asks for a vector file.
 
@@ -125,7 +125,7 @@ The same document says using generative tools to spin up many pages without addi
 Two more rules from Google, in plain language:
 
 - Fact-check it. The model will invent a price, a neighbourhood, a review, and a founding year with a straight face. If you did not measure it, it does not go on the site. This applies to the title, the meta description, and the image alt text too, because those show up in search.
-- Be worth citing. Their guide to [AI features in Search](https://developers.google.com/search/docs/appearance/ai-features) says there is no special trick, and no special schema, required to be eligible for AI Overviews. The page has to be indexed, and eligible to show a snippet. Original judgement is the part a search system cannot get from a thousand copies of the same article. [Helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) is the standard they publish. A first-hand decision from work you actually do beats a list of tips anyone could have generated.
+- Be worth citing. Their guide to [AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says there is no special trick, and no special schema, required to be eligible for AI Overviews. The page has to be indexed, and eligible to show a snippet. Original judgement is the part a search system cannot get from a thousand copies of the same article. [Helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) is the standard they publish. A first-hand decision from work you actually do beats a list of tips anyone could have generated.
 
 I used a model to pressure-test the outline of this page, and to invent the bad examples, including the maple-leaf handshake. The cuts, the jokes, and the advice are mine. If a sentence is still here, it is because I would say it on a call.
 

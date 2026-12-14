@@ -58,7 +58,7 @@ Compare one spec. The size is 3.5 by 2 inches, about 14 pt, both sides. On that 
 | MOO Original, same card | 400 | $170 | Not on the price table |
 | [Alberta Printers](https://www.albertaprinters.net/printing-services/business-cards/), stock and sides not stated | 250 starting | $39 | Not stated |
 
-Rayacom prints in Edmonton. Printfast prints in Toronto and ships in Canada. Branding Centres dated its index 1 December 2026, before HST, for Etobicoke pickup. Alberta Printers at $39 names no stock, so it cannot sit beside the $36 card. [Create Future](https://createfuture.ca/same-day-business-cards/) showed no public same-day price, and [Canada Post](https://www.canadapost-postescanada.ca/cpc/en/support/articles/business-reply-mail-labels-envelopes-and-cards/domestic-brm-envelopes-and-cards.page) lists Business Reply Mail, not this card.
+Rayacom prints in Edmonton. Printfast prints in Toronto and ships in Canada. Branding Centres dated its index 1 December 2026, before HST, for Etobicoke pickup. Alberta Printers at $39 names no stock, so it cannot sit beside the $36 card. [Create Future](https://createfuture.ca/same-day-business-cards) showed no public same-day price, and [Canada Post](https://www.canadapost-postescanada.ca/cpc/en/support/articles/business-reply-mail-labels-envelopes-and-cards/domestic-brm-envelopes-and-cards.page) lists Business Reply Mail, not this card.
 
 <figure><img src="/kr8tiv-assets/blog/business-card-cost-edmonton-stocks.webp" srcset="/kr8tiv-assets/blog/business-card-cost-edmonton-stocks-768.webp 768w, /kr8tiv-assets/blog/business-card-cost-edmonton-stocks.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" alt="Three stacks of blank business cards in different thicknesses beside a brass corner-rounder punch on a glowing neon ring platform" width="1280" height="720" loading="lazy"><figcaption>Thin, ordinary and thick. The thick stack costs more and survives a winter wallet.</figcaption></figure>
 
@@ -90,7 +90,7 @@ The card I designed for Ramzi Adam at PrimeTime Contractors is the heavy end: 3.
 
 ## How much does business card design cost?
 
-Print on a plain double-sided card is often under $60 before shipping. Design is the hire.
+Print on a plain double-sided card is often under $60 before shipping. Design is the hire. Curious about the AI route? [Which AI tools suit a card or a website](/blog/best-ai-business-card-website-design/) covers where they help and where they do not.
 
 A printer template is fair when the logo, colours and type already exist. Inventing a brand on Tuesday for a Thursday breakfast means the box is recycling in March.
 

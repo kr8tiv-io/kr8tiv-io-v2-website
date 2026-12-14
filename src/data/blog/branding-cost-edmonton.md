@@ -2,7 +2,7 @@
 slug: branding-cost-edmonton
 title: How much does branding cost in Edmonton in 2026?
 seo_title: Branding cost in Edmonton 2026, published prices | KR8TIV
-meta_description: Real 2026 branding prices from Edmonton studios, what a logo, a brand kit and a full identity each include, the costs quotes leave out, and how to set a budget.
+meta_description: 'Real 2026 Edmonton branding prices: what a logo, brand kit and full identity include, the costs quotes leave out, and how to set a budget.'
 excerpt: Published 2026 branding prices from Edmonton studios and Canadian guides, what you should get at each level, the costs that never make it onto the quote, and a simple way to pick a budget.
 publish_date: '2026-11-22'
 updated: '2026-11-22'

@@ -50,7 +50,7 @@ Ask what counts as one product. A T-shirt in five sizes and three colours may be
 
 ## Run an order through a calculator
 
-Suppose you sell a $65 item, pay $24 for it, use $3 in packaging, cover $8 of shipping, and spend $4 in labour picking and packing. At the published starting online card rate of 2.8% plus 30 cents, a $65 charge would cost $2.12 to process. You’d have **$23.88** left before returns, marketing, subscription, and other overhead. This is a simplified example. A real processing fee can be based on a total that also includes shipping and tax, and rates can vary by card and payment setup. [Shopify explains supported payment options and rates for Canada](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/canada).
+Suppose you sell a $65 item, pay $24 for it, use $3 in packaging, cover $8 of shipping, and spend $4 in labour picking and packing. At the published starting online card rate of 2.8% plus 30 cents, a $65 charge would cost $2.12 to process. You’d have **$23.88** left before returns, marketing, subscription, and other overhead. This is a simplified example. A real processing fee can be based on a total that also includes shipping and tax, and rates can vary by card and payment setup. [Shopify explains supported payment options and rates for Canada](https://www.shopify.com/ca/payments).
 
 At that example margin, a $49 monthly plan takes a little more than two orders to cover. That arithmetic says nothing about how much it costs to get those orders. Add an allowance for returns and your own time. Then repeat the math on your cheapest item, because that’s the one most likely to expose a shipping problem.
 

@@ -2,8 +2,7 @@
 slug: marketing-campaign-edmonton
 title: How to build a marketing campaign that brings in customers in Edmonton
 seo_title: Marketing campaigns in Edmonton, Alberta | KR8TIV
-meta_description: Build an Edmonton and Alberta marketing campaign around a clear offer, useful creative and
-  qualified enquiries. Includes a worked example and first-month plan.
+meta_description: Plan an Edmonton marketing campaign around a clear offer and useful creative. Includes a worked example and a first-month plan.
 excerpt: Build an Edmonton marketing campaign around a clear offer, useful creative, and qualified enquiries. Includes
   a worked example and a first-month plan.
 publish_date: '2026-11-08'
@@ -76,7 +75,7 @@ Turn the answers into a short brief:
 
 ## How much can you afford to acquire a customer?
 
-Work backwards from contribution margin, not revenue. [Contribution margin](https://quickbooks.intuit.com/ca/resources/midsize-business/contribution-margin/) is sales revenue minus variable costs: the costs that change with the work delivered. It is not net profit: fixed costs still have to be covered.
+Work backwards from contribution margin, not revenue. [Contribution margin](https://quickbooks.intuit.com/ca/resources/midsize-business/contribution-margin/) is sales revenue minus variable costs: the costs that change with the work delivered. It is not net profit: fixed costs still have to be covered. The wider spending decision is in [how to set a small business marketing budget you can defend](/blog/small-business-marketing-budget-canada/).
 
 Suppose a fictional client job invoices CAD $2,000, and the variable cost of delivering that work (the service business's own materials and labour, not a KR8TIV studio fee or service price) uses 60% of the invoice. That leaves CAD $800 before the business's overhead and profit. Spending CAD $700 to acquire that customer would leave little room for either.
 

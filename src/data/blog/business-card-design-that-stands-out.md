@@ -90,7 +90,7 @@ I start most owners at 14 or 16 point. Twelve point feels like a handout, and a 
 
 ## Which finishes earn their place?
 
-Prices for these sit in the [cost guide](/blog/business-card-cost-edmonton/).
+Prices for these sit in the [cost guide](/blog/business-card-cost-edmonton/). If you are choosing AI tools for the artwork, [how the main AI design tools compare](/blog/best-ai-business-card-website-design/) is a good place to start.
 
 | Finish | What you get | Worth it when | Skip it when |
 | --- | --- | --- | --- |

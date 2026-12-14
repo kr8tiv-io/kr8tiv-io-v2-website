@@ -90,7 +90,7 @@ Five days is quick, but it is five days from a complete application. Missing eng
 
 ## What do you need to apply?
 
-You apply online through the City's [Self-Serve portal](https://selfserve.edmonton.ca/). The documents depend on the sign type, and the [permanent signs page](https://www.edmonton.ca/city_government/bylaws/permanent-signs) lists them:
+You apply online through the City's Self-Serve portal. The documents depend on the sign type, and the [permanent signs page](https://www.edmonton.ca/city_government/bylaws/permanent-signs) lists them:
 
 **Fascia signs.** An elevation drawing or a photo of the whole building face, showing the sign's height, its clearance above grade, and the total area of all signs on that face. Plus a site plan.
 
@@ -140,7 +140,7 @@ I cover what the money is and is not good for in the [Alberta website and storef
 5. If a grant fits, apply for it before anything is ordered.
 6. Apply for the permit when the design is approved. Book fabrication around the permit, not the other way round.
 
-The design side of this, including how to make a sign readable from a moving car on Gateway Boulevard, is in [storefront sign design in Edmonton](/blog/storefront-sign-design-edmonton/) and [signage that attracts customers](/blog/signage-that-attracts-customers-edmonton/). If the logo going on that sign is still a placeholder, sort out [logo or brand first](/blog/logo-vs-brand-small-business/) before you pay a fabricator to cut it in metal.
+The design side of this, including how to make a sign readable from a moving car on Gateway Boulevard, is in [storefront sign design in Edmonton](/blog/storefront-sign-design-edmonton/) and [signage that attracts customers](/blog/signage-that-attracts-customers-edmonton/). If the logo going on that sign is still a placeholder, sort out [logo or brand first](/blog/logo-vs-brand-small-business/) before you pay a fabricator to cut it in metal. If you are taking over a unit with a sign already on the wall, read [whether you can reuse the old sign](/blog/replace-storefront-sign-edmonton/) before you order a new one.
 
 This is a practical guide, not a ruling. The Development Officer decides, and bylaws change. Check the linked City pages before you submit.
 

@@ -110,7 +110,7 @@ A permanent sign is not old-fashioned because it stays still. A changing screen 
 
 ## What colour e-paper changes, and what it does not
 
-In January 2026, Samsung announced its [13-inch Color E-Paper EM13DX](https://news.samsung.com/global/samsung-debuts-13-inch-color-e-paper-a-world-first-display-built-with-bio-resin-derived-from-phytoplankton). The company describes a rechargeable embedded battery, USB Type-C support and content management through its E-Paper App and Samsung VXT. The display is intended for placements such as shelves, counters and doors.
+In January 2026, Samsung announced its 13-inch Color E-Paper EM13DX. The company describes a rechargeable embedded battery, USB Type-C support and content management through its E-Paper App and Samsung VXT. The display is intended for placements such as shelves, counters and doors.
 
 The useful design idea is a remotely changeable, poster-like surface. That can make sense for a shop that updates product information but does not need video. Ask to see your actual artwork on the actual device before buying. Screen photographs do not tell you enough about small type, subtle gradients or the way colour looks in your space.
 
