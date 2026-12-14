@@ -342,7 +342,7 @@ export function initIntake(): void {
 
   function buildSummary(data: Record<string, string | string[]>, files: Attachment[]): string {
     const sectionOrder = [
-      ['HELLO', ['name', 'email', 'company', 'role', 'phone', 'where']],
+      ['HELLO', ['name', 'email', 'company', 'role', 'phone', 'where', 'referral_source']],
       ['PROJECT BASICS', ['project_type', 'project_stage', 'project_desc']],
       ['TIMELINE', ['start_date', 'launch_date', 'urgency']],
       ['BUDGET', ['budget_tier', 'payment_pref']],
