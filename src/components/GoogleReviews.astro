@@ -3,56 +3,81 @@
  * GoogleReviews: real Google reviews only, quoted from the public KR8TIV
  * Business Profile. No AggregateRating or star schema (standing SEO rule,
  * DEC-20261124-05). Add a review here only after it is live on the profile.
+ * Service pages reuse the existing .svp-sec / .svp-card styles from
+ * services.css. The homepage strip reuses the ClientTrust strip layout.
  */
 interface Props { variant?: 'home' | 'service'; id?: string }
 const { variant = 'service', id = 'google-reviews' } = Astro.props;
 const MAPS = 'https://www.google.com/maps?cid=2460003998146545917';
 const WRITE = 'https://g.page/r/Cf3IkEeasCMiEBM/review';
 ---
-<section class={`gr gr-${variant}`} id={id} aria-labelledby={`${id}-h`}>
-  <div class="gr-head">
-    <h2 id={`${id}-h`}>What clients say on Google</h2>
-    <p class="gr-score"><span class="gr-stars" aria-hidden="true">★★★★★</span> <span>Rated 5.0 on Google</span></p>
-  </div>
-  <div class="gr-grid">
-    <figure class="gr-card">
-      <blockquote>
+{variant === 'service' ? (
+  <section class="svp-sec" id={id} aria-labelledby={`${id}-h`}>
+    <div class="svp-sec-grid">
+      <div>
+        <div class="svp-num">Rated 5.0 on Google</div>
+        <h2 id={`${id}-h`}>What clients say on <em>Google</em>.</h2>
+      </div>
+      <div class="svp-body">
+        <p>Quoted from the public KR8TIV Google Business Profile. <a href={MAPS} target="_blank" rel="noopener noreferrer">See our Google reviews</a>, or <a href={WRITE} target="_blank" rel="noopener noreferrer">leave one if we have worked together</a>.</p>
+      </div>
+    </div>
+    <div class="svp-cards">
+      <figure class="svp-card" style="margin:0">
+        <span class="k">Ramzi Adam · Google review · Nov 2026</span>
         <p>I just can’t be much or more grateful to Matt, out of word to describe how I feel about his well done job, going above and beyond<br />Making sure of every small detail</p>
-        <p>I’m very happy and appreciative of how you helped with making my vision come to reality</p>
-      </blockquote>
-      <figcaption><strong>Ramzi Adam</strong> · Google review, November 2026</figcaption>
-    </figure>
-    <figure class="gr-card">
-      <blockquote>
+        <p style="margin-top:.8em">I’m very happy and appreciative of how you helped with making my vision come to reality</p>
+      </figure>
+      <figure class="svp-card" style="margin:0">
+        <span class="k">Tap P · Google review · Nov 2026</span>
         <p>Matt and his team at Kr8tiv have been absolutely outstanding! They built my company website, online apparel store, and a custom worksite app that helps me track jobs, manage projects, and keep my employees organized and set up for success.</p>
-        <p>… Highly recommend Matt and Kr8tiv to any business owner looking to grow and streamline their operations.</p>
-      </blockquote>
-      <figcaption><strong>Tap P</strong> · Google review, November 2026</figcaption>
-    </figure>
-  </div>
-  <p class="gr-links">
-    <a href={MAPS} target="_blank" rel="noopener noreferrer">See our Google reviews <span aria-hidden="true">↗</span></a>
-    <a href={WRITE} target="_blank" rel="noopener noreferrer">Worked with Matt? Leave a review <span aria-hidden="true">↗</span></a>
-  </p>
-  <p class="gr-note">Quoted from the public KR8TIV Google Business Profile.</p>
-</section>
+        <p style="margin-top:.8em">… Highly recommend Matt and Kr8tiv to any business owner looking to grow and streamline their operations.</p>
+      </figure>
+    </div>
+  </section>
+) : (
+  <section class="client-trust gr-home" id={id} aria-labelledby={`${id}-h`}>
+    <h2 id={`${id}-h`}>Rated 5.0 on Google</h2>
+    <div class="gr-rail">
+      <figure>
+        <blockquote>I just can’t be much or more grateful to Matt, out of word to describe how I feel about his well done job, going above and beyond<br />Making sure of every small detail</blockquote>
+        <figcaption>Ramzi Adam<small>Google review, November 2026</small></figcaption>
+      </figure>
+      <figure>
+        <blockquote>Matt and his team at Kr8tiv have been absolutely outstanding! They built my company website, online apparel store, and a custom worksite app that helps me track jobs, manage projects, and keep my employees organized and set up for success.</blockquote>
+        <figcaption>Tap P<small>Google review, November 2026</small></figcaption>
+      </figure>
+      <p class="gr-links">
+        <a href={MAPS} target="_blank" rel="noopener noreferrer">See our Google reviews <span aria-hidden="true">↗</span></a>
+        <a href={WRITE} target="_blank" rel="noopener noreferrer">Leave a review <span aria-hidden="true">↗</span></a>
+      </p>
+    </div>
+  </section>
+)}
 <style>
-  .gr { padding: clamp(2.2rem, 6vh, 4rem) 6vw; border-block: 1px solid var(--edge); color: var(--ink); background: var(--bg); }
-  .gr-home { padding-inline: clamp(1.15rem, 4vw, 4rem); }
-  .gr-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1.5rem; margin-block-end: 1.25rem; }
-  .gr h2 { margin: 0; max-width: none; line-height: 1.5; font: 500 .7rem/1.5 'JetBrains Mono', monospace; letter-spacing: .14em; text-transform: uppercase; }
-  .gr-score { margin: 0; display: inline-flex; align-items: center; gap: .6em; font: 500 .8rem/1.4 'JetBrains Mono', monospace; letter-spacing: .06em; color: var(--ink-muted); }
-  .gr-stars { color: var(--accent-1, #ff6ad5); letter-spacing: .12em; font-size: 1rem; }
-  .gr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.5rem); }
-  .gr-card { margin: 0; padding: clamp(1rem, 2vw, 1.6rem); border: 1px solid var(--edge); border-radius: 4px; display: flex; flex-direction: column; gap: .9rem; }
-  .gr-card blockquote { margin: 0; }
-  .gr-card blockquote p { margin: 0 0 .7em; max-width: 62ch; font-size: clamp(.98rem, 1.2vw, 1.1rem); line-height: 1.6; }
-  .gr-card blockquote p:last-child { margin-block-end: 0; }
-  .gr-card figcaption { margin-block-start: auto; font: 500 .72rem/1.5 'JetBrains Mono', monospace; letter-spacing: .08em; color: var(--ink-muted); }
-  .gr-card figcaption strong { color: var(--ink); font-weight: 600; }
-  .gr-links { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin: 1.1rem 0 .2rem; }
-  .gr-links a { display: inline-flex; align-items: center; gap: .4em; min-block-size: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
-  .gr-links a:is(:hover, :focus-visible) { color: var(--accent-1, #ff6ad5); }
-  .gr-note { margin: 0; font-size: .75rem; color: var(--ink-muted); }
-  @media (max-width: 45rem) { .gr-grid { grid-template-columns: minmax(0, 1fr); } }
+  /* Same strip layout and type as ClientTrust.astro. */
+  .gr-home {
+    display: grid;
+    grid-template-columns: minmax(9rem, .65fr) minmax(0, 3fr);
+    align-items: center;
+    gap: .75rem clamp(1rem, 5vw, 5rem);
+    padding: 1.25rem clamp(1.15rem, 4vw, 4rem);
+    color: var(--ink);
+    background: var(--bg);
+    border-block: 1px solid var(--edge);
+  }
+  .gr-home h2 { margin: 0; font: 500 .7rem/1.5 'JetBrains Mono', monospace; letter-spacing: .14em; text-transform: uppercase; }
+  .gr-rail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem clamp(1rem, 3vw, 2.5rem); padding: .35rem; }
+  .gr-rail figure { margin: 0; }
+  .gr-rail blockquote { margin: 0; font-size: .85rem; line-height: 1.55; font-weight: 500; }
+  .gr-rail figcaption { margin-block-start: .4rem; font-size: .85rem; font-weight: 600; }
+  .gr-rail small { display: block; margin-block-start: .2rem; color: var(--ink-muted); font-size: .72rem; font-weight: 500; }
+  .gr-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin: 0; }
+  .gr-links a { display: inline-flex; align-items: center; gap: .4em; min-block-size: 44px; font-size: .85rem; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+  .gr-links a:is(:hover, :focus-visible) { color: var(--accent-1); }
+  .gr-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+  @media (max-width: 45rem) {
+    .gr-home { grid-template-columns: minmax(0, 1fr); }
+    .gr-rail { grid-template-columns: minmax(0, 1fr); }
+  }
 </style>
