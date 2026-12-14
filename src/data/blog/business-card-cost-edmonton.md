@@ -129,7 +129,7 @@ KR8TIV design invoices say "No GST charged." The printer charges the rate for th
 
 ## What do you send the printer?
 
-Use that shop's template. Bleed is not a national number. Rayacom's tool cannot draw a guide because the bleed is set to 0, which is a broken template, not a waiver. Sizes by shop are in [business card size and design in Canada](/blog/business-card-size-design-canada/).
+Use that shop's template. Bleed is not a national number. Rayacom's tool cannot draw a guide because the bleed is set to 0, which is a broken template, not a waiver. Sizes by shop are in [business card size and design in Canada](/blog/business-card-design-that-stands-out/).
 
 Brief it first: 3.5 by 2 inches unless the die says otherwise, both sides if you paid for them, press colour at 300 DPI, type and any QR code inside the safe area. Rayacom takes PDF, PNG or JPG at 300 DPI, AI, or PSD. Printfast includes a 40-point artwork check and reprints a manufacturing defect reported within 2 business days. A wrong number is a new order. Proof at full size. Hired drawing is [print and signage design](/services/print-signage-design/), inside the identity at [branding](/services/branding/).
 
