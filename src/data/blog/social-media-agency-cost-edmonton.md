@@ -65,7 +65,7 @@ A promo or feature video starts from $400 CAD. Motion and 3D starts from $750 CA
 
 ## Should you hire an employee, a freelancer or an agency?
 
-The closest Job Bank group is NOC 11202, Professional occupations in advertising, marketing and public relations. The [Statistics Canada NOC 2021 classification](https://www.statcan.gc.ca/en/subjects/standard/noc/2021/indexV1) lists social media specialist and social media coordinator. The wage covers that whole group.
+The closest Job Bank group is NOC 11202, Professional occupations in advertising, marketing and public relations. The [Statistics Canada NOC 2021 classification](https://www.statcan.gc.ca/en/subjects/standard/noc/2021/introductionV1) lists social media specialist and social media coordinator. The wage covers that whole group.
 
 From the [Job Bank wage data for NOC 11202, published on the Open Government Portal](https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116), updated 18 November 2026:
 
