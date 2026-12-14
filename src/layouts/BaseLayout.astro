@@ -143,8 +143,8 @@ const {
 
   <!-- Google Analytics 4 (gtag.js) — property G-MC0STCCGFY, account
        KR8TiV Design Agency. The dataLayer queue starts at once, so the
-       page_view is recorded; the 180 KB library itself loads after the
-       page has finished loading (or on the first tap or key press), so
+       page_view is recorded; the 180 KB library itself loads on the first
+       tap, key press or scroll (or 9 seconds after the page has loaded), so
        it never competes with the intro for bandwidth or main thread. -->
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
@@ -162,11 +162,11 @@ const {
         document.head.appendChild(s);
       }
       function schedule() {
-        (window.requestIdleCallback || function (cb) { setTimeout(cb, 1); })(loadGa, { timeout: 2500 });
+        setTimeout(loadGa, 9000);
       }
       if (document.readyState === 'complete') schedule();
       else addEventListener('load', schedule, { once: true });
-      ['pointerdown', 'keydown', 'touchstart'].forEach(function (e) {
+      ['pointerdown', 'keydown', 'touchstart', 'wheel', 'scroll'].forEach(function (e) {
         addEventListener(e, loadGa, { once: true, passive: true });
       });
     })();
