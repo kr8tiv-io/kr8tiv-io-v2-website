@@ -142,13 +142,59 @@ const {
   {lcpImage && <link rel="preload" as="image" href={lcpImage} fetchpriority="high" />}
 
   <!-- Google Analytics 4 (gtag.js) — property G-MC0STCCGFY, account
-       KR8TiV Design Agency. async means the script never blocks paint. -->
-  <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-MC0STCCGFY"></script>
+       KR8TiV Design Agency. The dataLayer queue starts at once, so the
+       page_view is recorded; the 180 KB library itself loads after the
+       page has finished loading (or on the first tap or key press), so
+       it never competes with the intro for bandwidth or main thread. -->
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-MC0STCCGFY');
+    (function () {
+      var done = false;
+      function loadGa() {
+        if (done) return;
+        done = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-MC0STCCGFY';
+        document.head.appendChild(s);
+      }
+      function schedule() {
+        (window.requestIdleCallback || function (cb) { setTimeout(cb, 1); })(loadGa, { timeout: 2500 });
+      }
+      if (document.readyState === 'complete') schedule();
+      else addEventListener('load', schedule, { once: true });
+      ['pointerdown', 'keydown', 'touchstart'].forEach(function (e) {
+        addEventListener(e, loadGa, { once: true, passive: true });
+      });
+    })();
+  </script>
+  <!-- Below-the-fold video posters: written as data-poster so they do not
+       download during the intro. Each poster is attached when its video
+       comes within 75% of a screen of the viewport, and all of them are
+       attached once the page has finished loading, well before anyone
+       scrolls past the pinned intro. Same images, same look. -->
+  <script is:inline>
+    (function () {
+      function init() {
+        var vids = [].slice.call(document.querySelectorAll('video[data-poster]:not([data-gallery-video])'));
+        if (!vids.length) return;
+        function apply(v) { if (!v.getAttribute('poster') && v.dataset.poster) v.setAttribute('poster', v.dataset.poster); }
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) { if (e.isIntersecting) { apply(e.target); io.unobserve(e.target); } });
+          }, { rootMargin: '75% 0px' });
+          vids.forEach(function (v) { io.observe(v); });
+        }
+        function all() { vids.forEach(apply); }
+        if (document.readyState === 'complete') setTimeout(all, 0);
+        else addEventListener('load', function () { setTimeout(all, 0); }, { once: true });
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
+      else init();
+    })();
   </script>
 </head>
 <body>

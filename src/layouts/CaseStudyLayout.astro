@@ -103,13 +103,32 @@ const ld = [
   <link rel="preload" as="font" type="font/woff2" crossorigin
         href="/fonts/jetbrains-mono-normal-100800-latin.woff2" />
 
-  <!-- Google Analytics 4 (gtag.js) — same property as BaseLayout. -->
-  <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-MC0STCCGFY"></script>
+  <!-- Google Analytics 4 (gtag.js) — same property as BaseLayout. The
+       queue starts now; the library loads after the page has loaded. -->
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-MC0STCCGFY');
+    (function () {
+      var done = false;
+      function loadGa() {
+        if (done) return;
+        done = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-MC0STCCGFY';
+        document.head.appendChild(s);
+      }
+      function schedule() {
+        (window.requestIdleCallback || function (cb) { setTimeout(cb, 1); })(loadGa, { timeout: 2500 });
+      }
+      if (document.readyState === 'complete') schedule();
+      else addEventListener('load', schedule, { once: true });
+      ['pointerdown', 'keydown', 'touchstart'].forEach(function (e) {
+        addEventListener(e, loadGa, { once: true, passive: true });
+      });
+    })();
   </script>
 </head>
 <body>

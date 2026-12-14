@@ -127,7 +127,7 @@ export const projectStudies: ProjectStudy[] = [
     category: 'Photography portfolio and motion',
     status: 'Staging demo',
     scope: 'Photography portfolio design, runway and editorial galleries, motion, and shoot inquiry flow.',
-    description: 'A fashion, runway and portrait photography portfolio for Tina Campbell that uses editorial pacing, a film-strip archive and the Edmonton skyline as part of the story.',
+    description: 'A fashion, runway and portrait photography portfolio for Tina Campbell, with editorial pacing, a film-strip archive and the Edmonton skyline in the story.',
     caption: 'The opening pairs Tina’s moving red gown with a magazine-style masthead. Photography by Tina Campbell.',
     cover: {
       file: 'tina-site-cover.webp',

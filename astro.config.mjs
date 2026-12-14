@@ -74,7 +74,7 @@ export default defineConfig({
   ],
   build: {
     format: 'directory',         // /work/ instead of /work.html — matches Vercel defaults
-    inlineStylesheets: 'auto'    // small CSS is inlined for LCP
+    inlineStylesheets: 'always'  // every stylesheet is inlined: no render-blocking CSS round trips before the intro paints
   },
   image: {
     // sharp is the default; turns .png/.jpg imports into responsive AVIF/WebP at build
