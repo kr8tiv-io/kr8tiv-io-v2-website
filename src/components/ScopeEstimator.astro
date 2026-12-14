@@ -100,6 +100,27 @@ const ITEMS = [
           </a>
         </div>
 
+        <div class="est-pay" data-est-pay-panel>
+          <span class="est-tag mono">PAY YOUR KICKOFF DEPOSIT · 40%</span>
+          <div class="est-actions">
+            <button type="button" class="est-btn-primary mono" data-est-pay>
+              <span data-est-pay-label>Pay $780 deposit by card</span> <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="est-btn-ghost mono" data-est-etransfer-toggle aria-expanded="false" aria-controls="est-etransfer">
+              Pay by Interac e-Transfer
+            </button>
+          </div>
+          <div class="est-etransfer" id="est-etransfer" hidden>
+            <p class="est-note">
+              Send an Interac e-Transfer of <strong data-est-etransfer-amount>$780 CAD</strong> to <strong>lucidbloks@gmail.com</strong>. Put your name and the project in the message so we can match it to your estimate.
+            </p>
+          </div>
+          <p class="est-note est-pay-status" data-est-pay-status role="status"></p>
+          <p class="est-note">
+            By paying you agree to <a href="/terms/">our terms</a>.
+          </p>
+        </div>
+
         <p class="est-note">
           Starting floors, not menu prices. Scope is agreed in writing before work begins. Print, fabrication, and ad spend are quoted separately.
         </p>
@@ -362,6 +383,35 @@ const ITEMS = [
     border-color: var(--accent-4);
     color: var(--accent-4);
   }
+  .est-pay {
+    margin: 0 0 18px;
+    padding-top: 22px;
+    border-top: 1px solid var(--edge);
+  }
+  .est-pay[hidden],
+  .est-etransfer[hidden] {
+    display: none;
+  }
+  .est-pay .est-tag {
+    margin-bottom: 14px;
+  }
+  .est-pay button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .est-pay button[disabled] {
+    opacity: .6;
+    cursor: progress;
+  }
+  .est-pay .est-note {
+    margin-bottom: 10px;
+  }
+  .est-pay .est-note a {
+    color: var(--accent-4);
+  }
+  .est-pay-status:empty {
+    display: none;
+  }
   .est-note {
     margin: 0;
     font-size: 12.5px;
@@ -501,6 +551,16 @@ const ITEMS = [
     const m2El = root.querySelector<HTMLElement>('[data-est-m2]');
     const m3El = root.querySelector<HTMLElement>('[data-est-m3]');
     const briefEl = root.querySelector<HTMLAnchorElement>('[data-est-brief]');
+    const payPanel = root.querySelector<HTMLElement>('[data-est-pay-panel]');
+    const payBtn = root.querySelector<HTMLButtonElement>('[data-est-pay]');
+    const payLabel = root.querySelector<HTMLElement>('[data-est-pay-label]');
+    const etToggle = root.querySelector<HTMLButtonElement>('[data-est-etransfer-toggle]');
+    const etPanel = root.querySelector<HTMLElement>('#est-etransfer');
+    const etAmount = root.querySelector<HTMLElement>('[data-est-etransfer-amount]');
+    const payStatus = root.querySelector<HTMLElement>('[data-est-pay-status]');
+    // Kickoff deposit: the same 40% shown as "40% KICKOFF". The server recomputes it from the service ids.
+    const DEPOSIT_RATE = 0.4;
+    let activeIds: string[] = [];
 
     const fmt = (n: number) => '$' + Math.round(n).toLocaleString('en-CA');
     let shownSum = 1950;
@@ -548,6 +608,8 @@ const ITEMS = [
 
     const render = (initial = false) => {
       const active = chips.filter((c) => c.classList.contains('active'));
+      activeIds = active.map((c) => c.dataset.estId ?? '').filter(Boolean);
+      if (payPanel) payPanel.hidden = active.length === 0;
       if (active.length === 0) {
         if (initial) { shownSum = 500; paintSum(500); } else { animateNumbers(500); }
         if (windowEl) windowEl.textContent = 'SELECT ONE OR MORE DISCIPLINES TO ESTIMATE';
@@ -571,6 +633,10 @@ const ITEMS = [
       const estMax = Math.min(12, Math.max(estMin + 1, Math.ceil(sumWMax * 0.72)));
 
       if (initial) { shownSum = sum; paintSum(sum); } else { animateNumbers(sum); }
+      const deposit = Math.round(sum * DEPOSIT_RATE);
+      if (payLabel) payLabel.textContent = `Pay ${fmt(deposit)} deposit by card`;
+      if (etAmount) etAmount.textContent = `${fmt(deposit)} CAD`;
+      if (payStatus) payStatus.textContent = '';
       if (windowEl) {
         windowEl.textContent = `TYPICAL SPRINT · ${estMin} TO ${estMax} WEEKS · DIRECT WITH MATT`;
       }
@@ -597,6 +663,33 @@ const ITEMS = [
         playGlassTick(willActivate ? 1046.5 : 783.99);
         render(false);
       });
+    });
+
+    etToggle?.addEventListener('click', () => {
+      const open = etToggle.getAttribute('aria-expanded') !== 'true';
+      etToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (etPanel) etPanel.hidden = !open;
+    });
+
+    payBtn?.addEventListener('click', async () => {
+      if (activeIds.length === 0 || payBtn.disabled) return;
+      payBtn.disabled = true;
+      if (payStatus) payStatus.textContent = 'Opening secure checkout...';
+      try {
+        const res = await fetch('/api/create-checkout.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ids: activeIds, path: window.location.pathname })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.url) throw new Error(data.error || 'Checkout unavailable');
+        window.location.assign(data.url);
+      } catch {
+        payBtn.disabled = false;
+        if (payStatus) {
+          payStatus.textContent = 'Card checkout is unavailable right now. Please use the Interac e-Transfer option or email kr8tiv@kr8tiv.io.';
+        }
+      }
     });
 
     render(true);
