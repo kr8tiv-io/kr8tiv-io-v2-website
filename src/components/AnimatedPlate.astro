@@ -31,7 +31,7 @@ const avif = `${stem}.avif`;
 // missing AVIF would otherwise win the <picture> and show a broken image),
 // and add a lighter phone-width encode when a "-mobile.mp4" sibling exists.
 const inPublic = (url: string) => existsSync(join(process.cwd(), 'public', url.split('?')[0]));
-const hasAvif = inPublic(avif);
+const hasAvif = false; /* WebP only: SE Ranking On-Page Checker flags AVIF as a non-recommended format */
 const mobileVideo = video ? video.replace(/\.mp4(\?.*)?$/, '-mobile.mp4$1') : undefined;
 const hasMobileVideo = !!(mobileVideo && mobileVideo !== video && inPublic(mobileVideo));
 const imgClass = variant === 'hero' ? 'svp-hero-img' : 'svp-plate-img';

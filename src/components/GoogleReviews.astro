@@ -9,7 +9,7 @@
 interface Props { variant?: 'home' | 'service'; id?: string }
 const { variant = 'service', id = 'google-reviews' } = Astro.props;
 const MAPS = 'https://www.google.com/maps?cid=2460003998146545917';
-const WRITE = 'https://g.page/r/Cf3IkEeasCMiEBM/review';
+const WRITE = MAPS;
 ---
 {variant === 'service' ? (
   <section class="svp-sec" id={id} aria-labelledby={`${id}-h`}>
