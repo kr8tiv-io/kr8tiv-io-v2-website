@@ -1,0 +1,77 @@
+---
+import FormLayout from '@layouts/FormLayout.astro';
+import ServicePage from '@components/ServicePage.astro';
+const faqs = [
+  { q: 'Is KR8TIV based in Sherwood Park?', a: 'KR8TIV is based in Edmonton, Alberta, and serves Sherwood Park by phone, video and appointment. It is a service-area business with no public street address and no walk-in studio, so there is nothing to drive to. Every project is run by Matt Haynes directly.' },
+  { q: 'How much does web design cost for a Sherwood Park business?', a: 'The same as everywhere else we work. Full websites start from $1,950 CAD, landing pages from $850 CAD, and a landing page with search set-up is $1,250 CAD. No GST is charged, and the scope is agreed in writing before the build.' },
+  { q: 'Does a Sherwood Park business need a business licence?', a: 'Strathcona County says on its own website that it does not require business licences, and that there are no county business taxes. A development permit is required if you operate from home. Some trades also need provincial permits or licences, and the free BizPaL tool lists what applies to your business. Whatever your trade requires, show it clearly on your website.' },
+  { q: 'Can you build a website for a trades or industrial company?', a: 'Yes. KR8TIV built the brand and website for PrimeTime Contractors, an Alberta scaffolding company, around the buying questions industrial teams ask: what you do, where you work, how to request a quote and how seriously you take the job.' },
+  { q: 'Will my website help me show up in Sherwood Park searches?', a: 'It helps, but no one can promise a ranking. A clear page for each service, a service area that matches your Google Business Profile and reviews from real customers all work together. We build the website side and show you how to keep the rest healthy.' },
+  { q: 'Should I join the Sherwood Park chamber of commerce?', a: 'That is your call, but it is worth a look. The Sherwood Park and District Chamber of Commerce lists advertising and sponsorship opportunities, business referrals, a community events calendar and a local job board among its member benefits. Referrals land on your website, so it should be ready for them.' }
+];
+---
+<FormLayout
+  title="Web Design Sherwood Park, Alberta | KR8TIV"
+  description="Website design for Sherwood Park trades, contractors, shops and service businesses. From $1,950 CAD, landing pages from $850. Founder-led, no GST."
+  canonical="/services/web-design-sherwood-park/"
+  ogImage="/kr8tiv-assets/og-card-v2.png"
+  service={{ name: 'Web design in Sherwood Park', serviceType: 'Website design', priceFrom: 1950, priceCurrency: 'CAD' }}
+  breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Services', url: '/services/' }, { name: 'Web design in Edmonton', url: '/services/web-design-edmonton/' }, { name: 'Web design in Sherwood Park', url: '/services/web-design-sherwood-park/' }]}
+  faqs={faqs}
+  keywords={['web design Sherwood Park', 'website design Sherwood Park', 'Sherwood Park website designer', 'contractor website Alberta', 'Strathcona County web design']}
+>
+  <ServicePage
+    eyebrow="Sherwood Park · Web design"
+    h1="Web design in Sherwood Park. <em>For a county that builds things.</em>"
+    intro="Sherwood Park businesses range from industrial trades to home-based studios, and a good website looks different for each. KR8TIV designs and builds sites for Sherwood Park and Strathcona County businesses, from the first call to launch day, with Matt Haynes on every project."
+    price="Full websites from $1,950 CAD · Landing pages from $850 CAD · No GST charged · Scope agreed before the build"
+    cta={{ label: 'Tell Matt about your business', href: '/start/' }}
+    hero={{ src: '/kr8tiv-assets/services/web-design-edmonton-hero.webp', video: '/kr8tiv-assets/services/web-design-edmonton-hero.mp4', alt: 'Dark atelier scene with glowing website layouts suspended in light' }}
+    sections={[
+      { num: '01 · The neighbourhood', title: 'Close to the plants. <em>Close to the customers.</em>',
+        body: [
+          'Sherwood Park sits in Strathcona County, which is part of Alberta’s Industrial Heartland. The county describes the Heartland as Canada’s largest hydrocarbon processing region. Plenty of businesses here work in that world or sell to the people who do: trades, contractors, fabricators and access and safety companies, alongside the shops, salons and service companies that keep a community running.',
+          'That mix changes what a website must do. A buyer comparing three contractors wants the service list, the area you cover, a simple way to request a quote and proof you take the work seriously, in that order. A homeowner searching for a local service wants a tap-to-call button and a Google Business Profile that matches your site.'
+        ] },
+      { num: '02 · What we build', title: 'The right size of site for the <em>job in front of you</em>.',
+        body: ['Pick the smallest build that does the job well. Prices are floors in Canadian dollars, and the scope is agreed in writing first.'],
+        cards: [
+          { k: 'From $1,950 CAD', t: 'Contractor and trades website', d: 'Service pages, areas served, quote request and the credentials buyers look for. See <a href="/blog/contractor-website-alberta/">what an Alberta contractor website needs</a>.' },
+          { k: 'From $850 CAD', t: 'Landing page', d: 'One offer, one next step. Good for a new service, a seasonal push or a business that needs to be findable fast.' },
+          { k: '$1,250 CAD', t: 'Landing page + search setup', d: 'The same focused page, set up so Google and AI search can read and understand it.' },
+          { k: 'From $1,500 CAD', t: 'Online store', d: 'For a Sherwood Park maker or retailer selling beyond the neighbourhood. See <a href="/services/ecommerce-website-edmonton/">ecommerce setups</a>.' }
+        ] },
+      { num: '03 · Real example', title: 'A scaffolding company, <em>from the clamps up</em>.',
+        body: [
+          'PrimeTime Contractors is an Alberta scaffolding company. Its owner and Matt used to work scaffold together, so the wordmark borrows a detail both of them would recognize from the job: the clamps that join the scaffold. The website was built for buying teams who need to find industrial access, shoring, shrink-wrap and rolling towers quickly.',
+          'Read the full <a href="/work/primetime-contractors/">PrimeTime Contractors case study</a>. It is the closest thing we have to a template for how a Sherwood Park trades company can present itself.'
+        ] },
+      { num: '04 · The paperwork', title: 'Show your licences. <em>Skip the guesswork.</em>',
+        body: [
+          'Strathcona County says on its own website that it does not require business licences and does not charge business taxes. It does require a development permit when you operate from home, and some trades, such as prepaid contractors and direct sellers, may need provincial permits or licences. The county points owners to the free <a href="https://www.strathcona.ca/business-and-development/business/supports/start-your-business/permits-licenses-and-registration/" target="_blank" rel="noopener noreferrer">BizPaL tool</a> to look up every level of requirement.',
+          'Whatever your trade requires, put it where buyers can see it. Your website also has its own rules around privacy, consent and accessibility. <a href="/blog/alberta-business-website-law/">What the law expects from an Alberta small business website</a> covers them in plain language.'
+        ] },
+      { num: '05 · Referrals', title: 'Make the referral <em>land somewhere good</em>.',
+        body: [
+          'The <a href="https://sherwoodparkchamber.com/" target="_blank" rel="noopener noreferrer">Sherwood Park and District Chamber of Commerce</a> lists advertising and sponsorship opportunities, business referrals, a member events calendar and a local job board among its member benefits. Every one of those sends someone to your website, so it should be ready to answer them.',
+          'If you want more eyes without paying for ads, start with <a href="/blog/free-business-exposure-edmonton/">how to get your Edmonton business seen for free</a>. For the full price picture, see <a href="/blog/website-cost-edmonton/">what a website costs in Edmonton</a>.'
+        ] }
+    ]}
+    faqs={faqs}
+    finalTitle="Ready for a site that <em>works as hard as you do</em>?"
+    projects={[
+      { label: 'PrimeTime Contractors', href: '/work/primetime-contractors/', description: 'A scaffolding brand and site for buying teams working on industrial projects across Alberta.' },
+      { label: '2240 Speed Shop', href: '/work/2240-speed-shop/', description: 'A restoration shop’s website that makes it easy to explore the builds and start your own.' }
+    ]}
+    related={[
+      { label: 'Web design in Edmonton', href: '/services/web-design-edmonton/' },
+      { label: 'Web design in St. Albert', href: '/services/web-design-st-albert/' },
+      { label: 'Branding', href: '/services/branding/' },
+      { label: 'Storefront + sign design', href: '/services/print-signage-design/' },
+      { label: 'Contractor websites in Alberta', href: '/blog/contractor-website-alberta/' },
+      { label: 'What a website costs in Edmonton', href: '/blog/website-cost-edmonton/' },
+      { label: 'Process', href: '/process/' },
+      { label: 'Work', href: '/work/' }
+    ]}
+  />
+</FormLayout>

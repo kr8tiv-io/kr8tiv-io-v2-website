@@ -1,0 +1,77 @@
+---
+import FormLayout from '@layouts/FormLayout.astro';
+import ServicePage from '@components/ServicePage.astro';
+const faqs = [
+  { q: 'Is KR8TIV based in St. Albert?', a: 'KR8TIV is based in Edmonton, Alberta, and serves St. Albert by phone, video and appointment. It is a service-area business with no public street address and no walk-in studio. Every project is run by Matt Haynes directly.' },
+  { q: 'Do I need a City of St. Albert business licence?', a: 'The City of St. Albert says anyone who carries on or operates a business in the city must hold a valid business licence, even if the business is small, incorporated elsewhere or licensed by another municipality. It also says the rule applies to businesses located outside St. Albert that provide products or services to St. Albert residents or businesses. Licences expire on December 31 each year. Confirm the details with the city before you apply.' },
+  { q: 'I sell at the St. Albert Farmers’ Market. Do I need a website?', a: 'You do not need one to sell on a Saturday, but a simple page turns a one-day customer into a repeat one. It can show what you sell, where to find you, how to pre-order and how to join your list. A landing page from $850 CAD is often enough to start.' },
+  { q: 'How much does web design cost for a St. Albert business?', a: 'Full websites start from $1,950 CAD and landing pages from $850 CAD. A landing page with search set-up is $1,250 CAD. No GST is charged, and the scope is agreed in writing before the build.' },
+  { q: 'Can you build an online store for a St. Albert maker or shop?', a: 'Yes. Ecommerce store setup starts from $1,500 CAD. KR8TIV built the EVOLVE Apparel shop, a made-to-order Canadian outdoor label, together with a journal that gives people a reason to come back.' },
+  { q: 'Will a new website help me show up in St. Albert searches?', a: 'It helps, but no one can honestly promise a ranking. A clear page for each service, a Google Business Profile that matches your site and real reviews all work together. We build the website side and show you how to keep the rest healthy.' }
+];
+---
+<FormLayout
+  title="Web Design St. Albert, Alberta | KR8TIV"
+  description="Website design for St. Albert shops, makers, market vendors and service businesses. From $1,950 CAD, landing pages from $850. Founder-led, no GST."
+  canonical="/services/web-design-st-albert/"
+  ogImage="/kr8tiv-assets/og-card-v2.png"
+  service={{ name: 'Web design in St. Albert', serviceType: 'Website design', priceFrom: 1950, priceCurrency: 'CAD' }}
+  breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Services', url: '/services/' }, { name: 'Web design in Edmonton', url: '/services/web-design-edmonton/' }, { name: 'Web design in St. Albert', url: '/services/web-design-st-albert/' }]}
+  faqs={faqs}
+  keywords={['web design St. Albert', 'website design St. Albert', 'St. Albert website designer', 'St. Albert business licence website', 'St. Albert small business website']}
+>
+  <ServicePage
+    eyebrow="St. Albert · Web design"
+    h1="Web design in St. Albert. <em>Made for shops, makers and markets.</em>"
+    intro="St. Albert businesses run from downtown storefronts to Saturday market stalls to home studios, and each one needs a different kind of website. KR8TIV designs and builds sites for St. Albert businesses, with Matt Haynes on every project from the first call to launch."
+    price="Full websites from $1,950 CAD · Landing pages from $850 CAD · No GST charged · Scope agreed before the build"
+    cta={{ label: 'Tell Matt about your business', href: '/start/' }}
+    hero={{ src: '/kr8tiv-assets/services/web-design-edmonton-hero.webp', video: '/kr8tiv-assets/services/web-design-edmonton-hero.mp4', alt: 'Dark atelier scene with glowing website layouts suspended in light' }}
+    sections={[
+      { num: '01 · The licence rule', title: 'One St. Albert rule that <em>catches people out</em>.',
+        body: [
+          'The City of St. Albert requires a business licence from anyone who carries on or operates a business in the city. The city says that still applies if the business earns very little, is incorporated, or already holds a licence from another municipality. It also applies to businesses based outside St. Albert that provide products or services to St. Albert residents or businesses. Licences expire every December 31.',
+          'That matters for your website because the business details on it, such as the name, the services and the area you cover, should match the paperwork. The city handles applications online through its <a href="https://stalbert.ca/dev/business/stalbert/licensing/apply/" target="_blank" rel="noopener noreferrer">business licence page</a>, and it suggests contacting the licensing team first if you are unsure. Market vendors follow the market’s own application process instead.'
+        ] },
+      { num: '02 · The market', title: 'Saturday is a great start. <em>Monday is where a website works.</em>',
+        body: [
+          'The <a href="https://www.stalbertfarmersmarket.com/" target="_blank" rel="noopener noreferrer">St. Albert Farmers’ Market</a> is run by the St. Albert and District Chamber of Commerce and fills with vendors from across Alberta every Saturday in season. A stall puts you in front of a crowd for one morning. A website is what the person who bought your jam, candles or leather goods searches for on Monday when they want more.',
+          'For most vendors that means a small, quick site: what you sell, where to find you, how to pre-order or ask a question, and a way to join your list. A <a href="/blog/landing-page-vs-website-edmonton/">landing page instead of a full website</a> is often the smart first step, and it can grow with you.'
+        ] },
+      { num: '03 · What we build', title: 'The right size of site for <em>your kind of business</em>.',
+        body: ['Prices are floors in Canadian dollars. No GST is charged, and the scope is agreed in writing before the build.'],
+        cards: [
+          { k: 'From $850 CAD', t: 'Landing page', d: 'One offer, one next step. Good for a market vendor, an event or a new service.' },
+          { k: '$1,250 CAD', t: 'Landing page + search setup', d: 'The same focused page, set up so Google and AI search can read and understand it.' },
+          { k: 'From $1,950 CAD', t: 'Full website', d: 'Up to six pages with search set-up on every page, for shops, studios and professional offices.' },
+          { k: 'From $1,500 CAD', t: 'Online store', d: 'For makers and retailers selling beyond Saturday. See <a href="/services/ecommerce-website-edmonton/">ecommerce setups</a>.' }
+        ] },
+      { num: '04 · Real work', title: 'A shop and a portfolio, <em>built to be remembered</em>.',
+        body: [
+          'KR8TIV built <a href="/work/evolve-apparel/">the EVOLVE Apparel shop and journal</a>, a made-to-order Canadian outdoor label, so people have a reason to return after the first purchase. It also built <a href="/work/tina-campbell-photography/">a fashion photography portfolio for Tina Campbell</a> that uses editorial pacing and the Edmonton skyline as part of the story.',
+          'If you run a creative or product business, those are the two closest examples of how we think. For the full price picture, see <a href="/blog/website-cost-edmonton/">what a website costs in Edmonton</a>.'
+        ] },
+      { num: '05 · Getting seen', title: 'Chamber, Google, <em>and everyone in between</em>.',
+        body: [
+          'The <a href="https://www.stalbertchamber.com/" target="_blank" rel="noopener noreferrer">St. Albert and District Chamber of Commerce</a> describes its membership as a mix of marketing opportunities, networking events, workshops and advocacy. Whichever route brings people to you, your website is where they land, so it should be fast to read and easy to act on.',
+          'If you want customers without paying for ads, start with <a href="/blog/free-business-exposure-edmonton/">how to get your Edmonton business seen for free</a>, then see <a href="/blog/seo-edmonton-more-customers/">how to get more customers from Google</a>.'
+        ] }
+    ]}
+    faqs={faqs}
+    finalTitle="Ready for a site that <em>earns repeat customers</em>?"
+    projects={[
+      { label: 'EVOLVE Apparel (studio venture)', href: '/work/evolve-apparel/', description: 'A standalone online shop and Canadian field journal for a made-to-order outdoor label.' },
+      { label: 'Tina Campbell Photography', href: '/work/tina-campbell-photography/', description: 'A fashion photography portfolio with the pace of an editorial spread.' }
+    ]}
+    related={[
+      { label: 'Web design in Edmonton', href: '/services/web-design-edmonton/' },
+      { label: 'Web design in Sherwood Park', href: '/services/web-design-sherwood-park/' },
+      { label: 'Branding', href: '/services/branding/' },
+      { label: 'Packaging design', href: '/services/packaging-design-edmonton/' },
+      { label: 'Ecommerce setups', href: '/services/ecommerce-website-edmonton/' },
+      { label: 'What a website costs in Edmonton', href: '/blog/website-cost-edmonton/' },
+      { label: 'Process', href: '/process/' },
+      { label: 'Work', href: '/work/' }
+    ]}
+  />
+</FormLayout>
