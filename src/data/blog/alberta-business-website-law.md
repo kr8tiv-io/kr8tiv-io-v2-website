@@ -77,9 +77,9 @@ Possibly. Alberta's [PIPA engagement page](https://www.alberta.ca/personal-infor
 
 ## Email and texts: CASL
 
-Canada's Anti-Spam Legislation covers commercial electronic messages, which the Act [defines](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/canadas-anti-spam-legislation) as messages where one of the purposes is to encourage participation in a commercial activity. Newsletters, promotions and "we have a sale" texts are all covered.
+Canada's Anti-Spam Legislation covers commercial electronic messages, which the Act [defines](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation) as messages where one of the purposes is to encourage participation in a commercial activity. Newsletters, promotions and "we have a sale" texts are all covered.
 
-**Consent.** [Section 6](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/canadas-anti-spam-legislation) requires express or implied consent. Under [section 10](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/canadas-anti-spam-legislation), a purchase gives implied consent for two years, and an inquiry for six months. To keep emailing after that, you need express consent. The federal [CASL consent guide](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email) says you should be ready to prove consent if asked, so keep a record.
+**Consent.** [Section 6](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation) requires express or implied consent. Under [section 10](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation), a purchase gives implied consent for two years, and an inquiry for six months. To keep emailing after that, you need express consent. The federal [CASL consent guide](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email) says you should be ready to prove consent if asked, so keep a record.
 
 **On a website, that means:**
 
@@ -87,9 +87,9 @@ Canada's Anti-Spam Legislation covers commercial electronic messages, which the 
 * No quietly adding every contact form enquiry to your newsletter list.
 * Storing when and how each person signed up.
 
-**Every message must** identify your business, give contact details that stay valid for at least 60 days, and include an unsubscribe option. [Section 11](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/canadas-anti-spam-legislation) gives you 10 business days to act on an unsubscribe.
+**Every message must** identify your business, give contact details that stay valid for at least 60 days, and include an unsubscribe option. [Section 11](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation) gives you 10 business days to act on an unsubscribe.
 
-The maximum administrative penalties in [section 20](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/canadas-anti-spam-legislation) are $1 million per violation for an individual and $10 million for a business. If you ask customers for Google reviews by email or text, read [how to get reviews legally in Canada](/blog/google-reviews-canada-rules/).
+The maximum administrative penalties in [section 20](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation) are $1 million per violation for an individual and $10 million for a business. If you ask customers for Google reviews by email or text, read [how to get reviews legally in Canada](/blog/google-reviews-canada-rules/).
 
 ## Prices: drip pricing
 
