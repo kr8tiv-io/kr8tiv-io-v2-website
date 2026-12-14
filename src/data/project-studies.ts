@@ -10,6 +10,7 @@ type ProjectStudy = {
   scope: string;
   published?: string;
   description: string;
+  metaDescription?: string;
   caption: string;
   sections: { title: string; text: string }[];
   cover?: ProjectImage;
@@ -108,6 +109,7 @@ export const projectStudies: ProjectStudy[] = [
     status: 'Staging project',
     scope: 'Brand kit, business-card concepts, flooring website and motion-led material studies.',
     description: 'A website rebuild and brand system for an Edmonton floor-coating company, designed to show what a finished floor looks like before a customer asks for a quote.',
+    metaDescription: 'A website rebuild and brand system for an Edmonton floor-coating company, built to show the finished floor before anyone asks for a quote.',
     caption: 'The KR8TIV staging build leads with the coating itself and a visible quote path.',
     sections: [
       { title: 'Make the finish easy to judge.', text: 'Epoxy changes with the flake, the light and the room it’s in. For the staging build we paired close-up footage and finish studies with before-and-after project photography. The sequence gives someone looking at a garage or workshop floor a feel for how the surface reads at room scale, with service details and a quote route alongside it.' },

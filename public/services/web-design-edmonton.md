@@ -2,7 +2,7 @@
 
 This is a plain-text version of https://kr8tiv.io/services/web-design-edmonton/. The HTML page is the source of truth.
 
-KR8TIV is an Edmonton website design studio run by Matt Haynes. Full websites from $1,950 CAD (up to six pages, search set-up on every page, blog ready). Landing pages from $850 CAD. Landing page with search and AI search set-up: $1,250 CAD. Website refresh from $650 CAD. Online store from $1,500 CAD. Website Care $75 per month. No GST charged. Scope agreed in writing before the build.
+KR8TIV is an Edmonton web design company run by Matt Haynes. Full websites from $1,950 CAD (up to six pages, search set-up on every page, blog ready). Landing pages from $850 CAD. Landing page with search and AI search set-up: $1,250 CAD. Website refresh from $650 CAD. Online store from $1,500 CAD. Website Care $75 per month. No GST charged. Scope agreed in writing before the build.
 
 ## How a project runs
 

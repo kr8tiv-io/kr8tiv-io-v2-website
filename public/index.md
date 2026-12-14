@@ -2,7 +2,7 @@
 
 This is a plain-text version of https://kr8tiv.io/. The HTML page is the source of truth. The facts below match that page.
 
-KR8TIV is a founder-led studio in Edmonton. Matt Haynes works with about ten clients a year on websites, brands, signs, packaging, motion, and marketing. Full websites start from $1,950 CAD. Landing pages start from $850 CAD. Business AI systems and company brains are built with the sister lab, KR8TIV AI (https://kr8tiv.ai/).
+KR8TIV is a founder-led Edmonton web design company and creative studio. Matt Haynes works with about ten clients a year on websites, brands, signs, packaging, motion, and marketing. Full websites start from $1,950 CAD. Landing pages start from $850 CAD. Business AI systems and company brains are built with the sister lab, KR8TIV AI (https://kr8tiv.ai/).
 
 Tagline: Too good to ignore, too real to forget.
 

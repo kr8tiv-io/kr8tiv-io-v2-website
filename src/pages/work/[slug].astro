@@ -19,7 +19,7 @@ const projectCover = project.cover
 ---
 <FormLayout
   title={`${project.title} | KR8TIV`}
-  description={project.description}
+  description={project.metaDescription ?? project.description}
   canonical={canonical}
   pageType="CaseStudy"
   article={{ publishedTime: project.published ?? '2026-12-10', modifiedTime: '2026-12-11', section: 'Selected work' }}
