@@ -101,7 +101,7 @@ So "Cleaning from $149" with a mandatory $25 "booking fee" at checkout is a prob
 
 ## Reviews and testimonials
 
-The Competition Act also covers reviews. The Competition Bureau has warned that [employee reviews without a disclosed connection](https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html) can make the business liable, and that this applies to testimonials on social media too. On your own site, use real testimonials from real customers, with permission. Do not edit them to say something the customer did not.
+The Competition Act also covers reviews. The Competition Bureau has warned that [employee reviews without a disclosed connection](https://competition-bureau.canada.ca/en/deceptive-marketing-practices-digest-volume-1) can make the business liable, and that this applies to testimonials on social media too. On your own site, use real testimonials from real customers, with permission. Do not edit them to say something the customer did not.
 
 ## Accessibility
 

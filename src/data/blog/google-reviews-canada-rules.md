@@ -64,7 +64,7 @@ That warning banner is worse than having fewer reviews. Anyone comparing two plu
 
 ## What Canadian law says about fake and staff reviews
 
-Google's rules are a contract. The Competition Act is the law. In January 2024, the [Competition Bureau warned businesses](https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html) that reviews posted by employees without disclosing their connection can make the business liable. Its advice:
+Google's rules are a contract. The Competition Act is the law. In January 2024, the [Competition Bureau warned businesses](https://competition-bureau.canada.ca/en/deceptive-marketing-practices-digest-volume-1) that reviews posted by employees without disclosing their connection can make the business liable. Its advice:
 
 * Train employees to disclose their connection when they review the company or a competitor.
 * If disclosure is not possible in the review, they should not post it. Employees should not leave star ratings where the disclosure is separated from the rating.

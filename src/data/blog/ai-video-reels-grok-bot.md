@@ -320,7 +320,7 @@ Checked 27 November 2026 unless a line names another date.
 * xAI, How Grok Bot works. A teammate with a cloud computer. https://docs.grok.com/grok-bot/how-grok-bot-works
 * xAI, Grok Bot use cases. Sending, publishing, purchasing and production changes stay behind approval. https://docs.grok.com/grok-bot/use-cases
 * xAI video docs. Native 1080p image-to-video, clips from 1 to 15 seconds, first-and-last-frame counted as reference-to-video, reference mode up to 720p. https://docs.grok.com/developers/model-capabilities/video/image-to-video and https://docs.grok.com/developers/model-capabilities/video/overview and https://docs.grok.com/developers/model-capabilities/video/reference-to-video
-* Mixkit licence index and the Stock Music Free License modal, opened 27 November 2026. https://mixkit.co/license/#musicFree and https://mixkit.co/license/modal/musicFree/ and https://mixkit.co/free-stock-music/hip-hop/
+* Mixkit licence index and the Stock Music Free License modal, opened 27 November 2026.
 * Pixabay, as logged for the Ogopogo short on 25 October 2026. The page returned 403 on 27 November 2026, so that line is the log.
 * KR8TIV services list and the video, motion and studio pages. Floors cited above. No GST charged.
 

@@ -106,7 +106,7 @@ Post the repair, the cut, the buns, or what to check when March ice backs up an 
 
 People read recent reviews before they call. Google says more reviews and positive ratings can help local ranking. Ask while they are still there, then stop talking. Do not hand them a script.
 
-The review has to be from a real customer. The [Competition Bureau](https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html) says staff who review their company, or a competitor, must disclose that connection, even if the praise is honest. A misleading review can bring liability under the Competition Act. Do not buy reviews, and do not ask staff to hide where they work. More Canadian detail is in [this reviews guide](/blog/google-reviews-canada-rules/). Reply under the rough ones too.
+The review has to be from a real customer. The [Competition Bureau](https://competition-bureau.canada.ca/en/deceptive-marketing-practices-digest-volume-1) says staff who review their company, or a competitor, must disclose that connection, even if the praise is honest. A misleading review can bring liability under the Competition Act. Do not buy reviews, and do not ask staff to hide where they work. More Canadian detail is in [this reviews guide](/blog/google-reviews-canada-rules/). Reply under the rough ones too.
 
 ## Where word of mouth goes now
 
