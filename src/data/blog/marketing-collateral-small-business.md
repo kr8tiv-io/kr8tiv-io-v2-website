@@ -37,7 +37,7 @@ faq:
 
 # What is marketing collateral? The kit a Canadian small business should buy first in 2026
 
-Marketing collateral is the set of pieces a business uses to explain what it does and ask for the work: the card, the brochure, the quote, the mailer, the email signature, and the mark on the truck.
+Marketing collateral is the set of pieces a business uses to explain what it does and ask for the work: [the card](/blog/business-card-design-that-stands-out/), the brochure, the quote, the mailer, the email signature, and the mark on the truck.
 
 I design brands and the print that has to carry them for small businesses across Canada, from a studio in Edmonton. The usual pile is a card from a group chat, a brochure drawn on a phone, a spreadsheet quote, and a magnet from a logo never drawn for a door. KR8TIV designs the pieces. A printer produces them. I do not run a press, and I do not hang signs. Every figure below was checked against Canada Post, the Canada Revenue Agency, Job Bank, SinaLite, Hopkins Printing, Staples Copy and Print Canada and 99designs on 8 December 2026.
 
@@ -68,7 +68,7 @@ Bleed, stock and card files are covered in [what business cards cost in Edmonton
 
 Design and printing are two invoices. Mix them up and a $30 print order gets called the brochure.
 
-KR8TIV does not publish a price for a card alone, or a brochure alone. Logo and identity starts from $500 CAD. A Brand Kit is $1,050 CAD. No GST charged. Scope is agreed in writing. On 8 December 2026, [99designs.ca](https://99designs.ca/pricing/brochure-design) listed a brochure from C$469 to C$1,209 to hire one designer (a design for the brief, full copyright, source files). Contest packages are Bronze C$409, Silver C$679, Gold C$1,099 and Platinum C$1,699, and that line says prices exclude sales tax.
+KR8TIV does not publish a price for a card alone, or a brochure alone. Logo and identity starts from $500 CAD. [A Brand Kit](/work/aura-homes/) is $1,050 CAD. No GST charged. Scope is agreed in writing. On 8 December 2026, [99designs.ca](https://99designs.ca/pricing/brochure-design) listed a brochure from C$469 to C$1,209 to hire one designer (a design for the brief, full copyright, source files). Contest packages are Bronze C$409, Silver C$679, Gold C$1,099 and Platinum C$1,699, and that line says prices exclude sales tax.
 
 Staples prices below are Canadian dollars from that day. One chain, not a national average. A service fee of up to $2.99 can apply. Shipping was $9.99, free over $75, or $24.99 express. Tax is extra.
 

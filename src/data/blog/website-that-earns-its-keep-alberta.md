@@ -38,7 +38,7 @@ faq:
 
 A custom website pays off when it solves a specific business problem better than your current site, at a cost the resulting value can support. That problem might be poor enquiries, an unclear service offer, awkward booking, or a buying experience that does not match the quality of your work.
 
-Start with that problem, not a platform or an animation reference. A beautiful website can still make it difficult to hire you. An effective website makes the business easier to understand while giving people a memorable experience.
+Start with that problem, not a platform or an animation reference. A beautiful website can still make it difficult to hire you. An effective website makes the business easier to understand while giving people [a memorable experience](/blog/amazing-website-design-edmonton-canada/).
 
 KR8TIV · kr8tiv.io designs immersive visual experiences, including websites and brand identities. The useful question is how that creative work helps a visitor understand, trust, and contact your business. This guide gives Edmonton and Alberta founders a brief they can use before commissioning a rebuild. The same brief applies for Canadian businesses that serve a wider market.
 

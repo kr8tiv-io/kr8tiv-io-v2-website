@@ -36,7 +36,7 @@ faq:
 
 Send your web designer a one-page brief, a folder of real evidence, and one person who can make a decision. You can get all three together without buying a workshop. You may have to hunt down the only decent photo of your shop, which is probably in somebody’s texts.
 
-The brief should give the designer something to decide with. “Make it modern” describes a mood. “A property manager should be able to check our service area and request a site visit from a phone” describes a job.
+The brief should give the designer something to decide with. “[Make it modern](/blog/amazing-website-design-edmonton-canada/)” describes a mood. “A property manager should be able to check our service area and request a site visit from a phone” describes a job.
 
 ## Copy this one-page brief
 

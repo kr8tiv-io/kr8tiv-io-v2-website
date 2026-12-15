@@ -39,7 +39,7 @@ A useful marketing campaign connects one customer problem to one clear offer, th
 
 That discipline is the same for a campaign aimed at Edmonton, a wider Alberta region or customers across Canada.
 
-At KR8TIV · kr8tiv.io, the creative brief starts with the business outcome. The studio designs immersive visual experiences and helps businesses set up their brands and find clients. A sharp video matters. So does a memorable website. But neither can decide which customers you can serve profitably. Make that decision before you commission the creative.
+At KR8TIV · kr8tiv.io, the creative brief starts with the business outcome. The studio designs immersive visual experiences and helps businesses set up their brands and find clients. A sharp video matters. So does [a memorable website](/blog/amazing-website-design-edmonton-canada/). But neither can decide which customers you can serve profitably. Make that decision before you commission the creative.
 
 This guide builds a campaign for a fictional Edmonton service business. Every number is an illustration, not a client result or a forecast. Use the worksheet to build your own version.
 

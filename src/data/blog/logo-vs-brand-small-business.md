@@ -92,7 +92,7 @@ It is usually time when:
 - **You are launching or relaunching.** A new name, a new offer or a new market is the moment to set the first impression on purpose.
 - **More than one person makes your materials.** If your printer, your nephew and a website builder are all making things, a system keeps them consistent.
 - **You compete on trust.** Trades, local services and founders selling something new need people to believe them quickly. Consistency does a lot of that work.
-- **Your materials don't match.** If the website, the truck and the business card each look like a different company, a brand ties them together.
+- **Your materials don't match.** If the website, the truck and [the business card](/blog/business-card-design-that-stands-out/) each look like a different company, a brand ties them together.
 
 The same system then carries into the physical world. A [storefront sign](/blog/storefront-sign-design-edmonton/) or [packaging](/blog/packaging-design-that-stands-out-canada/) is much easier to get right when the brand rules already exist.
 
@@ -100,7 +100,7 @@ The same system then carries into the physical world. A [storefront sign](/blog/
 
 You start with the [intake on the start page](/start/), or a free introductory call with no obligation and no pitch. Then there is discovery: who you are, who you want to be, what you sell, who buys it and what makes you different.
 
-Next, I sketch two or three visual directions. Each one is a complete world, not a mood board, so you can see real options before you choose. You pick the one that feels true, and I build it out across the surfaces you need.
+Next, I sketch two or three [visual directions](/work/aura-homes/). Each one is a complete world, not a mood board, so you can see real options before you choose. You pick the one that feels true, and I build it out across the surfaces you need.
 
 At handoff, you get a living brand system you can actually use, not a PDF that sits in a folder. You own everything, and I stay on call for the first 90 days at no extra cost. You talk to me, the person doing the work, the whole way through. No account managers in the middle.
 

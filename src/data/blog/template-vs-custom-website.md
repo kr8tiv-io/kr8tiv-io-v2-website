@@ -88,7 +88,7 @@ At the end, you own everything: the files, the source files, the style guide, an
 
 The best example I can show you is this site. I rebuilt kr8tiv.io from scratch with Astro, GSAP and Three.js. It has a custom WebGL prism, a command palette and a katana cursor trail on the reel.
 
-Does every small business need a katana cursor? No. It just proves the point. A custom build can carry a personality that a layout built for everyone can't. Yours might be calm and precise instead of loud. The process is the same: start from who you are, then design.
+Does every small business need a katana cursor? No. It just proves the point. A custom build can carry [a personality](/blog/amazing-website-design-edmonton-canada/) that a layout built for everyone can't. Yours might be calm and precise instead of loud. The process is the same: start from who you are, then design.
 
 For a real client example, read how we built [Evolve Eco Blasting to get found in Alberta search](/blog/evolve-eco-blasting-case-study/).
 
