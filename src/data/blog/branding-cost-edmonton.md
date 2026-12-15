@@ -46,11 +46,11 @@ This post lays out what Edmonton studios and Canadian pricing guides actually pu
 When someone says branding, they usually mean one or more of these:
 
 * **A logo.** The mark and the name, drawn properly, in the versions you need.
-* **A visual identity.** The logo plus colours, typography, image style and the rules that hold them together.
+* **[A visual identity](/work/aura-homes/).** The logo plus colours, typography, image style and the rules that hold them together.
 * **Brand guidelines.** A written guide that shows anyone, including your next designer, how to use the system without guessing.
 * **Messaging.** What you say about yourself, in what voice: the one-line description, the tagline if you need one, the way you answer the phone.
 * **Naming.** Finding a name that is available, pronounceable and not already owned by someone with a lawyer.
-* **Applications.** The identity designed onto the real things: website, business cards, invoices, social profiles, signs, vehicles, workwear, packaging.
+* **Applications.** The identity designed onto the real things: website, [business cards](/blog/business-card-design-that-stands-out/), invoices, social profiles, signs, vehicles, workwear, packaging.
 
 A logo is one item on that list. A full identity is most of it. If you want the longer argument about which one you need first, read [logo or brand](/blog/logo-vs-brand-small-business/). This post is about what each one costs.
 

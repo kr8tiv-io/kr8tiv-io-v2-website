@@ -141,3 +141,14 @@ AddCharset UTF-8 .md
 <IfModule mod_mime.c>
   AddType text/markdown .md
 </IfModule>
+
+# --- RSS feed: keep it out of Google's index (additive) ---
+# /rss.xml is a machine-readable feed, not a page. It was showing in
+# Search Console under "Crawled - currently not indexed". The feed still
+# serves normally for feed readers; the header only tells search engines
+# not to index it. Scoped to rss.xml so the XML sitemaps are untouched.
+<IfModule mod_headers.c>
+  <Files "rss.xml">
+    Header set X-Robots-Tag "noindex, follow"
+  </Files>
+</IfModule>
