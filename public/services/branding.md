@@ -14,8 +14,8 @@ Sign concepts start from about $500 CAD. At variable rates KR8TIV can also sourc
 - Book a call: https://kr8tiv.io/book/
 - LinkedIn (studio): https://www.linkedin.com/company/kr8tiv-agency
 - LinkedIn (Matt Haynes): https://www.linkedin.com/in/matthaynes88
-- Google Business Profile: https://g.page/r/Cf3IkEeasCMiEBM/
-- Leave a Google review: https://g.page/r/Cf3IkEeasCMiEBM/review/
+- Google Business Profile: https://www.google.com/maps?cid=2460003998146545917
+- Leave a Google review: https://www.google.com/maps?cid=2460003998146545917
 - Hours: Monday to Saturday, 9:00 AM to 6:00 PM Mountain Time. Sunday closed.
 
 ## Service area

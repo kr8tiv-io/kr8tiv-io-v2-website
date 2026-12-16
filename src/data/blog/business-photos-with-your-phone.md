@@ -107,7 +107,7 @@ Ask staff too. Alberta allows some employee information without consent only to 
 
 Alberta's Personal Information Protection Act covers private businesses. Most of the time you need consent to collect, use, or disclose personal information, the purpose has to be one a reasonable person would accept, and consent can be spoken, written, or electronic. A photo of an identifiable person is personal information, so name the use, and stop using the photo if they withdraw consent. The Government of Alberta explains [collection and consent](https://www.alberta.ca/collecting-personal-information).
 
-[Google's content rules](https://support.google.com/business/answer/7400114) say not to post another person's face without consent. If they change their mind, remove the photo from the site, the profile, and the social post.
+[Google's content rules](https://support.google.com/contributionpolicy/answer/7400114) say not to post another person's face without consent. If they change their mind, remove the photo from the site, the profile, and the social post.
 
 ## How do you photograph a product with a board and a window?
 

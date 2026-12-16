@@ -61,7 +61,7 @@ Here is the market as it looks in 2026, built from published figures. Prices are
 | Tier | Typical price | What you usually get |
 |---|---|---|
 | Do it yourself | About $0 to $200 | A template from Canva or a marketplace, edited by you. Fine for testing an idea. |
-| Contest sites | US$249 to US$1,050 | Many concepts from many designers on [99designs](https://99designs.com/pricing), with full copyright. You do the briefing and choosing. |
+| Contest sites | US$249 to US$1,050 | Many concepts from many designers on [99designs](https://99designs.ca/pricing), with full copyright. You do the briefing and choosing. |
 | Freelancer, logo only | $400 to $1,500 | One designer, one to three concepts, a few revision rounds, a file pack. Little or no strategy. |
 | Small studio, logo or kit | $1,200 to $4,500 | Discovery, a logo suite, colours and type, and often a short guide. |
 | Local studio, full identity | $2,400 to $6,400 | The full system: logo suite, colour, type, guidelines, art direction and some applications. |
