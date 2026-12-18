@@ -4,17 +4,13 @@
  * Route: FormSubmit's documented AJAX endpoint
  *   POST https://formsubmit.co/ajax/<alias-or-email>  ->  JSON {success:"true"|"false", message}
  *
- * Primary inbox: kr8tiv@kr8tiv.io. CC: Matt's personal Gmail.
- * Neither address is hard-coded here. Set them at build time:
- *   PUBLIC_INTAKE_FORMSUBMIT_ID  the random alias FormSubmit emails after activation
- *                                (falls back to the already-public kr8tiv@kr8tiv.io)
- *   PUBLIC_INTAKE_CC             optional comma list for FormSubmit `_cc`. Leave it empty
- *                                and forward kr8tiv@kr8tiv.io -> his Gmail in
- *                                Hostinger Mail instead, so the Gmail address never ships.
+ * Temporary routing while the studio mailbox is unavailable.
+ * PUBLIC_INTAKE_FORMSUBMIT_ID can restore a different activated inbox.
+ * PUBLIC_INTAKE_CC optionally copies a second inbox.
  * FormSubmit's AJAX route does not accept file uploads, so files are never posted.
  */
 const env = (import.meta as unknown as { env?: Record<string, string | undefined> }).env ?? {};
-const FORM_ID = (env.PUBLIC_INTAKE_FORMSUBMIT_ID || 'kr8tiv@kr8tiv.io').trim();
+const FORM_ID = (env.PUBLIC_INTAKE_FORMSUBMIT_ID || '15d0a09501c06c259b3940fa123e2007').trim();
 const CC = (env.PUBLIC_INTAKE_CC || '').trim();
 const DELIVERY_TIMEOUT_MS = 60000;
 export const INTAKE_ENDPOINT = `https://formsubmit.co/ajax/${FORM_ID}`;

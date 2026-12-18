@@ -324,7 +324,7 @@ export function initIntake(): void {
       if (openBtn) {
         openBtn.hidden = false; openBtn.textContent = 'Email it to Matt ↳';
         const subject = encodeURIComponent(`KR8TIV intake · ${data['name'] ?? ''} · ${data['company'] ?? ''}`);
-        openBtn.onclick = () => { window.location.href = `mailto:kr8tiv@kr8tiv.io?subject=${subject}&body=${encodeURIComponent(summary)}`; };
+        openBtn.onclick = () => { window.location.href = `mailto:lucidbloks@gmail.com?subject=${subject}&body=${encodeURIComponent(summary)}`; };
       }
     }
     if (summaryEl) { summaryEl.classList.add('show'); summaryEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
@@ -371,7 +371,7 @@ export function initIntake(): void {
       files.forEach((f) => {
         out += `  · ${f.name} (${(f.size / 1024).toFixed(0)} KB)\n`;
       });
-      out += '\n  → Please email these files to kr8tiv@kr8tiv.io with the subject above.\n';
+      out += '\n  → Please email these files to lucidbloks@gmail.com with the subject above.\n';
     }
     return out;
   }

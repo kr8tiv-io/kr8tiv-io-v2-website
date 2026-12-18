@@ -43,7 +43,7 @@ export function initOracle(): void {
     { id: 'start',   title: 'Start a project',   subtitle: '10-section intake · ~8 min',       icon: '✎', keywords: ['start','intake','brief','form','request'], action: () => go('/start/') },
     { id: 'book',    title: 'Book a call',       subtitle: 'Calendly · free call · no obligation', icon: '☏', keywords: ['book','calendly','call','meet','talk','chat','consult'], action: () => go('/book/') },
     { id: 'ai',      title: 'KR8TIV AI', subtitle: 'Sister lab · company brains · agents', icon: '❁', keywords: ['ai','automation','agent','gpt','llm','lab','kr8tiv.ai'], action: () => openExt('https://kr8tiv.ai/') },
-    { id: 'email',   title: 'Email Matt',        subtitle: 'kr8tiv@kr8tiv.io',                   icon: '✉', keywords: ['email','matt','contact','say hi','hello'], action: () => (location.href = 'mailto:kr8tiv@kr8tiv.io') },
+    { id: 'email',   title: 'Email Matt',        subtitle: 'lucidbloks@gmail.com',                   icon: '✉', keywords: ['email','matt','contact','say hi','hello'], action: () => (location.href = 'mailto:lucidbloks@gmail.com') },
     { id: 'work',    title: 'Work + case studies', subtitle: 'Selected output',                icon: '▤', keywords: ['work','portfolio','projects','case','studies'], action: () => go('/#work') },
     { id: 'why',     title: 'Why KR8TIV',        subtitle: 'Founder · ethos · proof',          icon: '✸', keywords: ['why','about','founder','ethos','matt','manifesto'], action: () => go('/#why') },
     { id: 'crypto',  title: 'Crypto payments',   subtitle: 'BTC · ETH · cryptocurrency · fiat', icon: '₿', keywords: ['crypto','bitcoin','ethereum','btc','eth','payment','pricing','cost','rate'], action: () => go('/process/#cta') },
