@@ -5,7 +5,7 @@ seo_title: "Edmonton Sign Permits: 2026 Fees, Rules & Grants | KR8TIV"
 meta_description: "Which Edmonton signs are exempt (Bylaw 7.120), 2026 permit fees ($195 fascia, $415 freestanding), 5-day City turnaround, and 50% storefront sign grants."
 excerpt: Most business signs in Edmonton need a City permit. Here is what is exempt, what each permit costs in 2026, how long the City is taking, and the grants that can cover part of the bill.
 publish_date: '2026-11-19'
-updated: '2026-11-19'
+updated: '2026-12-19'
 draft: false
 status: published
 author: Matt Haynes
@@ -75,6 +75,8 @@ On top of the permit fee, the City adds a Safety Codes fee of 4 per cent of the 
 If the sign hangs over a City sidewalk or road, you may need an encroachment agreement as well. The same schedule lists $300 for an encroachment application without circulation and $500 with circulation, and a $50 encroachment fee for aerial, canopy or projecting signs. Very small encroachments, under 0.05 m, carry no charge.
 
 One small trap. On the City's permanent signs page, the link labelled "fee schedules" was pointing to the business licence fee document when I checked. The sign fees are in the Planning and Development schedule linked above.
+
+Budgeting for design, fabrication, and installation as well? See [what a storefront sign costs in Edmonton](/blog/storefront-sign-cost-edmonton/).
 
 ## How long does the City take?
 

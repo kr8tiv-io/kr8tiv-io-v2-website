@@ -11,6 +11,9 @@ Some articles use worked examples with assumed media spend or a client's own job
 
 ## Recent Field Notes
 
+- [How much does a storefront sign cost in Edmonton?](https://kr8tiv.io/blog/storefront-sign-cost-edmonton/)
+- [What does a website cost to keep running in Canada?](https://kr8tiv.io/blog/website-maintenance-cost-canada/)
+
 - [How to get your Edmonton business seen without spending a dollar on ads](https://kr8tiv.io/blog/free-business-exposure-edmonton/)
 - [What is the best AI for designing a business card or a website?](https://kr8tiv.io/blog/best-ai-business-card-website-design/)
 - [The best business networking events in Edmonton and Alberta, and how to turn them into work](https://kr8tiv.io/blog/business-networking-events-edmonton-alberta/)

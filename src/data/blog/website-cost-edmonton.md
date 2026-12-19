@@ -5,7 +5,7 @@ seo_title: Website cost in Edmonton 2026, published prices | KR8TIV
 meta_description: Real 2026 website prices from Edmonton studios and the big builders, the running costs nobody quotes up front, and how to tell a fair quote from a padded one.
 excerpt: Published website prices from Edmonton studios, the monthly costs of Shopify and Squarespace, the running costs that get left off quotes, and how to read a quote line by line.
 publish_date: '2026-11-19'
-updated: '2026-11-19'
+updated: '2026-12-19'
 draft: false
 status: published
 author: Matt Haynes
@@ -131,7 +131,7 @@ My honest ranges, based on the published prices above and the jobs I quote:
 | An online store with a modest catalogue | $2,000 to $6,000 |
 | A large site with bookings, integrations or many locations | Quoted after a scope call, often well above $6,000 |
 
-Then add a few hundred to a couple of thousand dollars a year to keep it running.
+Then budget for the second year. [What a website costs to keep running in Canada](/blog/website-maintenance-cost-canada/) breaks out hosting, domain renewal, email, and paid upkeep.
 
 Before you spend any of it, read [what makes a website earn its keep](/blog/website-that-earns-its-keep-alberta/). A cheaper site that answers the customer's real question will beat an expensive one that does not.
 
