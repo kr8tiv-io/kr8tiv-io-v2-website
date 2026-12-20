@@ -130,4 +130,6 @@ Yes, if you make videos that answer the questions customers already ask. A short
 
 Many permanent signs in Edmonton need a development permit, and some also need a building or electrical permit. Small signs and some window signs can be exempt. Check the City of Edmonton sign rules before you order fabrication.
 
+Agency directories are another free way to get found, and they help buyers compare studios side by side. <a href="https://www.designrush.com/agency/website-design-development" target="_blank" rel="noopener">Find us on DesignRush</a>.
+
 *KR8TIV Field Notes, Edmonton. If you want help making your business impossible to miss, [tell us what you are working on](/start/).*
