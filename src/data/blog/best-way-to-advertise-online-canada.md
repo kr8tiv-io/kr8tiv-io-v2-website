@@ -37,7 +37,7 @@ faq:
 
 # The Best Way to Advertise Online in Canada (Without Feeding Your Budget to the Wrong Province)
 
-Every year, thousands of Canadian business owners open an ad manager, leave the location box set to "Canada," click publish, and wonder why their Toronto bakery is getting clicks from Whitehorse or why their Vancouver trades crew is paying $11 a click for a homeowner in Halifax.
+Every year, thousands of Canadian business owners open an ad manager, leave the location box set to "Canada," click publish, and wonder why their Toronto bakery is getting clicks from Whitehorse or why their Vancouver trades crew is paying $11 a click for a homeowner in Halifax. Somewhere in the middle of that bonfire, the ad platform cheerfully bills your Visa and emails you a gold star for your "impressions."
 
 Canada is enormous, thinly stretched across six time zones, split across two official languages, and governed by tax and advertising rules that almost every American "how to run ads" tutorial completely ignores. According to [IAB Canada](https://iabcanada.com/iab-canada-releases-new-industry-estimates-signaling-an-expanding-canadian-digital-market/), Canada's digital advertising market grew 16 percent year over year to reach $21.1 billion. That is a lot of noise to shout into if your aim is sloppy.
 
@@ -55,7 +55,7 @@ There is no single "best" ad platform in Canada. There is only the best match be
 | **Clinics, salons, restaurants, and local studios** | Meta (Instagram and Facebook) + Google Business Profile | Google Search for specific treatments or menus | Running a stock photo instead of real work, real food, or real staff |
 | **National SaaS, courses, or digital products** | Google Search + YouTube or Meta lead/trial offers | Reddit (for tight niche communities) | Running national brand awareness before proving one offer converts |
 
-Pick **one** row and **one** first channel. Splitting $1,000 CAD a month across Google, Meta, TikTok, LinkedIn, and Spotify does not diversify your risk. It guarantees that none of the five platforms gets enough data to learn who actually buys from you.
+Pick **one** row and **one** first channel. Splitting $1,000 CAD a month across Google, Meta, TikTok, LinkedIn, and Spotify does not diversify your risk. It is like feeding $200 into five different slot machines and calling yourself a portfolio manager. None of the five platforms gets enough data to learn who actually buys from you.
 
 ## Channel by channel: what actually works in Canada
 
@@ -66,7 +66,7 @@ When a Canadian has a leaking basement, needs a commercial accountant in Calgary
 - **Google Search** works best for specific, high-intent phrases ("emergency furnace repair Ottawa," "custom trade show booth Toronto," "commercial roof inspection"). Bid on exact and phrase match terms tied to one dedicated landing page. Check your Search Terms report every week and block irrelevant clicks like "jobs," "DIY," or cities you do not serve.
 - **Google Shopping** is essential for Canadian online stores with physical products. Shoppers see the photo, the price in CAD, and your store name before they ever click, which filters out window-shoppers automatically.
 - **Google Local Services Ads (LSA)** charge per qualified lead (call or message) rather than per click, and carry a Google Verified badge for eligible home-service categories in Canada. Check [Google's Canada eligibility page](https://business.google.com/ca-en/ad-solutions/local-service-ads/) for your trade and area before assuming your category is covered.
-- **One setting to fix immediately:** In Google Ads location options, switch from "Presence or Interest" to **Presence: People in or regularly in your targeted locations** unless you actively want tourists or out-of-province researchers clicking your ads. And pick **CAD** as your account currency at signup, because Google will not let you change it later.
+- **One setting to fix immediately:** In Google Ads location options, switch from "Presence or Interest" to **Presence: People in or regularly in your targeted locations** unless you actively want to pay to advertise your Calgary plumbing truck to somebody's uncle in Florida who Googled "Calgary weather." And pick **CAD** as your account currency at signup, because Google will not let you change it later.
 
 ### 2. Meta: Facebook and Instagram (best when seeing the thing creates the craving)
 
@@ -75,7 +75,7 @@ Nobody wakes up at 7:00 a.m. searching Google for "a slightly cooler hoodie I di
 Meta still reaches an enormous slice of Canadian adults across every province, especially outside the major downtown cores where Facebook Marketplace and local groups remain daily habits.
 
 - **What works on Meta in Canada right now:** Real phone video, honest before-and-after photos, clear CAD pricing, and plain Canadian English (or real Quebec French, not stiff machine translation). Over-polished stock photography gets scrolled past in half a second.
-- **What burns cash on Meta:** Clicking the blue "Boost Post" button on your Facebook Page instead of setting up a proper campaign in Ads Manager with real conversion tracking (leads or purchases, not likes).
+- **What burns cash on Meta:** Clicking the blue "Boost Post" button on your Facebook Page. That button is Meta's favourite way to turn your marketing budget into twenty-seven likes from people who live four hundred kilometres away and have zero intention of ever buying from you. Build the campaign inside Ads Manager with real conversion tracking (leads or purchases, not vanity likes).
 
 ### 3. LinkedIn (best for Canadian B2B with big ticket sizes)
 
@@ -91,7 +91,7 @@ Watch the floor on TikTok: TikTok's campaign daily budget minimum is set in **US
 
 ### 5. Reddit, Spotify, and Canadian local media (the overlooked niche plays)
 
-- **Reddit** works surprisingly well in Canada when you sell into a passionate niche (homebrewing, 4x4 trucks, personal finance, SaaS, gaming, home renos) and you write your ad like a normal human answering a real question. Leave comments on only if you are ready to answer them honestly and quickly.
+- **Reddit** works surprisingly well in Canada when you sell into a passionate niche (homebrewing, 4x4 trucks, personal finance, SaaS, gaming, home renos) and you write your ad like a normal human answering a real question. Reddit users can smell a stiff corporate ad from three subreddits away and will happily roast it in the comments for sport, so leave comments on only if you are ready to answer honestly and quickly.
 - **Spotify** offers Canadian city and postal-code audio targeting (with a $250 CAD launch minimum), which fits offers that work cleanly in a car or at the gym without needing a picture.
 - **Regional Canadian newsletters and news sites** (local independent outlets, trade association digests, city newsletters) can outperform giant platforms when you want borrowed trust in one specific market.
 
@@ -113,11 +113,11 @@ The practical rule for English-first Canadian businesses: **either build a genui
 
 Canada's [Competition Bureau](https://competition-bureau.canada.ca/en/deceptive-marketing-practices/drip-pricing) enforces strict rules against **drip pricing**: advertising an attainable price that nobody can actually pay because mandatory fees (booking fees, admin fees, "environmental handling" fees, or mandatory setup charges) get tacked on at checkout. Government-imposed taxes like GST/HST can sit outside the headline price if you state that tax is extra. Everything else mandatory belongs in the advertised number.
 
-Also skip fake countdown timers that reset on refresh, invented "regular prices" you never actually charged, and undisclosed paid reviews or influencer praise.
+If your ad says $49 and your checkout quietly sprouts a $19 "convenience fee," a $12 "processing fee," and a mysterious $8 "handling levy," the Competition Bureau is not impressed, and neither is your customer. Also skip fake countdown timers that reset on refresh, invented "regular prices" you never actually charged, and undisclosed paid reviews or influencer praise.
 
 ### 4. CASL (Canada's Anti-Spam Legislation) and remarketing
 
-A person clicking your ad or filling out a quote form did **not** automatically opt in to your weekly promotional newsletter. Under [Canada's Anti-Spam Legislation (CASL)](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email), commercial emails and text messages require express consent (a clear, unchecked opt-in box) or valid implied consent (such as an active business inquiry, which expires after six months, or a purchase, which expires after two years), plus your real mailing address and a working unsubscribe honoured within 10 business days.
+One quote request is not a lifelong marriage vow to your Tuesday promotional newsletter. A person clicking your ad or filling out a contact form did **not** automatically opt in to bulk marketing emails. Under [Canada's Anti-Spam Legislation (CASL)](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email), commercial emails and text messages require express consent (a clear, unchecked opt-in box) or valid implied consent (such as an active business inquiry, which expires after six months, or a purchase, which expires after two years), plus your real mailing address and a working unsubscribe honoured within 10 business days.
 
 ## Fix your landing page before you buy your first click
 

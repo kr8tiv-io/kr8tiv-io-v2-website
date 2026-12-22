@@ -37,7 +37,7 @@ faq:
 
 # The Easiest Way to Build an Online Shop in Canada (From First Product to First Paid Order)
 
-A lot of great Canadian business ideas die inside a half-finished store builder at 1:15 in the morning because somebody tried to configure fifteen shipping zones, a loyalty points plugin, a pop-up spin wheel, and six font pairings before they had taken a single real order.
+A lot of great Canadian business ideas die inside a half-finished store builder at 1:15 in the morning because somebody tried to configure fifteen shipping zones, a loyalty points plugin, a neon spin-to-win coupon wheel, and six font pairings before they had taken a single real order. Nothing says "ready for launch" like arguing with a discount popup when your store has three products and zero visitors.
 
 Building an online shop is not supposed to feel like assembling a helicopter in the dark. The easiest way to build an online store is to match the tool to the size of your catalogue, get payments and shipping right for Canada on day one, and skip the bells and whistles until real customers are actually buying.
 
@@ -64,13 +64,13 @@ A **payment gateway** is simply the secure digital cash register that checks the
 
 Three rules save Canadian shop owners real money here:
 
-1. **On Shopify, use Shopify Payments unless your product category is restricted.** On Shopify Canada, Shopify Payments charges 2.8% + 30¢ on Basic (2.6% + 30¢ on Grow, 2.4% + 30¢ on Advanced) for domestic online cards. If you connect an outside gateway like external Stripe or PayPal on top of Shopify, Shopify charges an **additional third-party transaction fee** of 2% on Basic (1% on Grow, 0.6% on Advanced) on top of the other processor's rate. That single toggle quietly eats 2 percent of your revenue if you do not notice it.
+1. **On Shopify, use Shopify Payments unless your product category is restricted.** On Shopify Canada, Shopify Payments charges 2.8% + 30¢ on Basic (2.6% + 30¢ on Grow, 2.4% + 30¢ on Advanced) for domestic online cards. If you connect an outside gateway like external Stripe or PayPal on top of Shopify, Shopify charges an **additional third-party transaction fee** of 2% on Basic (1% on Grow, 0.6% on Advanced) on top of the other processor's rate. That single toggle quietly eats 2 percent of your revenue like a polite raccoon in the pantry if you do not notice it.
 2. **Watch cross-border and currency conversion fees.** If a U.S. shopper pays with a U.S. card and your processor converts currencies, both Stripe and Shopify Payments add an international card fee plus a 2 percent currency conversion fee. On a $100 CAD order, fees jump from roughly $3.10 to $3.20 domestic up to $5.80+ cross-border. Price your margins with real numbers, not best-case guesses.
 3. **Turn on Apple Pay, Google Pay, and Shop Pay.** Most Canadian online shoppers are browsing on a phone on the couch. If they have to get up and walk to the front hallway to find their wallet, half of them will tell themselves "I will buy it tomorrow" and never come back. Express wallets cut checkout time from ninety seconds to one thumbprint.
 
 ## Step 3: Set up Canadian shipping without scaring buyers off at checkout
 
-The number one reason Canadian carts get abandoned is a $24 shipping surprise showing up on the final screen for a $35 item. Canada is huge and shipping is genuinely expensive, so be smart and upfront about it:
+Nothing makes a Canadian close a browser tab faster than a $35 mug suddenly sprouting $24 in shipping on the final screen. At that price, the mug had better arrive hand-delivered by a moose. Canada is huge and postage is genuinely expensive, so be smart and upfront about it:
 
 - **Offer local pickup if you have a shop, studio, or warehouse.** It costs $0, brings customers through your door, and often turns a small online order into a repeat local buyer.
 - **Keep shipping rules dead simple.** Two options beat six confusing courier drop-downs: a clean **flat rate** across Canada (for example, $10 or $12 CAD) plus a **free-shipping threshold** set slightly above your average order value (for example, free Canadian shipping over $100 CAD). Build a portion of the average postage into your product price if you want that flat rate to stay friendly.
@@ -83,7 +83,7 @@ Tax settings make new shop owners nervous, yet the Canadian rule is straightforw
 
 - Under [Canada Revenue Agency (CRA) rules](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html), if your taxable sales stay at or below **$30,000 CAD** across a single calendar quarter and over the last four consecutive calendar quarters, you are generally a **small supplier** and do not have to register for or charge GST/HST (though some businesses register voluntarily to claim input tax credits on startup expenses).
 - Once you pass $30,000 CAD, you must register for a GST/HST account and charge tax based on the **destination province** where the order ships (5% GST in Alberta, 13% HST in Ontario, 15% HST in Nova Scotia, and so on). Provincial sales taxes in B.C., Saskatchewan, Manitoba, and Quebec (QST) have their own registration thresholds and rules, so check with your bookkeeper or accountant once sales grow across provinces.
-- Platforms like Shopify and Stripe Tax automate destination-based Canadian tax rates once you enter your registration number. Just do not turn tax collection on before you are actually registered, because collecting GST without a GST number is a fast way to earn an unpleasant letter from the CRA.
+- Platforms like Shopify and Stripe Tax automate destination-based Canadian tax rates once you enter your registration number. Just do not turn tax collection on before you are actually registered, because collecting GST without a GST number is a fast way to earn a deeply unromantic letter from the CRA.
 
 ## Step 5: Build product pages that answer the five questions every buyer has
 
@@ -93,7 +93,7 @@ A pretty homepage gets compliments. A clear product page gets sales. Every singl
 2. **Exact dimensions, materials, sizing, or compatibility.** If a buyer has to guess whether a hoodie shrinks or whether a part fits their model, they close the tab.
 3. **Clear CAD pricing and stock status.** Put "CAD" visibly near prices if you also get American visitors.
 4. **Shipping timeline and return policy right next to the Buy button.** "Ships from Edmonton within 2 business days. 30-day returns on unworn items." Plain English beats a hidden 2,000-word legalese page.
-5. **One clear Add to Cart button.** No competing pop-ups begging for an email address three seconds after the page loads.
+5. **One clear Add to Cart button.** No competing pop-ups begging for an email address three seconds after the page loads like an overeager store clerk tackling you at the automatic doors.
 
 ## Step 6: Do not forget the unglamorous trust pages
 
@@ -114,7 +114,7 @@ Never announce a new online shop without buying something from yourself on your 
 4. Check that tax and shipping calculated properly for at least two provinces.
 5. Issue a full refund to yourself and confirm the refund email works too.
 
-Ten minutes of testing catches 95 percent of embarrassing launch-day bugs.
+Buying a $1 test item from yourself feels slightly silly for five minutes, and it is infinitely less silly than finding out from your third angry customer that Alberta shipping was accidentally set to $400. Ten minutes of testing catches 95 percent of embarrassing launch-day bugs.
 
 ## Frequently asked questions
 
