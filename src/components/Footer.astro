@@ -72,6 +72,7 @@
           <li>Motion + 3D</li>
           <li>AI Automation</li>
         </ul>
+        <a class="tb-verify-badge" href="https://techbehemoths.com/company/kr8tiv" target="_blank" rel="noopener" data-techbehemoths-verification> <img src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg" alt="TechBehemoths Verification" /> </a>
       </div>
       <div class="foot-col">
         <h3>Location + hours</h3>
@@ -102,6 +103,21 @@
 </footer>
 
 <style>
+  /* TechBehemoths verification badge: official SVG has dark lettering on a
+     transparent background, so it sits on a small light plate to stay legible
+     on the dark footer. */
+  .tb-verify-badge {
+    display: inline-flex;
+    margin-top: 22px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    background: #fff;
+    line-height: 0;
+    opacity: .9;
+    transition: opacity .3s var(--ease);
+  }
+  .tb-verify-badge:hover { opacity: 1; }
+  .tb-verify-badge img { display: block; width: 123px; height: 40px; }
   .studio-live-row {
     margin-top: 6px;
     display: inline-flex;
