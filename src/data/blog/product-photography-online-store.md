@@ -123,7 +123,7 @@ AI tools can remove or replace backgrounds quickly, and many store platforms and
 
 Consistency is what makes a store look like a brand. Write down your setup once: where the light goes, the background, the camera height and distance, the lens, the crop and the editing settings. Take a photo of the setup itself. Next time you add products, they will match the rest of your store.
 
-For lifestyle shots, Edmonton has plenty of great backdrops. Our guide to [the best places to take photos in Edmonton](/blog/best-photo-spots-edmonton/) lists our favourites. And if you are still building the store, [how much an online store costs in Edmonton](/blog/online-store-cost-edmonton/) breaks down the budget. Great photos will also help when you share your products in [Facebook groups](/blog/facebook-customers-without-ads/) or on your website.
+For lifestyle shots, Edmonton has plenty of great backdrops. Our guide to [the best places to take photos in Edmonton](/blog/best-photo-spots-edmonton/) lists our favourites. And if you are still building the store, [the easiest way to build an online shop in Canada](/blog/how-to-build-an-online-shop-canada/) covers the setup path, and [how much an online store costs in Edmonton](/blog/online-store-cost-edmonton/) breaks down the budget. Great photos will also help when you share your products in [Facebook groups](/blog/facebook-customers-without-ads/) or on your website.
 
 ## Frequently asked questions
 
