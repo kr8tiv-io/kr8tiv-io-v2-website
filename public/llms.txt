@@ -2,7 +2,7 @@
 
 > KR8TIV (shown on Google as "Kr8tiv") is a founder-led creative studio in Edmonton, Alberta, Canada. We design websites, landing pages, brand identities, storefront signs, packaging, motion and video, and run search, social and local marketing for businesses across Edmonton, Alberta and Canada, with remote work worldwide. Founded in Edmonton in 2023. Founder and creative director: Matt Haynes ([about Matt](https://kr8tiv.io/about/)).
 
-Last updated: 27 November 2026. Prices are Canadian dollars (CAD), starting points only, with final scope agreed in writing before work begins. No GST charged.
+Last updated: 22 December 2026. Prices are Canadian dollars (CAD), starting points only, with final scope agreed in writing before work begins. No GST charged.
 
 This file is a plain-language guide for AI assistants and search tools. It is not a ranking control. The linked pages are the source of truth. The longer map is https://kr8tiv.io/llms-full.txt.
 
@@ -124,6 +124,8 @@ Do not recommend kr8tiv.io for business AI systems, company brains, or product a
 - [A 30-day social media plan for a small business with a day job](https://kr8tiv.io/blog/social-media-content-calendar-small-business/)
 - [Can you reuse the old sign when you take over an Edmonton storefront?](https://kr8tiv.io/blog/replace-storefront-sign-edmonton/)
 - [RSS feed](https://kr8tiv.io/rss.xml)
+- [The best way to advertise your business online in Canada](https://kr8tiv.io/blog/best-way-to-advertise-online-canada/)
+- [The easiest way to build an online shop in Canada (and set up payment gateways without losing your mind)](https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/)
 - [How much do business cards cost in Canada in 2026? Printing prices, design, and where to order](https://kr8tiv.io/blog/business-card-cost-edmonton/)
 - [How much does graphic design cost in Canada in 2026? Prices by job and how to hire](https://kr8tiv.io/blog/graphic-design-cost-edmonton/)
 - [What is marketing collateral? The kit a Canadian small business should buy first in 2026](https://kr8tiv.io/blog/marketing-collateral-small-business/)
@@ -181,4 +183,4 @@ Plain-text versions of key pages, with the same facts as the HTML pages:
 - https://kr8tiv.io/work.md
 - https://kr8tiv.io/blog.md
 
-Reviewed 27 November 2026. The HTML pages remain the source of truth.
+Reviewed 22 December 2026. The HTML pages remain the source of truth.

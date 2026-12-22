@@ -11,6 +11,9 @@ Some articles use worked examples with assumed media spend or a client's own job
 
 ## Recent Field Notes
 
+- [The best way to advertise your business online in Canada](https://kr8tiv.io/blog/best-way-to-advertise-online-canada/)
+- [The easiest way to build an online shop in Canada (and set up payment gateways without losing your mind)](https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/)
+
 - [How much does a storefront sign cost in Edmonton?](https://kr8tiv.io/blog/storefront-sign-cost-edmonton/)
 - [What does a website cost to keep running in Canada?](https://kr8tiv.io/blog/website-maintenance-cost-canada/)
 

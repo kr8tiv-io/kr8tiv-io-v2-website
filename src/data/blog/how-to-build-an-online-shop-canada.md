@@ -30,7 +30,7 @@ faq:
 - question: "How much do online payment gateways charge in Canada?"
   answer: "Standard published Canadian online card rates sit very close together: Shopify Payments starts at 2.8 percent plus 30 cents on Shopify Basic, Square Online charges 2.8 percent plus 30 cents, and Stripe Canada charges 2.9 percent plus 30 cents for domestic online cards. International cards and currency conversion add extra percentage fees."
 - question: "Do I need to charge GST or HST on my Canadian online store?"
-  answer: "Under Canada Revenue Agency rules, once your taxable revenues exceed $30,000 CAD in a single calendar quarter or over four consecutive calendar quarters, you must register for a GST/HST account and collect tax based on the Canadian province where the order is shipped. Below $30,000 you are generally considered a small supplier, though some businesses register voluntarily."
+  answer: "Under CRA rules, you are generally a small supplier while taxable sales stay at or below $30,000 CAD in every single calendar quarter and over the last four consecutive calendar quarters. Once you pass that threshold, you have to register and charge GST/HST. The timing depends on whether you crossed $30,000 in one quarter or over four quarters. After registration, tax follows the place-of-supply rules, which for shipped goods is usually the province where the order is delivered."
 - question: "Can I sell online in Canada without building a full Shopify store first?"
   answer: "Yes. Stripe Payment Links and Square Online Checkout let you create a secure, mobile-friendly checkout link in minutes with zero monthly subscription fee, paying only the per-transaction card fee when someone actually buys. It is an ideal way to test demand before investing in a full catalogue store."
 ---
@@ -51,8 +51,8 @@ Not every business needs a full shopping cart on day one. Choose the simplest ti
 | --- | --- | --- | --- | --- |
 | **1 to 5 products, deposits, tickets, or services** | **Stripe Payment Links** or **Square Checkout Links** on your existing website | $0/month | Stripe: 2.9% + 30¢; Square: 2.8% + 30¢ | Live in one afternoon; zero monthly software bill; supports Apple Pay and Google Pay |
 | **A real product catalogue (5 to 500+ items) with shipping and variants** | **Shopify Canada** (Basic) | $49/month monthly, or $37/month billed yearly | 2.8% + 30¢ with Shopify Payments (Basic) | Built-in Canadian taxes, Canada Post/carrier labels, Shop Pay, and zero server maintenance |
-| **A local shop, cafe, or market vendor selling in person and online** | **Square Online** | $0 starter plan; Plus from $35/month | 2.8% + 30¢ online; 2.5% in-person credit | One shared inventory between your physical till and your website |
-| **A content-heavy WordPress site or unusual custom checkout rules** | **WooCommerce + Stripe** | $0 plugin + Canadian hosting ($15 to $50+/month) | 2.9% + 30¢ (Stripe Canada) | Total control and ownership, at the cost of managing updates, security, and plugins yourself |
+| **A local shop, cafe, or market vendor selling in person and online** | **Square Online** | $0 starter plan (check Square Canada for current paid tier pricing) | 2.8% + 30¢ online; 2.5% in-person credit | One shared inventory between your physical till and your website |
+| **A content-heavy WordPress site or unusual custom checkout rules** | **WooCommerce + Stripe** | $0 plugin + Canadian hosting (estimated $15 to $50+/month) | 2.9% + 30¢ (Stripe Canada) | Total control and ownership, at the cost of managing updates, security, and plugins yourself |
 
 ### The honest shortcut most agencies will not tell you
 
@@ -65,7 +65,7 @@ A **payment gateway** is simply the secure digital cash register that checks the
 Three rules save Canadian shop owners real money here:
 
 1. **On Shopify, use Shopify Payments unless your product category is restricted.** On Shopify Canada, Shopify Payments charges 2.8% + 30¢ on Basic (2.6% + 30¢ on Grow, 2.4% + 30¢ on Advanced) for domestic online cards. If you connect an outside gateway like external Stripe or PayPal on top of Shopify, Shopify charges an **additional third-party transaction fee** of 2% on Basic (1% on Grow, 0.6% on Advanced) on top of the other processor's rate. That single toggle quietly eats 2 percent of your revenue like a polite raccoon in the pantry if you do not notice it.
-2. **Watch cross-border and currency conversion fees.** If a U.S. shopper pays with a U.S. card and your processor converts currencies, both Stripe and Shopify Payments add an international card fee plus a 2 percent currency conversion fee. On a $100 CAD order, fees jump from roughly $3.10 to $3.20 domestic up to $5.80+ cross-border. Price your margins with real numbers, not best-case guesses.
+2. **Watch cross-border and currency conversion fees.** On a $100 CAD order, Shopify Basic is about $3.10 and Stripe is about $3.20 for a domestic card. A foreign card costs more. Shopify Canada's published international online rate is 3.5% + 30 cents, and a separate currency conversion fee can apply when the shopper pays in another currency. On that Shopify path, $100 can land near $5.80 before any other fee. Check the processor's current Canada fee page before you set prices.
 3. **Turn on Apple Pay, Google Pay, and Shop Pay.** Most Canadian online shoppers are browsing on a phone on the couch. If they have to get up and walk to the front hallway to find their wallet, half of them will tell themselves "I will buy it tomorrow" and never come back. Express wallets cut checkout time from ninety seconds to one thumbprint.
 
 ## Step 3: Set up Canadian shipping without scaring buyers off at checkout
@@ -82,7 +82,7 @@ Nothing makes a Canadian close a browser tab faster than a $35 mug suddenly spro
 Tax settings make new shop owners nervous, yet the Canadian rule is straightforward:
 
 - Under [Canada Revenue Agency (CRA) rules](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html), if your taxable sales stay at or below **$30,000 CAD** across a single calendar quarter and over the last four consecutive calendar quarters, you are generally a **small supplier** and do not have to register for or charge GST/HST (though some businesses register voluntarily to claim input tax credits on startup expenses).
-- Once you pass $30,000 CAD, you must register for a GST/HST account and charge tax based on the **destination province** where the order ships (5% GST in Alberta, 13% HST in Ontario, 15% HST in Nova Scotia, and so on). Provincial sales taxes in B.C., Saskatchewan, Manitoba, and Quebec (QST) have their own registration thresholds and rules, so check with your bookkeeper or accountant once sales grow across provinces.
+- Once you pass $30,000 CAD, you must register for a GST/HST account and charge tax based on the **destination province** where the order ships (5% GST in Alberta, 13% HST in Ontario, 14% HST in Nova Scotia, and 15% HST in New Brunswick, Newfoundland and Labrador, and Prince Edward Island). Provincial sales taxes in B.C., Saskatchewan, Manitoba, and Quebec (QST) have their own registration thresholds and rules, so check with your bookkeeper or accountant once sales grow across provinces.
 - Platforms like Shopify and Stripe Tax automate destination-based Canadian tax rates once you enter your registration number. Just do not turn tax collection on before you are actually registered, because collecting GST without a GST number is a fast way to earn a deeply unromantic letter from the CRA.
 
 ## Step 5: Build product pages that answer the five questions every buyer has
@@ -128,11 +128,20 @@ Standard published Canadian online card rates sit very close together: Shopify P
 
 ### Do I need to charge GST or HST on my Canadian online store?
 
-Under Canada Revenue Agency rules, once your taxable revenues exceed $30,000 CAD in a single calendar quarter or over four consecutive calendar quarters, you must register for a GST/HST account and collect tax based on the Canadian province where the order is shipped. Below $30,000 you are generally considered a small supplier, though some businesses register voluntarily.
+Under CRA rules, you are generally a small supplier while taxable sales stay at or below $30,000 CAD in every single calendar quarter and over the last four consecutive calendar quarters. Once you pass that threshold, you have to register and charge GST/HST. The timing depends on whether you crossed $30,000 in one quarter or over four quarters. After registration, tax follows the place-of-supply rules, which for shipped goods is usually the province where the order is delivered.
 
 ### Can I sell online in Canada without building a full Shopify store first?
 
 Yes. Stripe Payment Links and Square Online Checkout let you create a secure, mobile-friendly checkout link in minutes with zero monthly subscription fee, paying only the per-transaction card fee when someone actually buys. It is an ideal way to test demand before investing in a full catalogue store.
+
+## Sources
+
+1. Shopify Canada, *Plans and pricing*: [shopify.com/ca/pricing](https://www.shopify.com/ca/pricing)
+2. Shopify Help Center, *Currency conversion fees*: [help.shopify.com](https://help.shopify.com/en/manual/markets/customizations/local-currencies)
+3. Stripe Canada, *Pricing*: [stripe.com/en-ca/pricing](https://stripe.com/en-ca/pricing)
+4. Square Canada, *Payment processing fees*: [squareup.com/ca/en/payments/our-fees](https://squareup.com/ca/en/payments/our-fees)
+5. Canada Revenue Agency, *When to register for and start charging the GST/HST*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html)
+6. Canada Revenue Agency, *Charge and collect the tax - Which rate to charge*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html)
 
 ## Want help building your online shop and wiring up payments properly?
 

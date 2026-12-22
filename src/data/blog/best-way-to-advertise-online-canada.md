@@ -28,7 +28,7 @@ faq:
 - question: "What is the best way to advertise a business online in Canada?"
   answer: "Match the channel to how your customer buys. Use Google Search ads (and Local Services Ads where eligible) when Canadians are already typing the job into Google. Use Meta (Facebook and Instagram) or TikTok when a photo or short clip has to create the craving first. Use LinkedIn for Canadian B2B offers with high deal values, and Google Shopping for online stores."
 - question: "Do I have to pay GST or HST on Google Ads and Meta ads in Canada?"
-  answer: "Google and Meta charge GST, HST, or QST to Canadian billing addresses by default unless you enter your registered GST/HST or QST business number in the platform's tax settings. Adding your registration number ensures the platform handles tax properly on your invoices."
+  answer: "Google and Meta generally add GST, HST, or QST for Canadian billing addresses. If the business is registered, enter the GST/HST number, and the QST number where it applies, in the platform tax settings. Meta says that adding the GST/HST ID stops Meta from adding that tax to the charges. Keep the invoices either way, and ask the bookkeeper how the business should record them."
 - question: "Do online ads in Canada have to be in French for Quebec?"
   answer: "If you market or sell to customers in Quebec, Quebec's Charter of the French Language (strengthened by Bill 96) requires commercial advertising, websites, and standard terms of sale aimed at Quebec to be available in French, on terms at least as favourable as English. If you are not ready to serve Quebec in French, exclude Quebec from your national campaign targeting until you are."
 - question: "How much money do I need to test online advertising in Canada?"
@@ -39,7 +39,7 @@ faq:
 
 Every year, thousands of Canadian business owners open an ad manager, leave the location box set to "Canada," click publish, and wonder why their Toronto bakery is getting clicks from Whitehorse or why their Vancouver trades crew is paying $11 a click for a homeowner in Halifax. Somewhere in the middle of that bonfire, the ad platform cheerfully bills your Visa and emails you a gold star for your "impressions."
 
-Canada is enormous, thinly stretched across six time zones, split across two official languages, and governed by tax and advertising rules that almost every American "how to run ads" tutorial completely ignores. According to [IAB Canada](https://iabcanada.com/iab-canada-releases-new-industry-estimates-signaling-an-expanding-canadian-digital-market/), Canada's digital advertising market grew 16 percent year over year to reach $21.1 billion. That is a lot of noise to shout into if your aim is sloppy.
+Canada is enormous, thinly stretched across six time zones, split across two official languages, and governed by tax and advertising rules that almost every American "how to run ads" tutorial completely ignores. In 2025, Canada's digital advertising market grew 16 percent to $21.1 billion, according to [IAB Canada](https://iabcanada.com/iab-canada-releases-new-industry-estimates-signaling-an-expanding-canadian-digital-market/). That is a lot of noise to shout into if your aim is sloppy.
 
 If you are looking specifically for city-level tactics in our home town, read [where to advertise online in Edmonton](/blog/advertise-online-edmonton/) or [how to run a local advertising test in Edmonton](/blog/local-advertising-edmonton-alberta/). This guide zooms out to the whole country: how to choose the right channel mix for your business model, what actually works across Canadian markets, the Canadian tax and legal traps that blindside first-time advertisers, and how to run a 30-day test without setting money on fire.
 
@@ -79,20 +79,20 @@ Meta still reaches an enormous slice of Canadian adults across every province, e
 
 ### 3. LinkedIn (best for Canadian B2B with big ticket sizes)
 
-LinkedIn clicks are expensive. You can easily pay $8 to $15+ CAD per click. That makes zero sense if you sell $40 candles. It makes complete sense if you sell $30,000 commercial HVAC contracts, enterprise software, logistics, or corporate training to operations directors in Ontario, Alberta, and B.C.
+LinkedIn clicks are expensive. Common estimates put B2B clicks around $8 to $15+ CAD (estimate; actual costs vary widely by audience and offer), which is much higher than typical Meta or local Google Search clicks. That makes zero sense if you sell $40 candles. It makes complete sense if you sell $30,000 commercial HVAC contracts, enterprise software, logistics, or corporate training to operations directors in Ontario, Alberta, and B.C.
 
 LinkedIn is the only platform where you can cleanly target by job title, company size, industry, and Canadian province without guessing. Use it for plain, useful offers: a clear case study, a calculator, a diagnostic call, or a specific B2B problem solved.
 
 ### 4. YouTube and TikTok (best for work that has to be seen in motion)
 
-If your product or service looks ten times better in ten seconds of video than in three paragraphs of copy, YouTube (bought inside Google Ads, with CAD billing and no minimum spend) and TikTok belong in your second wave.
+If your product or service looks ten times better in ten seconds of video than in three paragraphs of copy, YouTube (bought inside Google Ads, with CAD billing and flexible daily budgets) and TikTok belong in your second wave.
 
-Watch the floor on TikTok: TikTok's campaign daily budget minimum is set in **USD** (above $50 USD at the campaign level and $20 USD at the ad group level), which catches Canadian small businesses off guard once the exchange rate hits. If that floor feels steep for a first test, post organic short clips first to prove which hook holds attention before paying to promote it.
+Watch the floor on TikTok: TikTok's official [budget help](https://ads.tiktok.com/resources/help/article/budget) says the campaign daily budget must be above 50 and the ad group daily budget must be above 20, in the account currency. Check the currency on the account before you treat that floor as USD or CAD. If that floor feels steep for a first test, post organic short clips first to prove which hook holds attention before paying to promote it.
 
 ### 5. Reddit, Spotify, and Canadian local media (the overlooked niche plays)
 
 - **Reddit** works surprisingly well in Canada when you sell into a passionate niche (homebrewing, 4x4 trucks, personal finance, SaaS, gaming, home renos) and you write your ad like a normal human answering a real question. Reddit users can smell a stiff corporate ad from three subreddits away and will happily roast it in the comments for sport, so leave comments on only if you are ready to answer honestly and quickly.
-- **Spotify** offers Canadian city and postal-code audio targeting (with a $250 CAD launch minimum), which fits offers that work cleanly in a car or at the gym without needing a picture.
+- **Spotify** offers Canadian city and postal-code audio targeting (widely reported to use a minimum near $250, or the local-currency equivalent; confirm the minimum in the Canadian Ads Manager before you plan the test), which fits offers that work cleanly in a car or at the gym without needing a picture.
 - **Regional Canadian newsletters and news sites** (local independent outlets, trade association digests, city newsletters) can outperform giant platforms when you want borrowed trust in one specific market.
 
 ## Four Canadian advertising rules that trip people up every week
@@ -101,11 +101,11 @@ American marketing blogs never mention these four rules, and every single one of
 
 ### 1. Enter your GST/HST (and QST) number in Google Ads and Meta
 
-Both Google Ads and Meta apply Canadian GST/HST (and Quebec QST) to Canadian billing addresses by default unless you enter your business's GST/HST or QST registration number in the platform's payments and tax settings. If your business is registered for GST/HST, enter that number before you launch your first campaign so your tax invoices are handled properly from day one.
+Google Ads and Meta generally add Canadian GST, HST, or QST to Canadian billing addresses. If your business is registered, enter the GST/HST number, and the QST number where it applies, in the platform tax settings before you launch. Meta says that adding the GST/HST ID stops Meta from adding that tax to the charges. Keep the invoices either way, and ask your bookkeeper how the business should record them.
 
 ### 2. Quebec and Bill 96 (Charter of the French Language)
 
-Quebec is nearly a quarter of Canada's population and a fantastic market if you serve it properly. Under Quebec's *Charter of the French Language* (strengthened by Bill 96, with its final commercial provisions taking effect June 1, 2025), commercial advertising, websites, catalogues, and standard terms of sale aimed at Quebec customers must be available in French, on terms at least as favourable as English.
+Quebec is nearly a quarter of Canada's population and a fantastic market if you serve it properly. Under Quebec's [*Charter of the French Language*](https://www.legisquebec.gouv.qc.ca/en/showdoc/cs/C-11) (strengthened by Bill 96), commercial advertising, websites, catalogues, and standard terms of sale aimed at Quebec customers must be available in French, on terms at least as favourable as English.
 
 The practical rule for English-first Canadian businesses: **either build a genuine French campaign, French landing page, and French customer support for Quebec, or exclude Quebec from your national campaign targeting until you are ready.** Running English-only ads into Montreal and Quebec City wastes spend and invites compliance headaches.
 
@@ -150,7 +150,7 @@ Match the channel to how your customer buys. Use Google Search ads (and Local Se
 
 ### Do I have to pay GST or HST on Google Ads and Meta ads in Canada?
 
-Google and Meta charge GST, HST, or QST to Canadian billing addresses by default unless you enter your registered GST/HST or QST business number in the platform's tax settings. Adding your registration number ensures the platform handles tax properly on your invoices.
+Google and Meta generally add GST, HST, or QST for Canadian billing addresses. If the business is registered, enter the GST/HST number, and the QST number where it applies, in the platform tax settings. Meta says that adding the GST/HST ID stops Meta from adding that tax to the charges. Keep the invoices either way, and ask the bookkeeper how the business should record them.
 
 ### Do online ads in Canada have to be in French for Quebec?
 
@@ -159,6 +159,18 @@ If you market or sell to customers in Quebec, Quebec's Charter of the French Lan
 ### How much money do I need to test online advertising in Canada?
 
 Start with a narrow test on one channel and one offer rather than spreading a small budget across five platforms. Decide what a single customer is worth after your costs, pick a test budget you can afford to learn from for 30 days, and measure qualified enquiries or orders rather than clicks or likes.
+
+## Sources
+
+1. IAB Canada, *IAB Canada Releases New Industry Estimates Signaling an Expanding Canadian Digital Market* (June 23, 2026): [iabcanada.com](https://iabcanada.com/iab-canada-releases-new-industry-estimates-signaling-an-expanding-canadian-digital-market/)
+2. Google Business, *Local Services Ads in Canada*: [business.google.com/ca-en/ad-solutions/local-service-ads](https://business.google.com/ca-en/ad-solutions/local-service-ads/)
+3. TikTok Business Help Center, *About Budget*: [ads.tiktok.com](https://ads.tiktok.com/resources/help/article/budget)
+4. Meta Business Help Center, *Canadian GST/HST on Meta Ads*: [business.facebook.com](https://business.facebook.com/business/help/983520328847545/)
+5. Google Ads Help, *Taxes in Canada*: [support.google.com/google-ads](https://support.google.com/google-ads/answer/2375370)
+6. Competition Bureau Canada, *Drip pricing*: [competition-bureau.canada.ca](https://competition-bureau.canada.ca/en/deceptive-marketing-practices/drip-pricing)
+7. Innovation, Science and Economic Development Canada, *Getting consent to send email (CASL)*: [fightspam-combattrelepourriel.ised-isde.canada.ca](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email)
+8. Justice Laws Website, *Canada's Anti-Spam Legislation (S.C. 2010, c. 23), Section 10*: [laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/E-1.6/section-10.html)
+9. LegisQuebec, *Charter of the French Language (C-11)*: [legisquebec.gouv.qc.ca](https://www.legisquebec.gouv.qc.ca/en/showdoc/cs/C-11)
 
 ## Want a campaign built around real buyers instead of wasted clicks?
 
