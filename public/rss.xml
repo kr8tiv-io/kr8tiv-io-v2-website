@@ -6,7 +6,35 @@
     <atom:link href="https://kr8tiv.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Practical design and marketing guides from KR8TIV in Edmonton, Alberta, Canada.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Best Way to Advertise Online in Canada (Without Feeding Your Budget to the Wrong Province)</title>
+      <link>https://kr8tiv.io/blog/best-way-to-advertise-online-canada/</link>
+      <description>How to choose the best online advertising channels in Canada by business type, plus GST/HST billing rules, Quebec French requirements, Competition Bureau pricing rules, and a first test.</description>
+      <guid isPermaLink="true">https://kr8tiv.io/blog/best-way-to-advertise-online-canada/</guid>
+      <author>kr8tiv@kr8tiv.io (Matt Haynes)</author>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Advertising</category>
+      <category>Canada</category>
+      <category>Google Ads</category>
+      <category>Meta ads</category>
+      <category>Marketing</category>
+      <category>Small business</category>
+    </item>
+    <item>
+      <title>The Easiest Way to Build an Online Shop in Canada (From First Product to First Paid Order)</title>
+      <link>https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/</link>
+      <description>A plain-language Canadian guide to building an online shop the easy way: choosing between payment links, Shopify, Square, and WooCommerce, setting up CAD gateways, shipping, GST/HST, and launching clean.</description>
+      <guid isPermaLink="true">https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/</guid>
+      <author>kr8tiv@kr8tiv.io (Matt Haynes)</author>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Ecommerce</category>
+      <category>Online store</category>
+      <category>Canada</category>
+      <category>Small business</category>
+      <category>Web design</category>
+      <category>Payment gateways</category>
+    </item>
     <item>
       <title>How much does a storefront sign cost in Edmonton?</title>
       <link>https://kr8tiv.io/blog/storefront-sign-cost-edmonton/</link>

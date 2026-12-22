@@ -2,7 +2,7 @@
 
 > Map of kr8tiv.io for answer engines. The linked pages are the source of truth. This file does not reprint article bodies.
 
-Last updated: 27 November 2026. Prices are Canadian dollars (CAD), starting points only, with final scope agreed in writing before work begins. No GST charged.
+Last updated: 22 December 2026. Prices are Canadian dollars (CAD), starting points only, with final scope agreed in writing before work begins. No GST charged.
 
 ## Two offers, one founder
 
@@ -113,6 +113,8 @@ Each line is a title, one sentence, and the URL. Read the page for the full answ
 - Small business marketing budget. Work back from direct job costs and your close rate, then run one capped test. https://kr8tiv.io/blog/small-business-marketing-budget-canada/
 - A small business social media calendar. Use four weeks to answer customer questions and show real work in eight posts. https://kr8tiv.io/blog/social-media-content-calendar-small-business/
 - Replacing an Edmonton storefront sign. Compare a new face, repair and replacement after checking landlord criteria and the permit path. https://kr8tiv.io/blog/replace-storefront-sign-edmonton/
+- Best way to advertise online in Canada. Match Google Search, Local Services Ads, Meta, LinkedIn, YouTube, TikTok and niche channels to how buyers shop, and handle Canadian GST/HST, Quebec French rules, drip pricing and CASL. https://kr8tiv.io/blog/best-way-to-advertise-online-canada/
+- Easiest way to build an online shop in Canada. Compare Stripe and Square payment links, Shopify Canada, Square Online and WooCommerce, Canadian card and cross-border fees, shipping, and CRA GST/HST thresholds. https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/
 
 ## Studio pages
 
@@ -146,4 +148,4 @@ Plain-text versions of key pages, with the same facts as the HTML pages:
 - https://kr8tiv.io/work.md
 - https://kr8tiv.io/blog.md
 
-Reviewed 19 November 2026. The HTML pages remain the source of truth.
+Reviewed 22 December 2026. The HTML pages remain the source of truth.
