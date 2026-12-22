@@ -41,7 +41,7 @@ This is not legal advice. I design and build websites. I am not a lawyer. What I
 
 ## Privacy: Alberta's PIPA
 
-Most Alberta businesses are covered by the [Personal Information Protection Act](https://kings-printer.alberta.ca/serve_pdf.cfm?file=P06P5.pdf&type=Acts), not the federal privacy law. The Province has a plain-language summary of [what organizations are responsible for](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information). On a website, it comes up every time someone fills in a form.
+Most Alberta businesses are covered by the [Personal Information Protection Act](https://www.alberta.ca/personal-information-protection-act), not the federal privacy law. The Province has a plain-language summary of [what organizations are responsible for](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information). On a website, it comes up every time someone fills in a form.
 
 The sections that matter most for a small business site:
 
@@ -61,7 +61,7 @@ That last part catches most small sites. Website builders, form tools, email pla
 
 **Section 35. Do not keep it forever.** Keep personal information only as long as you reasonably need it, then destroy it or make it non-identifying.
 
-The penalties for an offence under [section 59](https://kings-printer.alberta.ca/serve_pdf.cfm?file=P06P5.pdf&type=Acts) go up to $10,000 for an individual and $100,000 for a business.
+The penalties for an offence under [section 59](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information) go up to $10,000 for an individual and $100,000 for a business.
 
 ### What that looks like on a contact form
 

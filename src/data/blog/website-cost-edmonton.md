@@ -40,7 +40,7 @@ A small business website in Edmonton costs somewhere between about $500 and $5,0
 
 I run KR8TIV, a design studio in Edmonton, so I have a horse in this race. My own prices are at the end, and I have put them next to the competition rather than hiding them.
 
-If customers need to pay online, build [a first-year online store budget](/blog/online-store-cost-edmonton/).
+If customers need to pay online, read [the easiest way to build an online shop in Canada](/blog/how-to-build-an-online-shop-canada/), then build [a first-year online store budget](/blog/online-store-cost-edmonton/).
 
 ## What do Edmonton studios publish?
 
