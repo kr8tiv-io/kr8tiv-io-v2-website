@@ -5,7 +5,7 @@ seo_title: "Start a Business in Edmonton: 2026 Steps & Fees | KR8TIV"
 meta_description: "Exact checklist to start a business in Edmonton: 2026 City licence fees ($63 to $728), $145 home permits, Alberta name checks, $30k GST rule, and step order."
 excerpt: The order to do things in when you start a business in Edmonton, with the 2026 licence fees, home-based permit costs, City processing times, and the name checks that save a rebrand later.
 publish_date: '2026-11-19'
-updated: '2026-12-10'
+updated: '2026-12-22'
 draft: false
 status: published
 author: Matt Haynes
@@ -99,7 +99,7 @@ The fee depends on the tier of your category. From the City's [2026 business lic
 | Tier 4 | $574 | $515 | $1,083 |
 | Tier 5 | $728 | $659 | $1,387 |
 
-Which tier are you? Schedule B of the [Business Licence Bylaw 20002](https://webdocs.edmonton.ca/bylaws/20002-Business-Licence-Bylaw-C-20250702.pdf) lists every category. General Business, Retail Sales (Minor), Restaurant or Food Service, Personal Service, and Construction, Contracting and Labour Service are all Tier 3. If more than one category applies, the highest tier sets the fee. Non-profits pay $48, and businesses based outside Edmonton pay an extra non-resident fee, listed at $489.
+Which tier are you? Schedule B of the [Business Licence Bylaw 20002](https://webdocs.edmonton.ca/bylaws/20002-Business-Licence-Bylaw-C-20261209.pdf) lists every category. General Business, Retail Sales (Minor), Restaurant or Food Service, Personal Service, and Construction, Contracting and Labour Service are all Tier 3. If more than one category applies, the highest tier sets the fee. Non-profits pay $48, and businesses based outside Edmonton pay an extra non-resident fee, listed at $489.
 
 The renewal discount only applies if you renew on time.
 

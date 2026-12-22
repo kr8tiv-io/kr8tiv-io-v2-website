@@ -2,7 +2,7 @@
 slug: how-to-build-an-online-shop-canada
 title: "The Easiest Way to Build an Online Shop in Canada (From First Product to First Paid Order)"
 seo_title: "Easiest Way to Build an Online Shop in Canada | KR8TIV"
-meta_description: "A plain-language Canadian guide to building an online shop the easy way: choosing between payment links, Shopify, Square, and WooCommerce, setting up CAD gateways, shipping, GST/HST, and launching clean."
+meta_description: "A Canadian guide to building an online shop: payment links, Shopify, Square, WooCommerce, CAD gateways, shipping, GST/HST, and launch."
 excerpt: "You do not need six months and a forty-page tech spec to start selling online in Canada. Here is the easiest path for your exact catalogue size, what payment gateways actually cost in CAD, and how to launch without breaking checkout."
 publish_date: '2026-12-22'
 updated: '2026-12-22'

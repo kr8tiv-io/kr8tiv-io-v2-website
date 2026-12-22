@@ -14,6 +14,7 @@ const bookingUrl = 'https://calendly.com/kr8tiv/1-hour-meeting';
   <main id="main" class="booking">
     <header>
       <h1>Book a KR8TIV intro call.</h1>
+      <h2 class="booking-outline">Choose a time</h2>
       <p>Thirty minutes with Matt on Google Meet. Bring a question, a project, or a rough idea of what you’re building.</p>
     </header>
     <div class="calendly-inline-widget" data-url={bookingUrl} data-resize="true"></div>
@@ -60,6 +61,8 @@ const bookingUrl = 'https://calendly.com/kr8tiv/1-hour-meeting';
   header, footer { padding-inline: clamp(1rem, 4vw, 3rem); }
   header { margin-block-end: 1.75rem; }
   h1 { margin: 0 0 .5rem; font: 400 clamp(3.75rem, 10vw, 7rem)/1 'Instrument Serif', Georgia, serif; }
+  /* Keep the booking heading outline sequential for crawlers without changing the visible layout. */
+  .booking-outline { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
   p { color: var(--ink-muted); line-height: 1.55; }
   .calendly-inline-widget:not(:empty) { block-size: 800px; }
   footer { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-block-start: 1rem; }
