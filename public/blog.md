@@ -11,6 +11,7 @@ Some articles use worked examples with assumed media spend or a client's own job
 
 ## Recent Field Notes
 
+- [Eating Our Own Dog Food: The KR8TIV SEO Case Study, Ugly Numbers Included](https://kr8tiv.io/blog/eating-our-own-dog-food-seo-case-study/)
 - [The best way to advertise your business online in Canada](https://kr8tiv.io/blog/best-way-to-advertise-online-canada/)
 - [The easiest way to build an online shop in Canada (and set up payment gateways without losing your mind)](https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/)
 
