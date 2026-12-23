@@ -8,7 +8,7 @@
 import '@styles/fonts.css';       /* self-hosted woff2 — must precede core.css */
 import '@styles/core.css';
 import '@styles/intake.css';
-import '@styles/light-theme.css';  /* cohesive light palette */
+import lightThemeHref from '@styles/light-theme.css?url'; /* load only when the visitor actually chose light */
 import '@styles/responsive.css';   /* mobile + tablet overrides */
 import '@styles/blend.css';        /* section blending — unified ground, feathered seams, drifting field */
 import '@styles/elevate.css';      /* premium interaction layer — hovers, card physics, brand chrome */
@@ -58,14 +58,15 @@ const {
 const navCurrent = currentNav === 'other' && canonical?.startsWith('/services') ? 'services' : currentNav;
 ---
 <!DOCTYPE html>
-<html lang="en-CA" data-theme="dark" data-variant="intake" data-nav-initial="body">
+<html lang="en-CA" data-theme="dark" data-variant="intake" data-nav-initial="body" data-light-theme={lightThemeHref}>
 <head>
   <!-- Theme bootstrap: runs before first paint so there is no flash.
        Dark is ALWAYS the first-visit default, whatever the OS setting.
        Only an explicit toggle click (stored under kr8tiv-theme-choice)
        can switch to light. The old key "kr8tiv-theme" was auto-written
-       from prefers-color-scheme, so it is ignored and cleared. -->
-  <script is:inline>(function(){var d=document.documentElement,t='dark';try{localStorage.removeItem('kr8tiv-theme');var s=localStorage.getItem('kr8tiv-theme-choice');if(s==='light'||s==='dark')t=s;}catch(e){}d.setAttribute('data-theme',t);})();</script>
+       from prefers-color-scheme, so it is ignored and cleared.
+       Light-theme CSS loads only when the stored choice is light. -->
+  <script is:inline>(function(){var d=document.documentElement,t='dark';try{localStorage.removeItem('kr8tiv-theme');var s=localStorage.getItem('kr8tiv-theme-choice');if(s==='light'||s==='dark')t=s;}catch(e){}d.setAttribute('data-theme',t);if(t==='light'){var h=d.getAttribute('data-light-theme');if(h){var l=document.createElement('link');l.rel='stylesheet';l.href=h;l.id='kr8-light-theme';document.head.appendChild(l);}}})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <Seo

@@ -74,7 +74,10 @@ export default defineConfig({
   ],
   build: {
     format: 'directory',         // /work/ instead of /work.html — matches Vercel defaults
-    inlineStylesheets: 'always'  // every stylesheet is inlined: no render-blocking CSS round trips before the intro paints
+    // External stylesheets keep the homepage HTML smaller and split CSS
+    // parse/style work off the document long task that was spilling past
+    // first paint and inflating Total Blocking Time.
+    inlineStylesheets: 'never'
   },
   image: {
     // sharp is the default; turns .png/.jpg imports into responsive AVIF/WebP at build
