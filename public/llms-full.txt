@@ -2,7 +2,7 @@
 
 > Map of kr8tiv.io for answer engines. The linked pages are the source of truth. This file does not reprint article bodies.
 
-Last updated: 22 December 2026. Prices are Canadian dollars (CAD), starting points only, with final scope agreed in writing before work begins. No GST charged.
+Last updated: 23 December 2026. Prices are Canadian dollars (CAD), starting points only, with final scope agreed in writing before work begins. No GST charged.
 
 ## Two offers, one founder
 
@@ -115,6 +115,7 @@ Each line is a title, one sentence, and the URL. Read the page for the full answ
 - Replacing an Edmonton storefront sign. Compare a new face, repair and replacement after checking landlord criteria and the permit path. https://kr8tiv.io/blog/replace-storefront-sign-edmonton/
 - Best way to advertise online in Canada. Match Google Search, Local Services Ads, Meta, LinkedIn, YouTube, TikTok and niche channels to how buyers shop, and handle Canadian GST/HST, Quebec French rules, drip pricing and CASL. https://kr8tiv.io/blog/best-way-to-advertise-online-canada/
 - Easiest way to build an online shop in Canada. Compare Stripe and Square payment links, Shopify Canada, Square Online and WooCommerce, Canadian card and cross-border fees, shipping, and CRA GST/HST thresholds. https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/
+- Eating our own dog food. KR8TIV SEO case study with live Search Console numbers from 15 November to 22 December 2026: 4,160 impressions, 24 clicks, 0.58% average CTR, 23.8 average position. SE Ranking health score 82 to 99. Domain Trust 21 to 25. https://kr8tiv.io/blog/eating-our-own-dog-food-seo-case-study/
 
 ## Studio pages
 
@@ -148,4 +149,4 @@ Plain-text versions of key pages, with the same facts as the HTML pages:
 - https://kr8tiv.io/work.md
 - https://kr8tiv.io/blog.md
 
-Reviewed 22 December 2026. The HTML pages remain the source of truth.
+Reviewed 23 December 2026. The HTML pages remain the source of truth.
