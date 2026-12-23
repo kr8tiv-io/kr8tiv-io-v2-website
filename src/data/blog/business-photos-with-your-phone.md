@@ -138,7 +138,7 @@ Put the photo beside the words it supports, and write the line for someone who c
 
 ## What photos does Google want on your Business Profile?
 
-Follow [Google's Business Profile photo guide](https://support.google.com/business/answer/6123536). Photos do not show until the profile is verified. If the listing is missing, start with [why a profile is not showing](/blog/google-business-profile-not-showing/).
+Follow [Google's Business Profile photo guide](https://support.google.com/business/answer/6123536). Photos do not show until the profile is verified. If the listing is missing, start with [why a profile is not showing](/blog/google-business-profile-not-showing/). If you are setting the whole profile up, not only the photos, use the [Google Business Profile playbook for Edmonton trades](/blog/google-business-profile-edmonton-trades/).
 
 Use JPG or PNG, 10 KB to 5 MB, at least 250 pixels tall and wide. Google recommends 720 by 720 as a sharpness floor, not a tiny square you must crop to. The photo should be in focus and well lit, with no significant alterations and no excessive filter or AI treatment. It should represent reality.
 

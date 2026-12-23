@@ -11,6 +11,8 @@ Some articles use worked examples with assumed media spend or a client's own job
 
 ## Recent Field Notes
 
+- [When to redesign your website in Canada: refresh, rebuild, or leave it alone](https://kr8tiv.io/blog/when-to-redesign-your-website-canada/)
+- [Google Business Profile for Edmonton trades: the setup playbook that gets the phone ringing](https://kr8tiv.io/blog/google-business-profile-edmonton-trades/)
 - [Eating Our Own Dog Food: The KR8TIV SEO Case Study, Ugly Numbers Included](https://kr8tiv.io/blog/eating-our-own-dog-food-seo-case-study/)
 - [The best way to advertise your business online in Canada](https://kr8tiv.io/blog/best-way-to-advertise-online-canada/)
 - [The easiest way to build an online shop in Canada (and set up payment gateways without losing your mind)](https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/)

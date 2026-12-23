@@ -128,7 +128,7 @@ Explain your process: site visit, written estimate, written contract, deposit, s
 
 The website is half of it. The other half lives on Google:
 
-* **Google Business Profile.** Most contractors should be set up as a service-area business with the home address hidden. Read [why a Business Profile does not show](/blog/google-business-profile-not-showing/) before you set it up.
+* **Google Business Profile.** Most contractors should be set up as a service-area business with the home address hidden. Read [why a Business Profile does not show](/blog/google-business-profile-not-showing/) before you set it up. For categories, service areas, photos, and a weekly routine, use the [Google Business Profile playbook for Edmonton trades](/blog/google-business-profile-edmonton-trades/).
 * **Reviews.** Ask every customer at sign-off, the same way, with no incentive. [Here are the rules in Canada](/blog/google-reviews-canada-rules/).
 * **Your truck and your signs.** A clean wrap with your phone number and web address is a moving billboard in every neighbourhood you work in.
 

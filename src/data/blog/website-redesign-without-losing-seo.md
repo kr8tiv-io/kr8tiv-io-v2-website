@@ -65,6 +65,8 @@ Follow [Google’s guide to site moves with URL changes](https://developers.goog
 
 Search can fluctuate after large changes, and a sitemap can help discovery without guaranteeing when a page will be indexed. Keep the export from before launch so you can compare like for like. The best time to ask a designer how they’ll treat your best-performing URLs is [before you hire them](/blog/choosing-website-designer-edmonton/). Ask to see the worksheet, and keep a copy after handoff.
 
+If you have not decided whether the current site needs work at all, read [when to redesign your website in Canada](/blog/when-to-redesign-your-website-canada/).
+
 ## Frequently asked questions
 
 ### Will redesigning a website hurt SEO?

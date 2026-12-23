@@ -105,6 +105,8 @@ So the practical fixes are:
 4. **Make your website agree with your profile.** Same name, same address, same phone, and a page for each main service. A website with one vague "services" page gives Google little to match against.
 5. **Get mentioned locally.** Your BIA directory, the Edmonton Chamber of Commerce if you are a member, supplier "where to buy" pages and local news all count as signals that you exist.
 
+For the setup order on a trade profile, including categories, service areas, photos, and replies, use the [Google Business Profile playbook for Edmonton trades](/blog/google-business-profile-edmonton-trades/).
+
 ## Service-area businesses: why your address is hidden
 
 If you go to customers rather than having them come to you, Google wants you to [set up as a service-area business](https://support.google.com/business/answer/9157481?hl=en) and hide your address. A hybrid business without permanent signage should list as a service-area business too.

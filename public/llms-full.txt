@@ -116,6 +116,8 @@ Each line is a title, one sentence, and the URL. Read the page for the full answ
 - Best way to advertise online in Canada. Match Google Search, Local Services Ads, Meta, LinkedIn, YouTube, TikTok and niche channels to how buyers shop, and handle Canadian GST/HST, Quebec French rules, drip pricing and CASL. https://kr8tiv.io/blog/best-way-to-advertise-online-canada/
 - Easiest way to build an online shop in Canada. Compare Stripe and Square payment links, Shopify Canada, Square Online and WooCommerce, Canadian card and cross-border fees, shipping, and CRA GST/HST thresholds. https://kr8tiv.io/blog/how-to-build-an-online-shop-canada/
 - Eating our own dog food. KR8TIV SEO case study with live Search Console numbers from 15 November to 22 December 2026: 4,160 impressions, 24 clicks, 0.58% average CTR, 23.8 average position. SE Ranking health score 82 to 99. Domain Trust 21 to 25. https://kr8tiv.io/blog/eating-our-own-dog-food-seo-case-study/
+- When to redesign your website in Canada. Signs a site needs a refresh or a rebuild, Core Web Vitals, the PHP 8.2 security deadline on 31 December 2026, KR8TIV refresh from $650 CAD and full websites from $1,950 CAD, and how to keep Google traffic. https://kr8tiv.io/blog/when-to-redesign-your-website-canada/
+- Google Business Profile for Edmonton trades. Categories, service-area setup with up to 20 areas, photo specs, review replies, and a weekly routine for contractors. https://kr8tiv.io/blog/google-business-profile-edmonton-trades/
 
 ## Studio pages
 
