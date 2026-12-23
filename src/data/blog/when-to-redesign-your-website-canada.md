@@ -6,8 +6,8 @@ meta_description: "When to redesign your website in Canada: the signs you need a
 excerpt: "Your website does not need a redesign because it had a birthday. It needs one when it stops doing its job. Here is how to tell, what a refresh and a rebuild cost in Canada, and how to keep the Google traffic you already earned."
 publish_date: '2026-12-23'
 updated: '2026-12-23'
-draft: true
-status: draft
+draft: false
+status: published
 author: Matt Haynes
 category: Field notes
 tags:
@@ -53,7 +53,7 @@ A refresh is for a site whose bones still work. Same pages, same addresses, same
 
 Plenty of owners redesign because a competitor launched something shiny, or because a nephew said the homepage looks old. That is a feeling. Feelings are allowed. They are a poor purchase order.
 
-## Signs that point to a refresh
+## What a refresh can fix
 
 A refresh fits when the structure still matches the business and the problem is mostly what people see.
 
@@ -69,7 +69,7 @@ You are embarrassed to hand out the address. You tell people to call instead, or
 
 None of those signs, by themselves, mean you need a new platform. If you can still edit the pages, the forms still arrive, and the addresses still make sense, a refresh is the honest scope. At KR8TIV that work starts from $650 CAD. The [Edmonton web design page](/services/web-design-edmonton/) says what a refresh is for: start with what is confusing or broken, and fix that, instead of rebuilding what works.
 
-## Signs that point to a rebuild
+## What only a rebuild can fix
 
 A rebuild fits when the problem is structure, speed, platform, ownership, or a business that moved on without the site.
 
@@ -184,9 +184,7 @@ A refresh that keeps the same addresses is usually quieter for search than a reb
 
 ## Being recognizably Canadian while you are at it
 
-If you are already touching the site, make it obvious that you are a Canadian business. A [CIRA survey published on 27 November 2026](https://www.cira.ca/en/resources/news/domains/cira-survey-buy-canadian-movement/) found that around two-thirds of Canadians see .CA as a symbol of Canada online and are more likely to consider shopping at businesses with a .CA domain. 23 percent said it is difficult to know which companies are Canadian. 29 percent use a .CA address as a signal. 29 percent use prices in Canadian dollars. 83 percent said they intend to buy Canadian this holiday season.
-
-None of that means a .CA domain ranks you higher. It means some customers are looking for a Canadian signal and cannot always find one. Show prices in CAD. Say where you are. A real Edmonton address, a real phone number, and prices in Canadian dollars do more than a clip-art flag.
+If you are already touching the site, make it obvious that you are a Canadian business. Show prices in CAD. Say where you are. A real Edmonton address, a real phone number, and prices in Canadian dollars do more than a clip-art flag. A .CA domain is a signal some customers look for. It does not rank the site higher by itself.
 
 ## Frequently asked questions
 
@@ -205,6 +203,20 @@ It can, if useful pages disappear or addresses change with no redirects. Keep th
 ### How do I know if my website is too slow?
 
 Run the homepage and your busiest service page through PageSpeed Insights on mobile. Good Core Web Vitals means the main content shows within 2.5 seconds, the page reacts within 200 milliseconds, and the layout barely jumps. If a customer on a phone in a parking lot gives up before the page settles, the site is too slow for the job.
+
+## Sources
+
+1. Google Search Central, *Understanding page experience in Google Search results*: [developers.google.com](https://developers.google.com/search/docs/appearance/page-experience)
+2. web.dev, *Web Vitals*: [web.dev/articles/vitals](https://web.dev/articles/vitals)
+3. PageSpeed Insights: [pagespeed.web.dev](https://pagespeed.web.dev/)
+4. Chrome for Developers, *Lighthouse overview*: [developer.chrome.com](https://developer.chrome.com/docs/lighthouse/overview)
+5. Google Search Central, *Understanding Core Web Vitals and Google search results*: [developers.google.com](https://developers.google.com/search/docs/appearance/core-web-vitals)
+6. Google Search Console Help, *Core Web Vitals report*: [support.google.com](https://support.google.com/webmasters/answer/9205520)
+7. HTTP Archive, *Performance, Web Almanac 2025*: [almanac.httparchive.org](https://almanac.httparchive.org/en/2025/performance)
+8. PHP, *Supported Versions*: [php.net/supported-versions.php](https://www.php.net/supported-versions.php)
+9. WordPress, *Requirements*: [wordpress.org/about/requirements](https://wordpress.org/about/requirements/)
+10. Elevate Web Design, *Website redesign cost in Canada*: [elevatewebdesign.ca](https://elevatewebdesign.ca/blog/website-redesign-cost-canada)
+11. Google Search Central, *Site moves with URL changes*: [developers.google.com](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)
 
 ## If the site still works, keep it
 

@@ -135,6 +135,8 @@ Then budget for the second year. [What a website costs to keep running in Canada
 
 Before you spend any of it, read [what makes a website earn its keep](/blog/website-that-earns-its-keep-alberta/). A cheaper site that answers the customer's real question will beat an expensive one that does not.
 
+If you already have a site and are deciding whether it needs a refresh or a rebuild, read [when to redesign your website in Canada](/blog/when-to-redesign-your-website-canada/).
+
 ## Frequently asked questions
 
 ### How much does a small business website cost in Edmonton?

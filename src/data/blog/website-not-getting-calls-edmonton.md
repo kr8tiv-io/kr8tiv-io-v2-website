@@ -81,6 +81,8 @@ Check the queries, ads, locations, and first pages that bring visitors in. Make 
 
 Only after you locate the problem. A delivery fault, weak offer, unsuitable traffic, or unanswered phone can make a good design look useless.
 
+If the site itself is the problem, [when to redesign your website in Canada](/blog/when-to-redesign-your-website-canada/) covers the signs of a refresh and a rebuild.
+
 ---
 
 *KR8TIV Field Notes. Written by Matt Haynes in Edmonton. If you want a second set of eyes on your plan, [tell us what you’re working on](/start/).*

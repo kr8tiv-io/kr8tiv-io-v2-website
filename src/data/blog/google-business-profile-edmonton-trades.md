@@ -2,12 +2,12 @@
 slug: google-business-profile-edmonton-trades
 title: "Google Business Profile for Edmonton trades: the setup playbook that gets the phone ringing"
 seo_title: "Google Business Profile for Edmonton Trades | KR8TIV"
-meta_description: "Google Business Profile playbook for Edmonton trades and contractors: categories, service areas, photos, reviews, and a weekly routine that brings calls."
+meta_description: "Google Business Profile setup for Edmonton trades: categories, service areas, photos, reviews, and a weekly routine that brings calls."
 excerpt: "Your Google Business Profile is often the first thing a homeowner sees, usually while standing in a cold garage looking at a broken furnace. Here is how an Edmonton trade sets it up, keeps it honest, and keeps it working."
 publish_date: '2026-12-23'
 updated: '2026-12-23'
-draft: true
-status: draft
+draft: false
+status: published
 author: Matt Haynes
 category: Field notes
 tags:
@@ -226,6 +226,20 @@ Up to 20, listed by city, postal code, or other area. You cannot draw a radius. 
 ### Can I pay Google to rank my Business Profile higher?
 
 No. Google states there is no way to request or pay for a better local ranking on Google. Ads can appear above or beside local results, and they are labelled as ads. They do not buy a better organic map position.
+
+## Sources
+
+1. Google Business Profile Help, *Tips to improve your local ranking on Google*: [support.google.com](https://support.google.com/business/answer/7091)
+2. Google Business Profile Help, *Complete your Business Profile*: [support.google.com](https://support.google.com/business/answer/10515606)
+3. Google Business Profile Help, *Guidelines for representing your business on Google*: [support.google.com](https://support.google.com/business/answer/3038177)
+4. Google Business Profile Help, *Manage your business category*: [support.google.com](https://support.google.com/business/answer/7249669)
+5. Google Business Profile Help, *Manage your service areas for service-area and hybrid businesses*: [support.google.com](https://support.google.com/business/answer/9157481)
+6. Google Business Profile Help, *Set or edit your hours*: [support.google.com](https://support.google.com/business/answer/6303076)
+7. Google Business Profile Help, *Photo and video guidelines*: [support.google.com](https://support.google.com/business/answer/6103862)
+8. Google Business Profile Help, *Tips for business-specific photos*: [support.google.com](https://support.google.com/business/answer/6123536)
+9. Google Business Profile Help, *Tips to get more reviews*: [support.google.com](https://support.google.com/business/answer/3474122)
+10. BrightLocal, *Local Consumer Review Survey 2026*: [brightlocal.com](https://www.brightlocal.com/research/local-consumer-review-survey/)
+11. Google Local Services Help, *Local Services Ads requirements*: [support.google.com](https://support.google.com/localservices/answer/12174778?hl=en)
 
 ## If you want the profile and the site to tell the same story
 
