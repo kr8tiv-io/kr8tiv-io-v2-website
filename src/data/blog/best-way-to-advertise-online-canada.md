@@ -105,7 +105,7 @@ Google Ads and Meta generally add Canadian GST, HST, or QST to Canadian billing 
 
 ### 2. Quebec and Bill 96 (Charter of the French Language)
 
-Quebec is nearly a quarter of Canada's population and a fantastic market if you serve it properly. Under Quebec's [*Charter of the French Language*](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11?langCont=en) (strengthened by Bill 96), commercial advertising, websites, catalogues, and standard terms of sale aimed at Quebec customers must be available in French, on terms at least as favourable as English.
+Quebec is nearly a quarter of Canada's population and a fantastic market if you serve it properly. Under Quebec's [*Charter of the French Language*](https://www.quebec.ca/culture/langue-francaise/exercer-droits-langue-francaise/obligations) (strengthened by Bill 96), commercial advertising, websites, catalogues, and standard terms of sale aimed at Quebec customers must be available in French, on terms at least as favourable as English.
 
 The practical rule for English-first Canadian businesses: **either build a genuine French campaign, French landing page, and French customer support for Quebec, or exclude Quebec from your national campaign targeting until you are ready.** Running English-only ads into Montreal and Quebec City wastes spend and invites compliance headaches.
 
@@ -170,7 +170,7 @@ Start with a narrow test on one channel and one offer rather than spreading a sm
 6. Competition Bureau Canada, *Drip pricing*: [competition-bureau.canada.ca](https://competition-bureau.canada.ca/en/deceptive-marketing-practices/drip-pricing)
 7. Innovation, Science and Economic Development Canada, *Getting consent to send email (CASL)*: [fightspam-combattrelepourriel.ised-isde.canada.ca](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email)
 8. Innovation, Science and Economic Development Canada, *Understanding Canada's anti-spam legislation*: [ised-isde.canada.ca](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/understand-canadas-anti-spam-legislation/understand-canadas-anti-spam-legislation-sub/understanding-canadas-anti-spam-legislation)
-9. LegisQuebec, *Charter of the French Language (C-11)*: [legisquebec.gouv.qc.ca](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11?langCont=en)
+9. Gouvernement du Quebec, *Charter of the French Language obligations for catalogues, advertising, websites, and contracts*: [quebec.ca](https://www.quebec.ca/culture/langue-francaise/exercer-droits-langue-francaise/obligations)
 
 ## Want a campaign built around real buyers instead of wasted clicks?
 

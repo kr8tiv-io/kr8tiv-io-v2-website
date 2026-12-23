@@ -201,19 +201,33 @@ import GoogleReviews from './GoogleReviews.astro';
   // GL is bright or dim. The CSS in `prism-gl-active` mode dims the
   // bars ~25% so the two layers don't read as a single oversaturated
   // wall — they read as glass refraction over a rainbow source.
-  // Always run the CSS bar animation immediately so frame 1 is alive
-  // before Three.js / hero video bytes even start streaming.
-  try {
-    initPrism();
-    if (isDev) console.log('%c[KR8·hero] CSS prism bars init OK', cap);
-  } catch (err) {
-    console.error('[KR8·hero] CSS prism init FAILED:', err);
+  // CSS drift keeps the bars alive on frame 1. Pointer-reactive JS waits
+  // for the first hover or for hero media boot so the rAF loop is not
+  // competing with HTML/CSS parse and GSAP boot on the main thread.
+  const barsWrap = document.getElementById('prism-bars');
+  if (barsWrap && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    barsWrap.classList.add('drifting');
   }
+  const startPrism = () => {
+    try {
+      initPrism();
+      if (isDev) console.log('%c[KR8·hero] CSS prism bars init OK', cap);
+    } catch (err) {
+      console.error('[KR8·hero] CSS prism init FAILED:', err);
+    }
+  };
+  const heroEl = document.querySelector('.hero');
+  heroEl?.addEventListener('pointerenter', startPrism, { once: true });
+  heroEl?.addEventListener('touchstart', startPrism, { once: true, passive: true });
 
-  // Defer hero video stream + Three.js prismGL shader until right after
-  // DOMContentLoaded + first paint so critical JS modules finish in <1s
-  // instead of competing with multi-MB media over HTTP/3.
+  // Hold hero video + Three.js until the first tap/scroll, or until five
+  // seconds after load. Starting them at idle pushed shader compile and
+  // media fetches into the TTI quiet window and raised TBT on desktop.
+  let heroMediaBooted = false;
   const bootHeroMedia = () => {
+    if (heroMediaBooted) return;
+    heroMediaBooted = true;
+    startPrism();
     const heroVid = document.querySelector<HTMLVideoElement>('.reveal-sticky > .hero-bg video');
     if (heroVid && intro) {
       heroVid.muted = true;
@@ -256,11 +270,14 @@ import GoogleReviews from './GoogleReviews.astro';
     }
   };
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => requestAnimationFrame(bootHeroMedia), { once: true });
-  } else {
-    requestAnimationFrame(bootHeroMedia);
-  }
+  const scheduleHeroMedia = () => {
+    window.setTimeout(bootHeroMedia, 5000);
+  };
+  ['pointerdown', 'keydown', 'touchstart', 'wheel', 'scroll'].forEach((eventName) => {
+    addEventListener(eventName, bootHeroMedia, { once: true, passive: true });
+  });
+  if (document.readyState === 'complete') scheduleHeroMedia();
+  else addEventListener('load', scheduleHeroMedia, { once: true });
 
   // Logo + kanji hover glow zones
   const zone = document.getElementById('logo-hover-zone');

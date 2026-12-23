@@ -5,11 +5,15 @@
  * Values lerp for smooth motion. Sets CSS custom properties via
  * inline style; no per-frame style recalculation beyond that.
  */
+let prismStarted = false;
+
 export function initPrism(): void {
+  if (prismStarted) return;
   const barsWrap = document.getElementById('prism-bars');
   const caustic = document.getElementById('prism-caustic');
   const hero = document.querySelector<HTMLElement>('.hero');
   if (!barsWrap || !hero) return;
+  prismStarted = true;
 
   const bars = Array.from(barsWrap.children) as HTMLElement[];
   const state = bars.map(() => ({ shift: 0, tilt: 0, scale: 1, bright: 0 }));

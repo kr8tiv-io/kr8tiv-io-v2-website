@@ -15,8 +15,24 @@
  */
 
 const STORAGE_KEY = 'kr8tiv-theme-choice';
+const LIGHT_LINK_ID = 'kr8-light-theme';
 
 export type Theme = 'dark' | 'light';
+
+function ensureLightStyles(): Promise<void> {
+  if (document.getElementById(LIGHT_LINK_ID)) return Promise.resolve();
+  const href = document.documentElement.getAttribute('data-light-theme');
+  if (!href) return Promise.resolve();
+  return new Promise((resolve) => {
+    const link = document.createElement('link');
+    link.id = LIGHT_LINK_ID;
+    link.rel = 'stylesheet';
+    link.href = href;
+    link.onload = () => resolve();
+    link.onerror = () => resolve();
+    document.head.appendChild(link);
+  });
+}
 
 export function initTheme(): void {
   const html = document.documentElement;
@@ -38,9 +54,15 @@ export function initTheme(): void {
   } catch { /* no-op */ }
   apply(initial);
 
-  // Bind toggle button
+  // Bind toggle button. Light CSS is fetched on the first switch so the
+  // default dark visit never pays for those unused selectors.
   const btn = document.getElementById('theme-btn');
   btn?.addEventListener('click', () => {
-    apply(html.dataset.theme === 'dark' ? 'light' : 'dark', true);
+    const next: Theme = html.dataset.theme === 'dark' ? 'light' : 'dark';
+    if (next === 'light') {
+      void ensureLightStyles().then(() => apply('light', true));
+      return;
+    }
+    apply('dark', true);
   });
 }
